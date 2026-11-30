@@ -32,7 +32,7 @@ python -m http.server 8000
 2. 仓库 **Settings → Pages → Build and deployment**，Source 选 **Deploy from a branch**。
 3. Branch 选 `main`，目录按仓库结构选择：
    - 站点放在仓库根：目录选 `/ (root)`；
-   - 站点在本仓库 `site/` 子目录：目录选 `/site`。
+   - 站点在本仓库 `site/` 子目录：目录选 `/docs`。
 4. 保存后等待 1–2 分钟，访问 `https://<用户名>.github.io/<仓库名>/`。
 
 无需构建步骤，也无需 GitHub Actions；静态文件即可。

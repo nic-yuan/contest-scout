@@ -82,18 +82,18 @@ python scripts/run_all.py --mode full --allow-write
 
 ```bash
 cd dist/contest-scout
-git remote add origin https://github.com/<your-name>/contest-scout.git
+git remote add origin https://github.com/nic-yuan/contest-scout.git
 git push -u origin main
 ```
 
-GitHub Pages：Settings → Pages → Source 选 `main` / `/site`。
+GitHub Pages：Settings → Pages → Source 选 `main` / `/docs`。
 
 ## 部署聚合站
 
 `site/` 是纯静态站：
 
 1. 推到 GitHub
-2. Settings → Pages → Source 选 `main` / `/site`
+2. Settings → Pages → Source 选 `main` / `/docs`
 3. 或本地直接打开 `site/index.html`
 
 ## 定时任务（Windows）

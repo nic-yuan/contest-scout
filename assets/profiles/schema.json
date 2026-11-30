@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contest-scout.local/profile-v6.json",
+  "title": "Contest Scout Profile v6",
+  "type": "object",
+  "required": [
+    "version",
+    "identity",
+    "constraints",
+    "capacity",
+    "goals",
+    "weights"
+  ],
+  "properties": {
+    "version": {
+      "const": 6
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "timezone"
+      ],
+      "properties": {
+        "entity_type": {
+          "enum": [
+            "individual",
+            "student",
+            "individual_business",
+            "opc",
+            "ltd",
+            "both",
+            "team"
+          ]
+        },
+        "registered_capital": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "invoice": {
+          "type": "boolean"
+        },
+        "location": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "properties": {
+        "geo_scope": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "city",
+              "province",
+              "national",
+              "global"
+            ]
+          }
+        },
+        "remote_only": {
+          "type": "boolean"
+        },
+        "max_onsite_hours": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "language": {
+          "enum": [
+            "zh",
+            "en",
+            "both"
+          ]
+        },
+        "exclude_red_lines": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "student_only",
+              "english_only",
+              "entry_fee",
+              "voting_ranked",
+              "on_camera_required",
+              "media_as_subject",
+              "region_excluded",
+              "invitation_only",
+              "qualification_required",
+              "age_limit",
+              "sales_followup_required"
+            ]
+          }
+        },
+        "min_cash": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_hours_per_deal": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "deadline_window_days": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "geo_scope",
+        "language"
+      ]
+    },
+    "capacity": {
+      "type": "object",
+      "properties": {
+        "hours_per_week": {
+          "type": "number",
+          "minimum": 0
+        },
+        "today_hours_left": {
+          "type": "number",
+          "minimum": 0
+        },
+        "budget": {
+          "type": "number",
+          "minimum": 0
+        },
+        "team_size": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "goals": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "cash",
+              "portfolio",
+              "credibility",
+              "customers",
+              "long_term"
+            ]
+          }
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "cash",
+              "portfolio",
+              "credibility",
+              "customers",
+              "long_term"
+            ]
+          }
+        }
+      }
+    },
+    "weights": {
+      "type": "object",
+      "properties": {
+        "cash": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ev": {
+          "type": "number",
+          "minimum": 0
+        },
+        "effort": {
+          "type": "number",
+          "minimum": 0
+        },
+        "access": {
+          "type": "number",
+          "minimum": 0
+        },
+        "evidence": {
+          "type": "number",
+          "minimum": 0
+        },
+        "freshness": {
+          "type": "number",
+          "minimum": 0
+        },
+        "strategic": {
+          "type": "number",
+          "minimum": 0
+        },
+        "structure": {
+          "type": "number",
+          "minimum": 0
+        },
+        "geo": {
+          "type": "number",
+          "minimum": 0
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0
+        },
+        "competition": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "cash",
+        "structure",
+        "access",
+        "effort",
+        "time",
+        "evidence",
+        "competition",
+        "strategic"
+      ]
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "language": {
+          "enum": [
+            "zh",
+            "en"
+          ]
+        },
+        "daily": {
+          "type": "boolean"
+        },
+        "weekly": {
+          "type": "boolean"
+        },
+        "dashboard": {
+          "type": "boolean"
+        },
+        "notify": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "none",
+              "email",
+              "im",
+              "webhook"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 6,
+  "identity": {
+    "entity_type": "ltd",
+    "registered_capital": 1000000,
+    "invoice": true,
+    "location": "中国",
+    "timezone": "Asia/Shanghai"
+  },
+  "constraints": {
+    "geo_scope": [
+      "national"
+    ],
+    "remote_only": false,
+    "max_onsite_hours": 999,
+    "language": "zh",
+    "exclude_red_lines": [
+      "student_only",
+      "invitation_only"
+    ],
+    "min_cash": 10000,
+    "max_hours_per_deal": 200,
+    "deadline_window_days": null
+  },
+  "capacity": {
+    "hours_per_week": 40,
+    "today_hours_left": 8,
+    "budget": 0,
+    "team_size": 10
+  },
+  "goals": {
+    "primary": [
+      "customers",
+      "credibility"
+    ],
+    "secondary": [
+      "cash"
+    ]
+  },
+  "weights": {
+    "cash": 0.2,
+    "structure": 0.2,
+    "geo": 0.05,
+    "access": 0.2,
+    "effort": 0.1,
+    "time": 0.1,
+    "evidence": 0.1,
+    "competition": 0.05,
+    "strategic": 0.0,
+    "ev": 0.0
+  },
+  "profile_id": "enterprise-only-cn",
+  "notes": "典型画像：企业主体，只做企业/机构赛，不接受学生限定，重视客户/背书"
+}

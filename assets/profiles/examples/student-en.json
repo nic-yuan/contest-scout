@@ -1,0 +1,63 @@
+{
+  "version": 6,
+  "identity": {
+    "entity_type": "student",
+    "registered_capital": null,
+    "invoice": false,
+    "location": "上海",
+    "timezone": "Asia/Shanghai"
+  },
+  "constraints": {
+    "geo_scope": [
+      "global"
+    ],
+    "remote_only": false,
+    "max_onsite_hours": 24,
+    "language": "en",
+    "exclude_red_lines": [
+      "entry_fee",
+      "voting_ranked",
+      "on_camera_required",
+      "media_as_subject"
+    ],
+    "min_cash": 0,
+    "max_hours_per_deal": 40,
+    "deadline_window_days": null
+  },
+  "capacity": {
+    "hours_per_week": 15,
+    "today_hours_left": 2,
+    "budget": 0,
+    "team_size": 1
+  },
+  "goals": {
+    "primary": [
+      "portfolio",
+      "cash"
+    ],
+    "secondary": [
+      "credibility"
+    ]
+  },
+  "weights": {
+    "cash": 0.1,
+    "structure": 0.1,
+    "ev": 0.05,
+    "geo": 0.05,
+    "access": 0.1,
+    "effort": 0.15,
+    "time": 0.05,
+    "evidence": 0.05,
+    "competition": 0.05,
+    "strategic": 0.3
+  },
+  "output": {
+    "language": "zh",
+    "daily": true,
+    "weekly": true,
+    "dashboard": true,
+    "notify": [
+      "none"
+    ]
+  }
+}

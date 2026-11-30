@@ -1,0 +1,3749 @@
+{
+  "version": 5,
+  "updated_at": "2026-12-01",
+  "sources": [
+    {
+      "id": "tianchi",
+      "name": "阿里云天池（赛事）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tianchi.aliyun.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 9,
+      "note": "scanned｜天池 v3 API 抓取"
+    },
+    {
+      "id": "aliyun-dev",
+      "name": "阿里云开发者社区（大赛/活动）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.aliyun.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "tencent-cloud",
+      "name": "腾讯云开发者社区（大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://cloud.tencent.com/developer",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "opened"
+    },
+    {
+      "id": "huawei-dev",
+      "name": "华为云开发者大赛",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.huaweicloud.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial：首页仅 3 个推荐赛——中国青年揭榜挂帅·华为赛道（报名截止 2026-06-30）、2026 华为软件精英挑战赛（报名截止 2026-04-09，总奖金 68 万）、华为算法挑战赛（每期 ¥100,000，已在台账）；/competition/all、/competition/list 只有一个空壳标题。无当前在招赛。"
+    },
+    {
+      "id": "volcengine",
+      "name": "火山引擎（活动/大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.volcengine.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：火山杯大赛大厅服务端渲染可读。进行中的 7 场均为企业/校园专属（国新证券、利安人寿、华正新材、上海财经大学、北京泛雅、方太、Nexchip），非公开个人可报名；首届火山「AI安全攻防」挑战赛提交 2026-06-15 已截止。"
+    },
+    {
+      "id": "coze-cn",
+      "name": "扣子 Coze（生态/大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.coze.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_js：首页为 SPA 壳；检索到的「Show me！扣子AI挑战赛」报名表单（bytedance.larkoffice.com）显示「该问卷不在填写有效期内」，无法报名。"
+    },
+    {
+      "id": "baidu-aistudio",
+      "name": "百度飞桨 AI Studio 大赛",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://aistudio.baidu.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_login：列表页 SPA 只输出 logo；/api/competition/list 被 302 到 loginmid 登录页，无法匿名读取赛事与奖金。"
+    },
+    {
+      "id": "alipay-tbox",
+      "name": "支付宝百宝箱 / 蚂蚁生态",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tbox.alipay.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_js：官方赛事指南文档在语雀，页面只返回标题。旁证：蚂蚁 GPASS AI 眼镜智能体开发者大赛（总奖金池 15 万+，金奖最高 2.5 万）7 月中下旬已在上海路演颁奖，已结束；文内另有高校赛事指南（学生限定）。"
+    },
+    {
+      "id": "jd-cloud",
+      "name": "京东云 / 言犀",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.jdcloud.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 0,
+      "note": "no_result"
+    },
+    {
+      "id": "xfyun",
+      "name": "科大讯飞开放平台（iFlytek 大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://challenge.xfyun.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：2026 iFLYTEK AI 开发者大赛赛题列表服务端渲染，AI 算法赛/AI 应用赛两个频道均显示「赛题上新中，请保持关注」，当前 0 条在招赛题（仅提示提交作品可领 30 元礼品卡，非现金）。"
+    },
+    {
+      "id": "zhipu",
+      "name": "智谱开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.zhipuai.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked_js：官网首页可读但只有模型/产品介绍，open.bigmodel.cn 的 /event 与 /activity 只返回「Please enable JavaScript」。检索到两条现金赛事：FlagOS×智谱 72 小时算子赏金挑战赛（2026-07 WAIC 期间已办）与 z.ai「A Room for Claw」创新社会实验（奖金 3万/2万/1万，团队≤3人，入选后包机），二者均只有公众号/小红书口径，官方赛程页与截止无法核实。当前无已验证的在招纯现金赛。"
+    },
+    {
+      "id": "moonshot",
+      "name": "月之暗面 Kimi 开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.moonshot.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 0,
+      "note": "no_result"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax 开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.minimaxi.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 0,
+      "note": "no_result"
+    },
+    {
+      "id": "sensetime",
+      "name": "商汤科技",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.sensetime.com",
+      "cadence_days": 30,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok：官网新闻详情页服务端渲染可读（legacy.sensetime.com/cn/news-detail/*）。商汤小浣熊 × Datawhale 首届 OPC 能力挑战赛（现金总奖池 55 万、最高单项 10 万、赛道一每周创作奖 400 名额×66 元）的活动页 community.xiaohuanxiong.com/2026-spring 明示「活动已结束」，赛季 2026-05-27 起、周打卡至 06-23。另一条 Seko 2026 年度 AI 短片计划作品主体为视频。当前无在招纯现金赛。"
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA 开发者计划",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.nvidia.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok：主页可读但无赛事频道，/contests 与 /events 均 404。在招赛为 NVIDIA × LangChain「Generative AI Agents Developer Contest」（nvidia.com/en-us/ai-data-science/generative-ai/developer-contest-with-langchain/），奖品为 2×RTX 4090、1×RTX 4080 SUPER、LangSmith credits、DLI 课程与周边，均非现金；且须公开发社交帖（X/LinkedIn/Instagram 带话题）+ 提交 demo 视频。无纯现金赛事。"
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭 ModelScope",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://modelscope.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 10,
+      "note": "scanned｜ModelScope API 抓取（partial）"
+    },
+    {
+      "id": "openanolis",
+      "name": "龙蜥社区 OpenAnolis",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://openanolis.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "partial：官网已收敛为代码库/活动页，可读但无当前现金赛；SkillHub 二期在台账，另两处参与（开放原子大赛 Agentic OS 赛题、第二届 CIE 全国 RISC-V 大赛 2026-07 开赛）报名窗口均已过。"
+    },
+    {
+      "id": "cvmart",
+      "name": "极市平台（视觉赛事）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.cvmart.net",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "blocked｜极市打榜列表为 SPA（/api/competition/list 返回 HTML 壳）；需浏览器或登录态，标 blocked，改人工/搜索"
+    },
+    {
+      "id": "wechat-dev",
+      "name": "微信开放社区（活动）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developers.weixin.qq.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked_js：community 首页只返回空壳（剥标签后正文长度 1）。旁证：2026 微信小程序开发大赛（WAIC Future Tech 联合，总奖池 49 万：一等 10万×1、二等 5万×3、三等 3万×6、优秀 AI 作品专项 2万×3；单人可报、每队≤3 人、作品须为已上线小程序）报名 2026-07-17 至 2026-10-17 已截止，11 月已进入分赛区决赛/全国总决赛。当前无在招现金赛。"
+    },
+    {
+      "id": "xhs",
+      "name": "小红书（官方活动/品牌赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.xiaohongshu.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩（创作/技术活动）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.bilibili.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；AI创造公开赛S2开放，官方截止未公布（滚动）；活动页JS渲染"
+    },
+    {
+      "id": "juejin",
+      "name": "掘金（技术活动/征文）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://juejin.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-30",
+      "found_last": 2,
+      "note": "ok"
+    },
+    {
+      "id": "cxcyds",
+      "name": "中国创新创业大赛",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.cxcyds.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_http_only：HTTPS 主页 fetch failed，HTTP 可访问；第十五届地方赛报名2026-06-30截止，总决赛2026-12-02/03，2027赛季（第十六届）方案未发布"
+    },
+    {
+      "id": "mohrss",
+      "name": "人社部（中国创翼）",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.mohrss.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 0,
+      "note": "省赛、市赛均在 2026 年上半年完成（浙江省决赛 2026-07 收官），当前不可报名"
+    },
+    {
+      "id": "chinatorch",
+      "name": "科技部火炬中心",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.chinatorch.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：通知栏无在报赛事；体育科技创新需求揭榜2026-10-31截止；创新挑战赛站点 challenge.chinatorch.gov.cn 返回403"
+    },
+    {
+      "id": "miit",
+      "name": "工信部（工业文化/赛事）",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.miit.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：首页/政策/公示栏未见在报赛事；创客中国第十二届只征集办赛计划（2026-11-20截止）"
+    },
+    {
+      "id": "nda",
+      "name": "国家数据局（数据要素大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.nda.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_js_heavy：可访问但栏目多为JS渲染；未见2027“数据要素×”报名公告"
+    },
+    {
+      "id": "zj-rlsbt",
+      "name": "浙江省人社厅",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://rlsbt.zj.gov.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：公示公告/政策栏为招聘与政策文件，无在报赛事"
+    },
+    {
+      "id": "zj-kjt",
+      "name": "浙江省科技厅",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://kjt.zj.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：通知通告栏为国家重点研发计划等项目申报，无在报赛事；火炬杯浙江赛区9月已收官"
+    },
+    {
+      "id": "hz-hrss",
+      "name": "杭州市人社局",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://hrss.hangzhou.gov.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：第十届中国杭州大学生创业大赛仅见宣传推广采购公告（2026-11-27），报名未开"
+    },
+    {
+      "id": "hz-kjj",
+      "name": "杭州市科技局",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://kj.hangzhou.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：文件通知栏为创新创业大讲堂、科技保险补助等，无现金赛事"
+    },
+    {
+      "id": "yuhang",
+      "name": "余杭区政府（人才/产业）",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.yuhang.gov.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：海创未来常态化受理；区商务局第四批创新创业项目评审申报11-27 24:00截止"
+    },
+    {
+      "id": "hackertrip",
+      "name": "HackerTrip 赛事聚合",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://hackertrip.space/explore",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_spa"
+    },
+    {
+      "id": "huodongxing",
+      "name": "活动行",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.huodongxing.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）。站内搜索 /search?q=黑客松 返回「找到相关结果 0 个」，搜索结果为前端渲染，未能取到赛事列表。"
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.jiqizhixin.com",
+      "cadence_days": 3,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；文章页需登录，列表与搜索可读；发现PAYATHON，其余赛事已截止/学生限定"
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.qbitai.com",
+      "cadence_days": 3,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；活动页可读；鲸锐AI创作大赛11-22已截止，MEET2027/年度榜单无现金"
+    },
+    {
+      "id": "36kr",
+      "name": "36 氪（创投/大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://36kr.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked；首页触发火山引擎安全检测（HTTP 200但反爬），仅搜索结果与腾讯新闻转载可读；无纯现金赛事"
+    },
+    {
+      "id": "cyzone",
+      "name": "创业邦",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.cyzone.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；活动页可读；DEMO CHINA 2026已于9-22结束，近期均为大会/榜单无现金赛"
+    },
+    {
+      "id": "devpost",
+      "name": "Devpost（海外，现金奖金）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://devpost.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 62,
+      "note": "scanned｜Devpost API 抓取"
+    },
+    {
+      "id": "devfolio",
+      "name": "Devfolio（海外）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://devfolio.co",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: 23 个开放报名，绝大多数为印度线下学生赛；唯一在线现金赛 promptwaves 奖金数据自相矛盾（描述称 €10,000，奖品数据为 INR 40,000×3），未入选"
+    },
+    {
+      "id": "lablab",
+      "name": "lablab.ai（海外 AI 黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://lablab.ai",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: 已更名为 Starfield Labs（starfieldlabs.ai），首页明确 No hackathon is open right now，0 条"
+    },
+    {
+      "id": "butian",
+      "name": "补天漏洞响应平台",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "community",
+      "url": "https://www.butian.net",
+      "cadence_days": 3,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "ok"
+    },
+    {
+      "id": "vulbox",
+      "name": "漏洞盒子",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "community",
+      "url": "https://www.vulbox.com",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_spa"
+    },
+    {
+      "id": "hackerone",
+      "name": "HackerOne（海外漏洞赏金）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://www.hackerone.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_spa"
+    },
+    {
+      "id": "bugcrowd",
+      "name": "Bugcrowd（海外漏洞赏金）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://www.bugcrowd.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: 列表可见 18 个卡片，全部为 Completed（最新为 ARC White-Box 2026），active 过滤无结果，无当前开放现金赛"
+    },
+    {
+      "id": "algora",
+      "name": "Algora（开源 bounty）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://algora.io",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_pivoted_no_bounty"
+    },
+    {
+      "id": "issuehunt",
+      "name": "IssueHunt（开源 bounty）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://issuehunt.io",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_pivoted_spa"
+    },
+    {
+      "id": "gitcoin",
+      "name": "Gitcoin（开源赏金/资助）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://www.gitcoin.co",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_no_open_round"
+    },
+    {
+      "id": "ospp",
+      "name": "开源之夏（带津贴项目）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "community",
+      "url": "https://summer-ospp.ac.cn",
+      "cadence_days": 30,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_season_closed"
+    },
+    {
+      "id": "proginn",
+      "name": "程序员客栈（技术众包）",
+      "kinds": [
+        "bounty"
+      ],
+      "type": "community",
+      "url": "https://www.proginn.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_no_public_bounty"
+    },
+    {
+      "id": "chinachallenge",
+      "name": "中国创新挑战赛（科技部火炬）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.chinatorch.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked: 列表由前端异步加载，服务端 HTML 无赛事数据，未能核实当前开放条目"
+    },
+    {
+      "id": "chinatorch-ts",
+      "name": "火炬中心「揭榜挂帅」专栏",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.chinatorch.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：通知栏无在报赛事；体育科技创新需求揭榜2026-10-31截止；创新挑战赛站点 challenge.chinatorch.gov.cn 返回403"
+    },
+    {
+      "id": "miit-ts",
+      "name": "工信部「揭榜挂帅」",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.miit.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：通知栏无在报赛事；体育科技创新需求揭榜2026-10-31截止；创新挑战赛站点 challenge.chinatorch.gov.cn 返回403"
+    },
+    {
+      "id": "zj-kjt-ts",
+      "name": "浙江省科技厅（揭榜挂帅）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.zj.gov.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：通知通告栏为国家重点研发计划等项目申报，无在报赛事；火炬杯浙江赛区9月已收官"
+    },
+    {
+      "id": "gd-kjt",
+      "name": "广东省科技厅（揭榜挂帅）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://gdstc.gd.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；首页与通知公告近20条均为重点领域研发计划申报、高企公示、基金立项公示，无开放的个人可参与揭榜挂帅/现金赛"
+    },
+    {
+      "id": "js-kjt",
+      "name": "江苏省科技厅（揭榜挂帅）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kxjst.jiangsu.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_closed"
+    },
+    {
+      "id": "sh-kjj",
+      "name": "上海市科委（揭榜挂帅）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://stcsm.sh.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；2026 科技攻关揭榜挂帅第二批报名 2026-08-26 已截止，第一批（2026-06-25 发布）亦结束；近期开放的是需法人单位的重点专项申报"
+    },
+    {
+      "id": "bj-kw",
+      "name": "北京市科委（揭榜挂帅）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kw.beijing.gov.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；2026“AI+”方向揭榜挂帅申报 2026-09-23 18:00 已截止，新兴领域融合第二批揭榜挂帅已进入拟立项公示，无新开放现金赛"
+    },
+    {
+      "id": "cast-kc",
+      "name": "中国科协「科创中国」",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.cast.org.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok_no_bounty_entry"
+    },
+    {
+      "id": "huawei-challenge",
+      "name": "华为难题揭榜（黄大年茶思屋）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "bigtech",
+      "url": "https://www.chaspark.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked: 列表由前端异步加载，服务端 HTML 无赛事数据，未能核实当前开放条目"
+    },
+    {
+      "id": "wechat-mp",
+      "name": "微信公众号（原创/流量主/征集）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://mp.weixin.qq.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked_captcha：多篇B级公众号原文触发验证码，未能取正文，仅采用标题级信息"
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条号（创作激励）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://mp.toutiao.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "ok"
+    },
+    {
+      "id": "baijiahao",
+      "name": "百家号（创作激励）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://baijiahao.baidu.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；创作激励本身是流量分成不计；活动中心发现百度AI互动剧创作大赛，另见学生限定的S5专项赛"
+    },
+    {
+      "id": "xhs-creator",
+      "name": "小红书创作者激励",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://creator.xiaohongshu.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "bilibili-creator",
+      "name": "B 站创作激励",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://member.bilibili.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎（盐选/征稿）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.zhihu.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked"
+    },
+    {
+      "id": "juejin-camp",
+      "name": "掘金征文/创作者激励",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://juejin.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 2,
+      "note": "ok"
+    },
+    {
+      "id": "csdn-blog",
+      "name": "CSDN 征文/付费专栏",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.csdn.net",
+      "cadence_days": 14,
+      "last_checked": "2026-11-30",
+      "found_last": 2,
+      "note": "ok"
+    },
+    {
+      "id": "infoq-write",
+      "name": "InfoQ 写作/征文",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.infoq.cn",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked"
+    },
+    {
+      "id": "tencent-cloud-write",
+      "name": "腾讯云社区征文",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://cloud.tencent.com/developer",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "opened"
+    },
+    {
+      "id": "aliyun-write",
+      "name": "阿里云社区征文",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.aliyun.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "shipinhao",
+      "name": "微信视频号创作激励",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://channels.weixin.qq.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "partial"
+    },
+    {
+      "id": "competehub",
+      "name": "CompeteHub / AI赛事通（全球 AI 竞赛聚合，含中国区）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://competehub.dev/zh/regions/China/All",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）。中文详情页可直读（/zh/competitions/<id>，含奖金、起止日、赛题摘要）；/zh/competitions 列表页一次 SSL 中断，未再做重试。列表以海外赛为主（Devpost/Luma/Zindi/Unstop/DoraHacks），国内条目多为华为系。"
+    },
+    {
+      "id": "ai-contest-radar",
+      "name": "AI 赛事雷达（GitHub 每日自动聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://github.com/ye4wzp/ai-contest-radar",
+      "cadence_days": 3,
+      "last_checked": "2026-11-30",
+      "found_last": 200,
+      "note": "scanned｜AI 赛事雷达 data.js 200 条"
+    },
+    {
+      "id": "v2ex-ai-contest",
+      "name": "V2EX「AI 赛事通」月汇总帖",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://global.v2ex.co",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "ok"
+    },
+    {
+      "id": "saikr",
+      "name": "赛氪（大学生竞赛/奖金公告）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.saikr.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）但为纯 SPA（HTML 仅 4.5KB）；/api/contest/list 返回 500、api.saikr.com 返回 503，未能取到赛事列表。"
+    },
+    {
+      "id": "cnchuangsai",
+      "name": "创赛网（大学生双创竞赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.cnchuangsai.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）。内容以设计/摄影/书画/学科知识竞赛为主（澳门概念艺术设计奖、ICCC 文化设计大赛、手机摄影大赛、华盛顿摄影大赛等），作品主体为图像/设计且多为学生向，撞红线。"
+    },
+    {
+      "id": "cchccc",
+      "name": "创成汇（创新创业大赛报名聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.cchccc.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）。首页「创新创业大赛」条目多为 2025 届（宜兴太湖湾、沛县、滨州等，报名均已截止），2026 第九届云智基地为 2026-08-18 至 08-31 已结束；且其「奖金金额」多为场地政策/人才计划/专项资金折算，不是现金。汇新杯页（matchIntroduce）为早届，页面无本届日期与截止。"
+    },
+    {
+      "id": "supermatch",
+      "name": "SuperMatch（网安比赛聚合，微信搜一搜可达）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked；站点为纯JS SPA，静态抓取仅有标题无赛事列表；微信搜一搜文章mp.weixin.qq.com不可直接抓取"
+    },
+    {
+      "id": "nowcoder",
+      "name": "牛客竞赛（技术/算法赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.nowcoder.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok；报名列表可读；均为Rating/牛币/周边，无现金奖金；集训营为付费"
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国（活动/征文）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.oschina.net",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "opened"
+    },
+    {
+      "id": "mlh",
+      "name": "Major League Hacking（海外学生黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://mlh.io",
+      "cadence_days": 14,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: 跳转 mlh.com，2027 赛季列表均为学生线下黑客松（HackEPS/HackSheffield/Hack Canada 等），无纯现金且不满足学生/到场条件，0 条"
+    },
+    {
+      "id": "aliyun-tongyi",
+      "name": "阿里通义 / 百炼生态活动",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tongyi.aliyun.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 2,
+      "note": "ok"
+    },
+    {
+      "id": "tencent-hunyuan",
+      "name": "腾讯混元 / 元器",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://hunyuan.tencent.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok：元器首页公告原文「因业务调整，元器平台将于 2026 年 11 月 09 日 停止服务」，旧版智能体创建入口已停、正在迁移至腾讯云智能体开发平台 ADP；hunyuan.tencent.com 为 SPA（sitemap/robots 均回壳），未见在招现金赛。该源当前无可参与项。"
+    },
+    {
+      "id": "huawei-community",
+      "name": "华为云社区 / 博客公告",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://bbs.huaweicloud.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok：博客详情页服务端渲染可读。/blogs/491289 openJiuwen 智能体创新大赛（奖金 1/2/3 等奖 3 万/2 万/1 万，入围 1000×25），创意提交 2026-10-30 已截止；论坛帖页为 JS 壳，华为算法挑战赛第 37 期（15 万奖金池）只能读到标题。"
+    },
+    {
+      "id": "hiascend",
+      "name": "华为昇腾社区",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.hiascend.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-26",
+      "found_last": 1,
+      "note": "ok"
+    },
+    {
+      "id": "doubao",
+      "name": "豆包 / 火山方舟",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.doubao.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-20",
+      "found_last": 1,
+      "note": "ok"
+    },
+    {
+      "id": "meituan-tech",
+      "name": "美团技术团队（技术赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tech.meituan.com",
+      "cadence_days": 30,
+      "last_checked": "2026-11-20",
+      "found_last": 0,
+      "note": "no_result"
+    },
+    {
+      "id": "xiaomi-dev",
+      "name": "小米开发者平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://dev.mi.com",
+      "cadence_days": 30,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "partial：dev.mi.com 无赛事频道（sitemap 404，站内为应用商店审核/文档/金米奖）。小米赛事在 openvela.com/#/contest：2026 首届 openvela AI 硬件全球开发者大赛，报名 6-08 起、作品提交 2026-09-20 截止、决赛答辩 11-07~08 已在北京小米科技园举行，官方奖项只列一/二/三等奖与专项奖名称及非现金权益，未公布现金金额。当前无在招纯现金赛。"
+    },
+    {
+      "id": "oppo-dev",
+      "name": "OPPO 开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.oppomobile.com",
+      "cadence_days": 30,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked_js：站点为 federation SPA 壳，robots.txt / sitemap.xml 均回同一 HTML。站内可检索到的征稿类活动为「乐划锁屏插画大赏」等主题/插画设计赛事（作品主体为图像，触红线）；2026 OPPO 开发者大会已于 9 月 17 日在珠海举行。未见在招的纯现金开发者赛。"
+    },
+    {
+      "id": "vivo-dev",
+      "name": "vivo 开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://dev.vivo.com.cn",
+      "cadence_days": 30,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "blocked_js：首页只返回标题壳，robots.txt 为空。站内可定位到的赛事/征集为 /promote/ithemes（主题与壁纸设计）及第三届 AIGC 创新赛（面向青年开发者、作品主体为 AIGC 图像/视频）。未见在招的纯现金开发者赛。"
+    },
+    {
+      "id": "honor-dev",
+      "name": "荣耀开发者",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.honor.com",
+      "cadence_days": 30,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok：活动页可定位（SPA，正文需 JS）。2026 荣耀创客先锋赛（荣耀 × Seeed Studio × 柴火创客空间，软硬件双赛道）作品征集 2026-10-31 截止、11 月评选、12 月公示；奖项为荣耀 Robot Phone / Magic8 系列 / MagicPad 3 / 手表 5 Ultra 及周边与权益，均非现金；另设「优秀话题传播奖」按小红书点赞量（≥10）评选。当前无在招纯现金赛。"
+    },
+    {
+      "id": "openatom",
+      "name": "开放原子开源基金会",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.openatom.org",
+      "cadence_days": 14,
+      "last_checked": "2026-12-01",
+      "found_last": 1,
+      "note": "scanned｜开放原子 API 分页抓取"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian 开发者社区（Codegeist 等）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://community.atlassian.com",
+      "cadence_days": 14,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "ok：Discourse 站，.json 接口可匿名读。在招现金赛仅 Codegeist 2026（宣布于 2026-10-28）：$120,000 总奖池，三赛道（Software teams / Business teams / Specialized industries），另设 4 个 $1,500 专项奖（Best Rovo Agent、Best MCP App、Best Teamwork Graph Integration、Best Marketplace Published App），截止 2026-12-22 12:00 PT，可单人参赛、免费开发者站点。该赛已在台账 overseas.json，按去重规则不计入本次条目。"
+    },
+    {
+      "id": "cnmaker",
+      "name": "创客中国（工信部中小企业创新创业大赛 HUB）",
+      "kinds": [
+        "race"
+      ],
+      "type": "gov",
+      "url": "https://www.cnmaker.org.cn",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打开（200）。首页「赛事推荐」可见第十一届专题赛/区域赛条目，状态均为「已结束」（第十一届未来智能、高端科学仪器、视觉智能等，2026-04 起）；「找赛事」页 ds/compe_review.html 为 AJAX 模板渲染（返回 {{item.title}} 占位），翻不到可报名列表。未取到截止 ≥2026-11-28 的可报名赛事。"
+    },
+    {
+      "id": "52jingsai",
+      "name": "我爱竞赛网（大学生竞赛聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.52jingsai.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "ok"
+    },
+    {
+      "id": "huodongjia",
+      "name": "活动家（活动/峰会/赛事聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.huodongjia.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "打不开：连接超时（两次）。"
+    },
+    {
+      "id": "bagevent",
+      "name": "百格活动（活动发布/报名平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.bagevent.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；最新活动均为付费会议/论坛/展会报名（12月多场），无现金奖池赛事"
+    },
+    {
+      "id": "hdb",
+      "name": "互动吧（本地活动/赛事）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.hdb.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "打不开：域名挂 Spaceship 待售页，非互动吧真实站点（互动吧实际域名为 hudongba.com，不在本次源清单）"
+    },
+    {
+      "id": "datafountain",
+      "name": "DataFountain（数据竞赛 HUB，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.datafountain.cn",
+      "cadence_days": 3,
+      "last_checked": "2026-12-01",
+      "found_last": 1,
+      "note": "scanned｜DataFountain API 抓取"
+    },
+    {
+      "id": "datacastle",
+      "name": "DataCastle（数据竞赛 HUB，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.datacastle.cn",
+      "cadence_days": 7,
+      "last_checked": "2026-12-01",
+      "found_last": 10,
+      "note": "scanned"
+    },
+    {
+      "id": "biendata",
+      "name": "Biendata（AI 数据竞赛 HUB）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.biendata.com",
+      "cadence_days": 7,
+      "last_checked": "2026-12-01",
+      "found_last": 10,
+      "note": "scanned"
+    },
+    {
+      "id": "segmentfault",
+      "name": "SegmentFault 活动（技术赛事/黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://segmentfault.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；进行中仅 IOTE 2027 展会报名（2027-09-01），其余为过往活动，无在招现金赛"
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee 活动（开源赛事/悬赏）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://gitee.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；/activities 返回 404，站内未找到在办现金赛事入口"
+    },
+    {
+      "id": "atomgit",
+      "name": "AtomGit 活动（开源赛事/悬赏）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://atomgit.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；/activities 返回 404；站内仅见已结束的昇腾 Model-Agent 大赛仓库（赛期 2026-04-30~05-30、第二季 14.4万奖金亦已结束）"
+    },
+    {
+      "id": "aicrowd",
+      "name": "AIcrowd（海外 AI 竞赛 HUB，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.aicrowd.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: 列表可见 18 个卡片，全部为 Completed（最新为 ARC White-Box 2026），active 过滤无结果，无当前开放现金赛"
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle Competitions（海外数据竞赛，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.kaggle.com/competitions",
+      "cadence_days": 3,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked: 列表页仅 JS 壳；公开 API /api/v1/competitions/list 返回 401，内部 ListCompetitions 返回 Bad request，无 Kaggle 凭证，未能核实任何条目"
+    },
+    {
+      "id": "topcoder",
+      "name": "Topcoder Challenges（海外，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.topcoder.com/challenges",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "ok: v6 API 拉取 150 条，ACTIVE 仅 2 个；Combinator: Best-of-All Submission Agent（$600 现金）已于 2026-11-23 截止，Marathon Match 168 无现金档，故 0 条入选"
+    },
+    {
+      "id": "hackerearth",
+      "name": "HackerEarth Challenges（海外，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.hackerearth.com/challenges",
+      "cadence_days": 7,
+      "last_checked": "2026-11-28",
+      "found_last": 0,
+      "note": "blocked: 列表由前端异步加载，服务端 HTML 无赛事数据，未能核实当前开放条目"
+    },
+    {
+      "id": "zindi",
+      "name": "Zindi（海外数据竞赛，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://zindi.africa",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问；API 取到 9 场开放赛（含 ITU/AMD/IEEE 等），按现金额与资格筛出 4 场"
+    },
+    {
+      "id": "drivendata",
+      "name": "DrivenData（海外社会公益数据竞赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.drivendata.org",
+      "cadence_days": 7,
+      "last_checked": "2026-11-30",
+      "found_last": 0,
+      "note": "ok"
+    },
+    {
+      "id": "hackathoncom",
+      "name": "Hackathon.com（海外黑客松 HUB）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.hackathon.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "可访问但为 JS 渲染，服务端返回仅标题、无赛事清单，未能核实任何在办赛事"
+    },
+    {
+      "id": "kczg",
+      "name": "科创中国·技术需求库（企业需求揭榜，逐条标价）",
+      "kinds": [
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kczg.org.cn",
+      "cadence_days": 3,
+      "last_checked": "2026-11-30",
+      "found_last": 120,
+      "note": "scanned｜科创中国 HTML 列表抓取"
+    },
+    {
+      "id": "gitcode",
+      "name": "GitCode 赛事中心（开源/算法赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://competition.gitcode.com",
+      "cadence_days": 7,
+      "last_checked": "2026-11-29",
+      "found_last": 0,
+      "note": "SPA「加载中…」，静态抓取取不到列表；需登录/JS（blocked）"
+    },
+    {
+      "id": "taikai",
+      "name": "TAIKAI（海外黑客松平台，现金奖池）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://taikai.network",
+      "cadence_days": 7,
+      "last_checked": "",
+      "found_last": 0,
+      "note": ""
+    },
+    {
+      "id": "unstop",
+      "name": "Unstop（印度/全球竞赛与黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://unstop.com",
+      "cadence_days": 7,
+      "last_checked": "",
+      "found_last": 0,
+      "note": ""
+    },
+    {
+      "id": "herox",
+      "name": "HeroX（海外众包挑战/奖金赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.herox.com",
+      "cadence_days": 7,
+      "last_checked": "",
+      "found_last": 0,
+      "note": ""
+    },
+    {
+      "id": "apify-hackathon",
+      "name": "Hackathon Finder（Apify 聚合 Devpost/Devfolio/Unstop/MLH）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://apify.com/alabaster_estate_eo8/hackathon-finder",
+      "cadence_days": 7,
+      "last_checked": "",
+      "found_last": 0,
+      "note": ""
+    },
+    {
+      "id": "luma",
+      "name": "Luma（同城/线上活动与黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://lu.ma",
+      "cadence_days": 7,
+      "last_checked": "",
+      "found_last": 0,
+      "note": ""
+    },
+    {
+      "id": "aibetas",
+      "name": "AIBetas 竞赛日历（AIGC 创作赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://aibetas.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AI 赛事雷达在用：AIGC 视频/创作赛日历"
+    },
+    {
+      "id": "mlcontests",
+      "name": "MLContests（Kaggle/Zindi/Codabench/NeurIPS 聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://mlcontests.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AI 赛事雷达在用：聚合 ML 竞赛"
+    },
+    {
+      "id": "tencent-hackathon",
+      "name": "腾讯云黑客松（官方赛事页）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tch.cloud.tencent.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "腾讯云黑客松（tch 子域）"
+    },
+    {
+      "id": "lanqiao",
+      "name": "蓝桥杯（全国软件和信息技术专业人才大赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.lanqiao.cn",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 在用：通知列表 738 条"
+    },
+    {
+      "id": "ccpc",
+      "name": "CCPC 中国大学生程序设计竞赛",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://ccpc.io",
+      "cadence_days": 30,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 在用：通知+赛程"
+    },
+    {
+      "id": "icpc",
+      "name": "ICPC 亚洲区域赛（北大总部公告）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://icpc.pku.edu.cn",
+      "cadence_days": 30,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 在用"
+    },
+    {
+      "id": "heywhale",
+      "name": "和鲸 Heywhale（数据科学竞赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.heywhale.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 在用：528 场"
+    },
+    {
+      "id": "raicom",
+      "name": "睿抗 RAICOM（机器人/人工智能赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.raicom.com.cn",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 在用：赛季制"
+    },
+    {
+      "id": "hack2skill",
+      "name": "Hack2Skill（印度/全球黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://hack2skill.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "reskill",
+      "name": "ReSkill（黑客松平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://reskilll.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "whereuelevate",
+      "name": "WhereUElevate（黑客松聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://whereuelevate.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "devnovate",
+      "name": "Devnovate（黑客松平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://devnovate.co",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "dorahacks",
+      "name": "DoraHacks（Web3 黑客松/赏金）",
+      "kinds": [
+        "race",
+        "bounty"
+      ],
+      "type": "overseas",
+      "url": "https://dorahacks.io",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源；有奖金"
+    },
+    {
+      "id": "colosseum",
+      "name": "Colosseum（Solana 黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.colosseum.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "encodeclub",
+      "name": "Encode Club（Web3 黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.encode.club",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "ethglobal",
+      "name": "ETHGlobal（以太坊黑客松）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://ethglobal.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源；有奖金"
+    },
+    {
+      "id": "ethstars",
+      "name": "ETHStars（黑客松/赏金）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://ethstars.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 聚合源"
+    },
+    {
+      "id": "hackathon-api",
+      "name": "hackathon-api（聚合 Devfolio/Unstop/Devpost/MLH/HackerEarth 等 9 平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://github.com/0xarchit/hackathon-api",
+      "cadence_days": 3,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "hackathons-ics 在用：Go 服务 /api/v1/hackathons"
+    },
+    {
+      "id": "gov-bj-rsj",
+      "name": "北京市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.beijing.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社局门户；就业创业/创业大赛（含“中国创翼”北京市选拔）发布口"
+    },
+    {
+      "id": "gov-tj-hrss",
+      "name": "天津市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.tj.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-tj-kxjs",
+      "name": "天津市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kxjs.tj.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技局门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-he-rst",
+      "name": "河北人社网（河北省人力资源和社会保障厅）",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.hebei.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口；JS渲染单页应用，首屏HTML为加载壳，浏览器可正常打开"
+    },
+    {
+      "id": "gov-he-kjt",
+      "name": "河北省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.hebei.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-sx-rst",
+      "name": "山西省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.shanxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-sx-kjt",
+      "name": "山西省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.shanxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-nm-rst",
+      "name": "内蒙古自治区人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.nmg.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-nm-kjt",
+      "name": "内蒙古自治区科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.nmg.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-ln-rst",
+      "name": "辽宁省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.ln.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-ln-kjt",
+      "name": "辽宁省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.ln.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-jl-hrss",
+      "name": "吉林省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.jl.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-jl-kjt",
+      "name": "吉林省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.jl.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-hlj-hrss",
+      "name": "黑龙江省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.hlj.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-hlj-kjt",
+      "name": "黑龙江省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.hlj.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-sh-rsj",
+      "name": "上海市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.sh.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-js-jshrss",
+      "name": "江苏省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://jshrss.jiangsu.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-ah-hrss",
+      "name": "安徽省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.ah.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-ah-kjt",
+      "name": "安徽省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.ah.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-fj-rst",
+      "name": "福建省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.fujian.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-fj-kjt",
+      "name": "福建省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.fujian.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-jx-rst",
+      "name": "江西省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.jiangxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-jx-kjt",
+      "name": "江西省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.jiangxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-sd-hrss",
+      "name": "山东省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.shandong.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-sd-kjt",
+      "name": "山东省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "http://kjt.shandong.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口；该站443端口不可用，仅HTTP可访问"
+    },
+    {
+      "id": "gov-ha-hrss",
+      "name": "河南省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.henan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-ha-kjt",
+      "name": "河南省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.henan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-hb-rst",
+      "name": "湖北省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.hubei.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-hb-kjt",
+      "name": "湖北省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.hubei.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-hn-rst",
+      "name": "湖南省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.hunan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-hn-kjt",
+      "name": "湖南省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.hunan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-gd-hrss",
+      "name": "广东省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.gd.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-gx-rst",
+      "name": "广西壮族自治区人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "http://rst.gxzf.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口；443端口被拦截，仅HTTP可访问"
+    },
+    {
+      "id": "gov-gx-kjt",
+      "name": "广西壮族自治区科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "http://kjt.gxzf.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口；443端口被拦截，仅HTTP可访问"
+    },
+    {
+      "id": "gov-hi-hrss",
+      "name": "海南省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.hainan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-hi-dost",
+      "name": "海南省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://dost.hainan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-cq-rlsbj",
+      "name": "重庆市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rlsbj.cq.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-cq-kjj",
+      "name": "重庆市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.cq.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技局门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-sc-rst",
+      "name": "四川省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.sc.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-sc-kjt",
+      "name": "四川省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.sc.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-gz-rst",
+      "name": "贵州省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.guizhou.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-gz-kjt",
+      "name": "贵州省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.guizhou.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-yn-hrss",
+      "name": "云南省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.yn.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-yn-kjt",
+      "name": "云南省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.yn.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-xz-hrss",
+      "name": "西藏自治区人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.xizang.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-xz-sti",
+      "name": "西藏自治区科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://sti.xizang.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-sn-rst",
+      "name": "陕西省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.shaanxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-sn-kjt",
+      "name": "陕西省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.shaanxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-gs-zwfw",
+      "name": "甘肃政务服务网·引进人才服务专区",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://zwfw.gansu.gov.cn/frfw/asmzq/yjrc/index.html",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "省级政务服务网人才专区；人社/科技事项与创业大赛公告入口（如张家川县人社局“创赢未来”创业大赛公告发布于此）；省人社厅唯一官网 rst.gansu.gov.cn、省科技厅 kjt.gansu.gov.cn 及 www.gansu.gov.cn 对本网段返回412（JS挑战WAF，浏览器亦被拦），故改用省政务服务网"
+    },
+    {
+      "id": "gov-qh-rst",
+      "name": "青海省人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.qinghai.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-qh-kjt",
+      "name": "青海省科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.qinghai.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-nx-hrss",
+      "name": "宁夏回族自治区人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.nx.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-nx-kjt",
+      "name": "宁夏回族自治区科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.nx.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-xj-rst",
+      "name": "新疆维吾尔自治区人力资源和社会保障厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rst.xinjiang.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "人社厅门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-xj-kjt",
+      "name": "新疆维吾尔自治区科学技术厅",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjt.xinjiang.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
+    },
+    {
+      "id": "gov-ningbo-rsj",
+      "name": "宁波市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.ningbo.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-ningbo-kjj",
+      "name": "宁波市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.ningbo.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-suzhou-hrss",
+      "name": "苏州市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.suzhou.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-suzhou-kjj",
+      "name": "苏州市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.suzhou.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-nanjing-rsj",
+      "name": "南京市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.nanjing.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-nanjing-kjj",
+      "name": "南京市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.nanjing.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-wuxi-hrss",
+      "name": "无锡市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.wuxi.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口；市科技局 kjj.wuxi.gov.cn 无DNS解析，未收录"
+    },
+    {
+      "id": "gov-shenzhen-hrss",
+      "name": "深圳市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.sz.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛/人才引进发布口；市科技创新局 stic.sz.gov.cn 返回521（源站不可用），未收录"
+    },
+    {
+      "id": "gov-guangzhou-rsj",
+      "name": "广州市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.gz.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-guangzhou-kjj",
+      "name": "广州市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.gz.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-dongguan-hrss",
+      "name": "东莞市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://dghrss.dg.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-dongguan-kjj",
+      "name": "东莞市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://dgstb.dg.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-foshan-hrss",
+      "name": "佛山市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.foshan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-foshan-kjj",
+      "name": "佛山市科学技术局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://fskjj.foshan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-chengdu-rc",
+      "name": "成都人才网（成都市人才服务中心）",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.rc114.com/index.aspx",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局所属人才服务中心官网；人才引进/招聘/创业人才服务入口；市人社局 cdhrss.chengdu.gov.cn、市科技局 cdst.chengdu.gov.cn 及 www.chengdu.gov.cn 均返回412（JS挑战WAF），故改用市人才服务中心官网"
+    },
+    {
+      "id": "gov-wuhan-rsj",
+      "name": "武汉市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.wuhan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口"
+    },
+    {
+      "id": "gov-wuhan-kjj",
+      "name": "武汉市科技创新局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://kjj.wuhan.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市科技创新局门户；科技计划/创新创业大赛/揭榜挂帅发布口"
+    },
+    {
+      "id": "gov-xian-hrss",
+      "name": "西安市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://xahrss.xa.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口；市科技局 kjj.xa.gov.cn 无DNS解析，未收录"
+    },
+    {
+      "id": "gov-hefei-xf",
+      "name": "合肥先锋网（中共合肥市委组织部）",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://www.hfxf.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市委组织部党员教育/人才工作平台，含人才政策与创新创业信息；市人社局 rsj.hefei.gov.cn、市科技局 kjj.hefei.gov.cn 及 www.hefei.gov.cn 均返回521（源站不可用），故改用市委组织部先锋网"
+    },
+    {
+      "id": "gov-changsha-rsj",
+      "name": "长沙市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://rsj.changsha.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口；市科技局 kjj.changsha.gov.cn 无DNS解析，未收录"
+    },
+    {
+      "id": "gov-qingdao-hrss",
+      "name": "青岛市人力资源和社会保障局",
+      "kinds": [
+        "race",
+        "grant"
+      ],
+      "type": "gov",
+      "url": "https://hrss.qingdao.gov.cn/",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "市人社局门户；就业创业/创业大赛发布口；市科技局 kjj.qingdao.gov.cn 无DNS解析，未收录"
+    },
+    {
+      "id": "ctftime",
+      "name": "CTFtime（国际 CTF 赛事日历，三条 RSS）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://ctftime.org",
+      "cadence_days": 3,
+      "last_checked": "2026-11-30",
+      "found_last": 20,
+      "note": "scanned｜CTFtime API 抓取"
+    },
+    {
+      "id": "clist-by",
+      "name": "CLIST（算法竞赛元聚合器）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://clist.by",
+      "cadence_days": 3,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AlgoRadar 在用：聚合 Codeforces/AtCoder 等"
+    },
+    {
+      "id": "wevity",
+      "name": "Wevity（韩国竞赛聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.wevity.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "openerai/ai-contest-radar 源"
+    },
+    {
+      "id": "linkareer",
+      "name": "Linkareer（韩国活动/竞赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://linkareer.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "openerai/ai-contest-radar 主源"
+    },
+    {
+      "id": "aifactory",
+      "name": "AI Factory（韩国 AI 竞赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://aifactory.ai",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "openerai/ai-contest-radar 源"
+    },
+    {
+      "id": "hackathonradar",
+      "name": "Hackathon Radar（海外 hackathon 列表发布）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.hackathonradar.com",
+      "cadence_days": 3,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "Hackathon-Radar 项目发布管道；声称 34+ 平台，仅 6 个点名"
+    },
+    {
+      "id": "lanqiao-api",
+      "name": "蓝桥杯（国信蓝桥后端接口）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "http://guoxinlanqiao.com",
+      "cadence_days": 14,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "cn-contest-radar 实测接口域；本网段超时，标 access_note"
+    },
+    {
+      "id": "s17-pdd",
+      "name": "拼多多开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.pinduoduo.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大厂开放平台；关注开发者活动/大赛"
+    },
+    {
+      "id": "s17-netease-game",
+      "name": "网易游戏学堂（赛事/活动）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://game.academy.163.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "网易游戏学院活动"
+    },
+    {
+      "id": "s17-kuaishou",
+      "name": "快手开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.kuaishou.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大厂开放平台活动"
+    },
+    {
+      "id": "s17-didi",
+      "name": "滴滴（开发者/活动）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.didiglobal.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大厂官网；关注赛事/活动"
+    },
+    {
+      "id": "s17-ctrip",
+      "name": "携程开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.ctrip.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大厂开放平台活动"
+    },
+    {
+      "id": "s17-lixiang",
+      "name": "理想汽车",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.lixiang.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "车企；关注算法/智能驾驶赛"
+    },
+    {
+      "id": "s17-xiaopeng",
+      "name": "小鹏汽车",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.xiaopeng.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "车企；关注智能驾驶赛"
+    },
+    {
+      "id": "s17-nio",
+      "name": "蔚来",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.nio.cn/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "车企；关注算法赛"
+    },
+    {
+      "id": "s17-byd",
+      "name": "比亚迪",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.byd.com/cn",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "车企；关注技术赛"
+    },
+    {
+      "id": "s17-dji",
+      "name": "大疆开发者",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.dji.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大疆开发者挑战赛/机甲大师"
+    },
+    {
+      "id": "s17-robomaster",
+      "name": "RoboMaster 机甲大师",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.robomaster.com/zh-CN",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大疆机器人赛（现金奖池）"
+    },
+    {
+      "id": "s17-facepp",
+      "name": "旷视 Face++",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.faceplusplus.com.cn/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "视觉 AI；关注挑战赛"
+    },
+    {
+      "id": "s17-cloudwalk",
+      "name": "云从科技",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.cloudwalk.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "视觉 AI；关注挑战赛"
+    },
+    {
+      "id": "s17-yitu",
+      "name": "依图科技",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.yitutech.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "视觉 AI；关注挑战赛"
+    },
+    {
+      "id": "s17-4paradigm",
+      "name": "第四范式",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.4paradigm.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AI 平台赛"
+    },
+    {
+      "id": "s17-moonshot",
+      "name": "月之暗面 Kimi 开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://platform.moonshot.cn/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "Kimi 开发者活动/赛"
+    },
+    {
+      "id": "s17-baichuan",
+      "name": "百川智能",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://platform.baichuan-ai.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大模型平台活动"
+    },
+    {
+      "id": "s17-lingyi",
+      "name": "零一万物",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://platform.lingyiwanwu.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大模型平台活动"
+    },
+    {
+      "id": "s17-stepfun",
+      "name": "阶跃星辰",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://platform.stepfun.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大模型平台活动"
+    },
+    {
+      "id": "s17-cambricon",
+      "name": "寒武纪",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.cambricon.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AI 芯片；关注开发者赛"
+    },
+    {
+      "id": "s17-horizon",
+      "name": "地平线开发者",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.horizon.auto/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "地平线开发者挑战赛"
+    },
+    {
+      "id": "s17-mthreads",
+      "name": "摩尔线程开发者",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://developer.mthreads.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "GPU 开发者赛"
+    },
+    {
+      "id": "s17-enflame",
+      "name": "燧原科技",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.enflame-tech.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "AI 芯片；关注赛"
+    },
+    {
+      "id": "s17-metax",
+      "name": "沐曦",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.metax-tech.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "GPU；关注开发者赛"
+    },
+    {
+      "id": "s17-iluvatar",
+      "name": "天数智芯",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.iluvatar.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "GPU；关注开发者赛"
+    },
+    {
+      "id": "s17-xhs-open",
+      "name": "小红书开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.xiaohongshu.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "小红书开放平台/活动"
+    },
+    {
+      "id": "s17-dewu",
+      "name": "得物技术",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://tech.dewu.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "得物技术活动"
+    },
+    {
+      "id": "s17-bilibili-open",
+      "name": "哔哩哔哩开放平台",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://open.bilibili.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "B站开放平台/活动"
+    },
+    {
+      "id": "s17-xprize",
+      "name": "XPRIZE（海外挑战赛）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.xprize.org/competitions",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "大额挑战赛；英文红线"
+    },
+    {
+      "id": "s17-challengegov",
+      "name": "Challenge.gov（美国政府挑战）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.usa.gov/challenges",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "美国官方挑战；地区限制需核"
+    },
+    {
+      "id": "s17-codabench",
+      "name": "Codabench（竞赛平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://www.codabench.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "学术基准赛/挑战"
+    },
+    {
+      "id": "s17-codalab",
+      "name": "CodaLab（竞赛平台）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://codalab.lisn.upsaclay.fr/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "学术竞赛平台"
+    },
+    {
+      "id": "s17-devto",
+      "name": "DEV Challenges",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://dev.to/challenges",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "开发者写作/编程挑战"
+    },
+    {
+      "id": "s17-cvpr",
+      "name": "CVPR Workshops/Challenge",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "顶会 workshop challenge"
+    },
+    {
+      "id": "s17-iccv",
+      "name": "ICCV Workshops/Challenge",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://iccv.thecvf.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "顶会 workshop challenge"
+    },
+    {
+      "id": "s17-eccv",
+      "name": "ECCV Workshops/Challenge",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "顶会 workshop challenge"
+    },
+    {
+      "id": "s17-neurips",
+      "name": "NeurIPS Competitions",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://neurips.cc/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "NeurIPS 竞赛/workshop"
+    },
+    {
+      "id": "s17-icml",
+      "name": "ICML Workshops",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://icml.cc/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "顶会 workshop"
+    },
+    {
+      "id": "s17-acl",
+      "name": "ACL 2026",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://2026.aclweb.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "NLP 顶会 challenge"
+    },
+    {
+      "id": "s17-kddcup",
+      "name": "KDD Cup",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.kdd.org/kdd-cup/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "KDD Cup 数据赛"
+    },
+    {
+      "id": "s17-grandchallenge",
+      "name": "Grand Challenge",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://grand-challenge.org/challenges/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "医学影像挑战赛"
+    },
+    {
+      "id": "s17-physionet",
+      "name": "PhysioNet Challenge",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://physionet.org/challenge/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "医疗信号挑战赛"
+    },
+    {
+      "id": "s17-numerai",
+      "name": "Numerai",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://numer.ai/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "量化众包赛（现金）"
+    },
+    {
+      "id": "s17-quantconnect",
+      "name": "QuantConnect",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.quantconnect.com/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "量化策略赛（现金）"
+    },
+    {
+      "id": "s17-phmsociety",
+      "name": "PHM Society（故障预测）",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://phmsociety.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "工业 PHM 挑战赛"
+    },
+    {
+      "id": "s17-americanmade",
+      "name": "American-Made Challenges",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://americanmadeprogram.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "美国能源部挑战；地区限制"
+    },
+    {
+      "id": "s17-agridata",
+      "name": "国家农业科学数据中心",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.agridata.cn/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "农业数据赛"
+    },
+    {
+      "id": "s17-argoverse",
+      "name": "Argoverse",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.argoverse.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "自动驾驶数据集挑战"
+    },
+    {
+      "id": "s17-nuscenes",
+      "name": "nuScenes",
+      "kinds": [
+        "race"
+      ],
+      "type": "community",
+      "url": "https://www.nuscenes.org/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "自动驾驶挑战赛"
+    },
+    {
+      "id": "s17-toutiao-activity",
+      "name": "今日头条（活动中心）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://mp.toutiao.com/profile_v4/activity-center",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "头条创作活动"
+    },
+    {
+      "id": "s17-baijiahao-activity",
+      "name": "百家号（活动中心）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://baijiahao.baidu.com/builder/rc/activity",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "百家号征文/活动"
+    },
+    {
+      "id": "s17-xhs-activity",
+      "name": "小红书（活动中心）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://creator.xiaohongshu.com/activity",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "小红书创作活动"
+    },
+    {
+      "id": "s17-bilibili-member",
+      "name": "B站（创作中心活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://member.bilibili.com/platform/activity",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "B站创作活动"
+    },
+    {
+      "id": "s17-zhihu-activity",
+      "name": "知乎（创作者活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.zhihu.com/creator/activity",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "知乎创作活动"
+    },
+    {
+      "id": "s17-juejin-events",
+      "name": "掘金（活动中心）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://juejin.cn/events",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "掘金征文/活动"
+    },
+    {
+      "id": "s17-csdn-activity",
+      "name": "CSDN（活动中心）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://activity.csdn.net/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "CSDN 征文/活动"
+    },
+    {
+      "id": "s17-infoq-events",
+      "name": "InfoQ（活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.infoq.cn/events",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "InfoQ 写作/活动"
+    },
+    {
+      "id": "s17-tencent-salon",
+      "name": "腾讯云开发者社区（活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://cloud.tencent.com/developer/salon/activities",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "腾讯云社区活动"
+    },
+    {
+      "id": "s17-aliyun-event",
+      "name": "阿里云开发者社区（活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://developer.aliyun.com/group/family/event/",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "阿里云社区活动"
+    },
+    {
+      "id": "s17-channels-activity",
+      "name": "微信视频号（活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://channels.weixin.qq.com/platform/activity",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "视频号创作活动"
+    },
+    {
+      "id": "s17-oschina-event",
+      "name": "开源中国（活动）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.oschina.net/event",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "开源中国活动/征文"
+    },
+    {
+      "id": "aifilmcontests",
+      "name": "AI Film Contests（海外 AI 影像赛聚合）",
+      "kinds": [
+        "race"
+      ],
+      "type": "overseas",
+      "url": "https://aifilmcontests.com",
+      "cadence_days": 7,
+      "last_checked": null,
+      "found_last": 0,
+      "note": "aigc-opportunity-radar 源；作品主体为影像，打 media 标签"
+    }
+  ]
+}

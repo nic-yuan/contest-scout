@@ -1,0 +1,27 @@
+{
+  "cmpt": {
+    "total": 1,
+    "competitions": [
+      {
+        "id": 9001,
+        "title": "Fixture 数据竞赛",
+        "startTime": "2026-11-01T00:00:00.000Z",
+        "endTime": "2026-12-31T15:59:59.000Z",
+        "reward": 90000,
+        "state": "ONLINE",
+        "organizers": [
+          {
+            "name": "Fixture 主办"
+          }
+        ],
+        "tags": [
+          {
+            "nameCn": "数据挖掘"
+          }
+        ],
+        "teams": 12,
+        "users": 30
+      }
+    ]
+  }
+}

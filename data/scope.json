@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-20",
+  "updated_by": "第一步「框定范围」：这是所有扫描与筛选的边界，改它要同步改 assumptions",
+  "geo": {
+    "base": "杭州余杭",
+    "online_ok": true,
+    "onsite": "杭州/上海当天往返，或请假 1–2 天（仅 S/A 档才考虑）；异地其他城市默认不做",
+    "note": "线下按 24h 成本折算，不自动排除"
+  },
+  "eligibility": {
+    "individual": true,
+    "opc_company": true,
+    "company_note": "有已注册公司（注册资本 10 万，无资质、无案例），可承接需企业主体的赛事/课题",
+    "student_only": false,
+    "english_submission": false,
+    "team_max": 3,
+    "team_note": "单人优先；2–3 人可（按 12h 成本）；>3 人强制组队视为硬阻"
+  },
+  "kinds": [
+    "race",
+    "bounty",
+    "grant",
+    "creator"
+  ],
+  "kind_note": "四类都收；某类整类未扫时报告必须显式警告",
+  "time_window_days": 120,
+  "time_note": "只看 120 天内截止或常设/滚动；更远的进附录「范围外」，不默认投入",
+  "cash_policy": {
+    "main": "纯现金（可提现/可转账）",
+    "cash_equiv": "准现金（e 卡/代金券/话费/平台抵扣）单列，不折算、不进主榜",
+    "noncash": "场地/算力/股权/曝光/荣誉只备注，不参与排序"
+  },
+  "budget": {
+    "hours_per_week": 9,
+    "today_hours_left": 2,
+    "max_hours_per_deal": 40,
+    "note": "单场 >40h 只进「大额待评估」"
+  },
+  "source_layers": [
+    "bigtech",
+    "gov",
+    "aggregator",
+    "overseas"
+  ],
+  "source_layers_note": {
+    "bigtech": "大厂/平台官方赛事页（T1，A 级）",
+    "gov": "政府/园区/人社/科技局（T1，A 级）",
+    "aggregator": "聚合站/媒体/社区（T2/T3，只作线索，必须回官方页）",
+    "overseas": "海外平台（英文提交属红线，记录但不推荐）"
+  },
+  "exclusions": {
+    "hard": [
+      "entry_fee",
+      "voting_ranked",
+      "on_camera_required",
+      "media_as_subject",
+      "student_only",
+      "english_only",
+      "region_excluded",
+      "invitation_only",
+      "qualification_required",
+      "age_limit"
+    ],
+    "note": "命中即出局但仍保留在库；是否放弃由用户决定"
+  },
+  "coverage_rules": {
+    "full_sweep_min_sources": 30,
+    "incremental_cadence_days": 7,
+    "claim_full_only_if": "所有 kinds 都有源已扫，且超期源 = 0"
+  }
+}

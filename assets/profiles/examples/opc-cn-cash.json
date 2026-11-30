@@ -1,0 +1,56 @@
+{
+  "version": 6,
+  "identity": {
+    "entity_type": "opc",
+    "registered_capital": 100000,
+    "invoice": true,
+    "location": "杭州",
+    "timezone": "Asia/Shanghai"
+  },
+  "constraints": {
+    "geo_scope": [
+      "city",
+      "province",
+      "national",
+      "global"
+    ],
+    "remote_only": false,
+    "max_onsite_hours": 24,
+    "language": "zh",
+    "exclude_red_lines": [
+      "student_only",
+      "english_only",
+      "on_camera_required"
+    ],
+    "min_cash": 5000,
+    "max_hours_per_deal": 60,
+    "deadline_window_days": null
+  },
+  "capacity": {
+    "hours_per_week": 30,
+    "today_hours_left": 2,
+    "budget": 0,
+    "team_size": 1
+  },
+  "goals": {
+    "primary": [
+      "cash",
+      "portfolio"
+    ],
+    "secondary": []
+  },
+  "weights": {
+    "cash": 0.35,
+    "structure": 0.15,
+    "geo": 0.05,
+    "access": 0.15,
+    "effort": 0.15,
+    "time": 0.05,
+    "evidence": 0.05,
+    "competition": 0.05,
+    "strategic": 0.0,
+    "ev": 0.0
+  },
+  "profile_id": "opc-cn-cash",
+  "notes": "典型画像：OPC 一人公司，现金优先、30h/周、可少量现场、不接受学生/英文/露脸"
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+logs/
+outputs/
+data/staging/
+dist/
+data/raw/
+data/staging/
+data/snapshots/
+data/contests.bak-*.json
+*.log
+.DS_Store

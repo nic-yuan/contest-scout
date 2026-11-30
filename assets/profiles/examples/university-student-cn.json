@@ -1,0 +1,56 @@
+{
+  "version": 6,
+  "identity": {
+    "entity_type": "student",
+    "registered_capital": null,
+    "invoice": false,
+    "location": "中国",
+    "timezone": "Asia/Shanghai"
+  },
+  "constraints": {
+    "geo_scope": [
+      "national",
+      "global"
+    ],
+    "remote_only": false,
+    "max_onsite_hours": 48,
+    "language": "zh",
+    "exclude_red_lines": [
+      "english_only",
+      "entry_fee",
+      "on_camera_required"
+    ],
+    "min_cash": 1000,
+    "max_hours_per_deal": 80,
+    "deadline_window_days": null
+  },
+  "capacity": {
+    "hours_per_week": 20,
+    "today_hours_left": 4,
+    "budget": 50,
+    "team_size": 3
+  },
+  "goals": {
+    "primary": [
+      "cash",
+      "portfolio"
+    ],
+    "secondary": [
+      "credibility"
+    ]
+  },
+  "weights": {
+    "cash": 0.25,
+    "structure": 0.15,
+    "geo": 0.1,
+    "access": 0.15,
+    "effort": 0.1,
+    "time": 0.1,
+    "evidence": 0.1,
+    "competition": 0.05,
+    "strategic": 0.0,
+    "ev": 0.0
+  },
+  "profile_id": "university-student-cn",
+  "notes": "典型画像：大学生创业者。学生身份、可现场、团队≤3、预算低、现金+作品集"
+}

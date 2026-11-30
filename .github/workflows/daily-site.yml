@@ -1,0 +1,36 @@
+name: daily-site
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Refresh matching/daily/dashboard
+        run: python scripts/run_all.py --mode daily --date $(date +%F)
+      - name: Build site
+        run: node site/build.mjs
+      - name: Sync docs
+        run: |
+          cp site/index.html docs/index.html
+          cp site/template.html docs/template.html
+          touch docs/.nojekyll
+      - name: Commit
+        run: |
+          git config user.name "contest-scout-bot"
+          git config user.email "contest-scout-bot@users.noreply.github.com"
+          git add site docs data/contests.json
+          git diff --cached --quiet || (git commit -m "chore: daily site refresh $(date +%F)" && git push)

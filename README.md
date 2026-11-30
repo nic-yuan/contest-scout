@@ -70,6 +70,20 @@ python scripts/run_all.py --mode full --allow-write
 
 **产品本身无默认画像**；偏好是运行时输入，不写进赛事数据。
 
+
+## 自动更新（GitHub Actions）
+
+- `.github/workflows/daily-site.yml`：每天 08:30（北京时间）重建匹配/日报/站点并提交 `site/` + `docs/`
+- `.github/workflows/weekly-full-refresh.yml`：每周日 20:00 全量采集→清洗→评分→重建站点
+- 两个 workflow 都支持 `workflow_dispatch` 手动触发；失败不会提交
+- 站点偏好（画像/对比）保存在浏览器 `localStorage`，可导出/导入 JSON，不上传服务器
+
+## 数据更新频率
+
+- 线上站点：由 daily-site workflow 每天重建
+- 正式台账：由 weekly-full-refresh workflow 每周全量刷新（需 Actions 网络可访问源站）
+- 本地：`scripts/install_schedule.ps1` 可注册 Windows 每日任务
+
 ## 已知局限
 
 - EV 仅少量条目可算（缺概率/名额），其余标 unknown，不估算

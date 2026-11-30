@@ -1660,5 +1660,48 @@ route();
 
 })();
 </script>
+
+<div id="prefsBar" style="position:fixed;left:14px;bottom:14px;z-index:55;display:flex;gap:6px;align-items:center;background:#fff;border:1px solid #e5e6eb;border-radius:9px;padding:6px 8px;box-shadow:0 4px 16px rgba(0,0,0,.08);font-size:12px">
+  <button type="button" class="btn small" id="prefExport">导出偏好</button>
+  <button type="button" class="btn small" id="prefImportBtn">导入偏好</button>
+  <a class="btn small" href="https://github.com/nic-yuan/contest-scout/issues/new?template=feedback.md" target="_blank" rel="noopener">反馈</a>
+  <span id="prefStatus" style="color:#86909c"></span>
+  <input type="file" id="prefFile" accept="application/json" style="display:none">
+</div>
+<script>
+(function(){
+  var KEY = "cs-prefs-v1";
+  function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  function write(){ try { localStorage.setItem(KEY, JSON.stringify({version:1, profile:state.profile, compare:state.compare, showAvoid:state.showAvoid})); } catch(e){} }
+  var origSet = window.setProfile;
+  if (origSet) window.setProfile = function(pid){ origSet(pid); write(); };
+  var origToggle = window.toggleCompare;
+  if (origToggle) window.toggleCompare = function(id){ origToggle(id); write(); };
+  setTimeout(function(){
+    var p = read();
+    if (p.profile) { try { window.setProfile(p.profile); } catch(e){} }
+    if (Array.isArray(p.compare)) { state.compare = p.compare.slice(0,3); if (window.syncCompare) syncCompare(); }
+    var s = document.getElementById("prefStatus"); if (s) s.textContent = "偏好已本地保存";
+  }, 0);
+  document.getElementById("prefExport").onclick = function(){
+    var blob = new Blob([JSON.stringify({version:1, profile:state.profile, compare:state.compare, showAvoid:state.showAvoid}, null, 2)], {type:"application/json"});
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "contest-scout-preferences.json"; a.click();
+  };
+  document.getElementById("prefImportBtn").onclick = function(){ document.getElementById("prefFile").click(); };
+  document.getElementById("prefFile").onchange = function(e){
+    var f = e.target.files && e.target.files[0]; if (!f) return;
+    var r = new FileReader();
+    r.onload = function(){
+      try {
+        var d = JSON.parse(r.result);
+        if (d.profile) window.setProfile(d.profile);
+        if (Array.isArray(d.compare)) { state.compare = d.compare.slice(0,3); syncCompare(); }
+        write(); document.getElementById("prefStatus").textContent = "已导入";
+      } catch(err) { document.getElementById("prefStatus").textContent = "导入失败"; }
+    };
+    r.readAsText(f);
+  };
+})();
+</script>
 </body>
 </html>

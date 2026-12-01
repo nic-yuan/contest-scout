@@ -183,6 +183,8 @@ let template = fs.readFileSync(templatePath, "utf8");
 if (!template.includes(MARKER)) fail("template.html 中找不到数据占位标记");
 template = template.replace(MARKER, json);
 if (template.includes(MARKER)) fail("数据占位标记未被完全替换");
+const buildDate = new Date().toISOString().slice(0, 10);
+template = template.replace(/@@DATA_DATE@@/g, dataset.date).replace(/@@BUILD_DATE@@/g, buildDate);
 
 fs.writeFileSync(outPath, template, "utf8");
 

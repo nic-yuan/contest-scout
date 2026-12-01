@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased (v1.1.0-dev)
+
+- 站点显示动态「数据截至/构建日期」
+- GitHub Actions 失败自动建 Issue（daily/weekly）
+- 版本管理：VERSION、release.py、versioning.md
+
 # v1.0.0 · 2026-12-01
 
 首个可发布基线：

@@ -1703,5 +1703,122 @@ route();
   };
 })();
 </script>
+
+<style>
+.cs-fav{display:inline-flex;gap:6px;flex-wrap:wrap;margin-right:8px}
+.cs-fav button{font:inherit;font-size:12px;padding:4px 8px;border:1px solid var(--line,#e5e6eb);border-radius:7px;background:#fff;cursor:pointer}
+.cs-fav button.on{background:#fff7e6;border-color:#f59e0b;color:#b45309}
+.cs-onboard{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:120;display:flex;align-items:center;justify-content:center;padding:18px}
+.cs-onboard .box{background:#fff;max-width:520px;width:100%;border-radius:14px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.cs-onboard h2{font-size:18px;margin:0 0 6px}
+.cs-onboard p{color:#64748b;font-size:13px;margin:0 0 14px}
+.cs-onboard .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cs-onboard .opt{border:1px solid #e2e8f0;border-radius:10px;padding:10px;cursor:pointer;font-size:13px}
+.cs-onboard .opt:hover{border-color:#2563eb;background:#f8faff}
+.cs-onboard .skip{float:right;font-size:12px;color:#64748b;cursor:pointer;background:none;border:0}
+</style>
+<script>
+(function(){
+  var KEY = "cs-v2", ONB = "cs-onboarded";
+  function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  var saved = read();
+  state.favorites = Array.isArray(saved.favorites) ? saved.favorites.slice() : [];
+  state.decisions = saved.decisions && typeof saved.decisions === "object" ? saved.decisions : {};
+  state.favOnly = false;
+  function save(){
+    try { localStorage.setItem(KEY, JSON.stringify({favorites:state.favorites, decisions:state.decisions})); } catch(e){}
+  }
+  function toastSafe(m){ try { toast(m); } catch(e){} }
+  function isFav(id){ return state.favorites.indexOf(id) >= 0; }
+  function toggleFav(id){
+    var i = state.favorites.indexOf(id);
+    if (i >= 0) { state.favorites.splice(i,1); toastSafe("已取消收藏"); }
+    else { state.favorites.push(id); toastSafe("已收藏"); }
+    save();
+    if (state.route === "contests") renderTable();
+    var foot = document.getElementById("detailFoot");
+    if (foot && foot.querySelector(".cs-fav")) { enhance(id); }
+  }
+  function setDecision(id, v){
+    state.decisions[id] = v; save(); toastSafe(v === "applied" ? "已标记已投" : "已标记放弃");
+    enhance(id);
+  }
+  window.csToggleFav = function(id){ toggleFav(id); };
+  window.csDecision = function(id,v){ setDecision(id,v); };
+  window.csShare = function(id){
+    var base = location.origin + location.pathname;
+    var url = base + "?item=" + encodeURIComponent(id);
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){ toastSafe("链接已复制"); }, function(){ fallback(url); });
+      } else fallback(url);
+    } catch(e){ fallback(url); }
+    function fallback(u){ var ta=document.createElement("textarea"); ta.value=u; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");toastSafe("链接已复制");}catch(e){toastSafe("复制失败，请手动复制");} ta.remove(); }
+  };
+
+  // 收藏过滤：包一层 filteredRows
+  var origFilter = window.filteredRows;
+  if (origFilter) {
+    window.filteredRows = function(){
+      var rows = origFilter();
+      if (state.favOnly) rows = rows.filter(function(x){ return isFav(x.id); });
+      return rows;
+    };
+  }
+  // 详情页操作按钮
+  var origDetail = window.openDetail;
+  function enhance(id){
+    var foot = document.getElementById("detailFoot");
+    if (!foot) return;
+    var old = foot.querySelector(".cs-fav"); if (old) old.remove();
+    var app = state.decisions[id] === "applied", skip = state.decisions[id] === "skipped";
+    var fav = isFav(id);
+    var html = '<span class="cs-fav">' +
+      '<button class="' + (fav ? 'on' : '') + '" onclick="csToggleFav(' + id + ')">' + (fav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
+      '<button class="' + (app ? 'on' : '') + '" onclick="csDecision(' + id + ',\'applied\')">' + (app ? '✓ 已投' : '标记已投') + '</button>' +
+      '<button class="' + (skip ? 'on' : '') + '" onclick="csDecision(' + id + ',\'skipped\')">' + (skip ? '✕ 已放弃' : '放弃') + '</button>' +
+      '<button onclick="csShare(' + id + ')">分享链接</button>' +
+      '</span>';
+    foot.insertAdjacentHTML("afterbegin", html);
+  }
+  if (origDetail) window.openDetail = function(id){ origDetail(id); setTimeout(function(){ enhance(id); }, 0); };
+
+  // 只看收藏
+  var bar = document.getElementById("prefsBar");
+  if (bar) {
+    var lab = document.createElement("label");
+    lab.style.cssText = "display:flex;gap:4px;align-items:center;cursor:pointer";
+    lab.innerHTML = '<input type="checkbox" id="csFavOnly"> 只看收藏';
+    bar.appendChild(lab);
+    lab.querySelector("input").onchange = function(e){
+      state.favOnly = e.target.checked;
+      if (state.route === "contests") renderTable();
+    };
+  }
+
+  // 首次 onboarding
+  function onboard(){
+    if (localStorage.getItem(ONB)) return;
+    var opts = [["mine","现金优先"],["university-student-cn","大学生"],["enterprise-only-cn","企业"],["opc-cn-cash","OPC"]];
+    var html = '<div class="cs-onboard"><div class="box">' +
+      '<button class="skip" id="csSkip">跳过</button>' +
+      '<h2>先选一个画像</h2><p>30 秒选一个，之后可随时切换。画像只存本地，不上传。</p><div class="opts">' +
+      opts.map(function(o){ return '<div class="opt" data-p="'+o[0]+'"><b>'+o[1]+'</b><br><small>按这个口径看推荐</small></div>'; }).join("") +
+      '</div></div></div>';
+    document.body.insertAdjacentHTML("beforeend", html);
+    var box = document.querySelector(".cs-onboard");
+    function close(){ box.remove(); localStorage.setItem(ONB,"1"); }
+    box.querySelector("#csSkip").onclick = close;
+    Array.prototype.forEach.call(box.querySelectorAll(".opt"), function(el){
+      el.onclick = function(){ try{ setProfile(el.getAttribute("data-p")); }catch(e){} close(); };
+    });
+  }
+  setTimeout(onboard, 700);
+
+  // 分享链接直达
+  var item = new URLSearchParams(location.search).get("item");
+  if (item) setTimeout(function(){ try{ window.openDetail(Number(item)); }catch(e){} }, 900);
+})();
+</script>
 </body>
 </html>

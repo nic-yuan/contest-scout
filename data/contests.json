@@ -116,6 +116,13 @@
      "tier": "A",
      "source": "wj.qq.com/s2/28559783/6ddh/ 表单页（动态不可读）+ 央广网/人民网 2026-11-08 通稿",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "status",
+     "value": "A级｜作品提交截止 2026-11-30 23:59 已过（今日 12-01），由 brief.py 按日期判 expired 出局；本轮不改 status 主字段，仅登记事实。11-30 简报中「唯一确定性收益（过审即得 1000 积分＋30 元京东 e 卡）」窗口已关闭。",
+     "tier": "A",
+     "source": "央广网/人民网 2026-11-08 通稿 + 台账 id=1 主字段 + brief.py --today 2026-12-01 日期判定",
+     "checked_at": "2026-12-01"
     }
    ],
    "corrections": [],
@@ -353,6 +360,34 @@
      "tier": "A",
      "source": "hackathon.ugnas.com（绿联官方赛事页，2026-11-30 A级直读）",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜官网 TIMELINE 全文直读复核无变更：11.09—12.07 报名与开发／12-07 初稿作品提交／12.08—12.12 初赛评审并公布 25 强／12.13—12.17 25 强 AI NAS 实机测试（每队独占一台、一个测试日、官方分配远程实机账号）／12-18 决赛作品提交截止／2027-01-09 Winner 公布 & 线下颁奖。初赛提交截止页明确标注 2026.12.07。未见延期 / 关闭 / 改规则公告。",
+     "tier": "A",
+     "source": "hackathon.ugnas.com（绿联官方赛事页，2026-12-01 A 级实时全文直读）",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜奖励政策明细表 TOTAL ¥34,000：第一名 ¥15,000×1／第二名 ¥10,000×1／第三名 ¥5,000×1／创新奖 ¥2,000×2。非现金另列：第一名 AI NAS iDX6011 Pro×1、亚军/季军/创新奖「代言人同款惊喜联接礼盒」，均为实物，不折算金额。prize_ev 沿用台账按奖项结构估的 ¥4,500（未本轮复算，见附录假设声明）。",
+     "tier": "A",
+     "source": "hackathon.ugnas.com（绿联官方赛事页，2026-12-01 A 级实时全文直读）",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜个人或团队均可参加（开发者、AI 爱好者与创作者），无国籍/学生限制；无需提前购买 NAS（入围后官方提供设备与账户）。初赛必交三项：开发规划书（直接填写站内报名表单，无需额外文档）／Skill 功能介绍视频（须演示可运行效果）／Skill 预测试安装包；初稿提交另含 README 与原创声明。决赛须基于真实 UGREEN NAS 环境调试、禁止模拟数据与虚拟演示，交终版安装包＋README/测试材料＋全程真实 NAS 实机 Demo Video。2027-01-09 TOP3 与优秀创意奖须亲临现场领奖（获奖后义务，非报名/交付门槛）。",
+     "tier": "A",
+     "source": "hackathon.ugnas.com（绿联官方赛事页，2026-12-01 A 级实时全文直读）",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "status",
+     "value": "A级｜12-01 复核无状态变更，status 维持 verified。现金结构、双截止、参赛资格与 11-30 记录一致。",
+     "tier": "A",
+     "source": "hackathon.ugnas.com（绿联官方赛事页，2026-12-01 A 级实时全文直读）",
+     "checked_at": "2026-12-01"
     }
    ],
    "corrections": [],
@@ -514,9 +549,47 @@
      "tier": "C",
      "source": "skillhub.openanolis.cn 首页（2026-11-30 A级实时直读，动态列表未加载）",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜官方大会页「Skill 创造营」栏字段级确认：作品征集 2026-10-30—12-13；作品评审 2026-12-14—12-15；评选公布 2026-12-29。官方公众号「06 活动时间」同口径：征集截止「即日起至 12 月 13 日」、评审 2026 年 12 月中旬、评选公布 2026 年 12 月下旬。注：skillhub.openanolis.cn 首页本轮 WebFetch 仍为动态「加载中」（仅显示技能枢纽骨架），字段级确认来自同属官方域名体系的 openanolis.cn 大会页与官方公众号，非第三方聚合站。",
+     "tier": "A",
+     "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜无现金。最佳解决方案＝年度大会现场颁奖＋限定礼包2＋官方渠道推广＋媒体宣发；优秀 Skill＝限定礼包1＋官方渠道推广＋Agentic OS 预装候选；优秀实践文章＝限定礼包1＋推广＋宣发＋最佳实践评选候选；早鸟前50位审核通过者额外周边。本次为独立激励活动，可与平台常规贡献者激励叠加。礼包/推广/权益/贡献分一律不折算金额。",
+     "tier": "A",
+     "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜龙蜥社区生态伙伴、开发者、AI Agent 爱好者及关注 AI 与操作系统融合的技术同行均可，个人可提交。四方向：AI 框架部署与优化 / 安全基线与加固 / 硬件驱动与调优 / 系统诊断与调优。三通道：Fork gitee.com/anolis/anolis-skills 提 PR（推荐）/ 提交仓库链接 / 本地 ZIP 上传；核心为按 SkillHub 现行规范编写的 SKILL.md。最佳实践文章与最佳解决方案另有报名表单。",
+     "tier": "A",
+     "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "status",
+     "value": "A级｜完成 11-30 简报遗留的「回官方活动页二次确认」待办：12-13 征集截止、12/14-15 评审、12-29 公布均获 A 级官方页确认，主字段 deadline 未变（原即 12-13），仅事实层级由 C 升 A 并补齐评审/公布日期。无延期 / 关闭 / 改规则公告，status 维持 verified。",
+     "tier": "A",
+     "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
+     "checked_at": "2026-12-01"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "correction",
+     "old": "11-30 记录（C 级）：「官网首页本轮直读仅显示 SkillHub 技能枢纽（0 技能/加载中），未见二期征集入口与截止日；原 12-13 截止口径未获本轮官方页二次确认，按 R10 维持但需回官方活动页复核」",
+     "new": "12-01 结论（A 级）：征集 10-30—12-13、评审 12/14-15、公布 12-29 已由 OpenAnolis 官方大会页＋官方公众号字段级确认，事实层级 C→A；新增评审与公布两项日期。主字段 deadline 仍为 2026-12-13，未覆盖。",
+     "basis": "旧结论的「未获官方页二次确认」被今日 A 级证据推翻。按 R9 追加改口留痕，不覆盖旧 fact、不改主字段。注意口径边界：skillhub.openanolis.cn 首页本身仍动态不可读，确认入口为同域官方大会页与官方公众号（A 级），非 C 级聚合站。",
+     "tier": "A/C",
+     "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
+     "date": "2026-12-01"
+    }
+   ],
    "deadline": "2026-12-13T23:59:00+08:00",
    "reuse": 85,
    "strategic": 70,
@@ -817,6 +890,13 @@
      "tier": "B",
      "source": "https://www.jiqizhixin.com/articles/2026-10-26-11",
      "checked_at": "2026-11-29"
+    },
+    {
+     "field": "deadline",
+     "value": "C级｜存量临期：台账主字段 deadline＝2026-12-01 23:59（单一截止日，未区分报名/提交）；历史口径为报名 12-01 / 提交 12-09 / 决赛 12-26。本轮未检索到新的官方延期或关闭公告，按存量在窗项列示，未获官方页字段级二次确认。⚠️ 台账 gates 标 onsite_required（convertible，决赛线下），与用户画像「需线下到场＝硬排除」存在口径冲突；老项 hard_flags 为空，本轮按「不覆盖、不替用户下结论」原样保留，列为需用户决策点。",
+     "tier": "C",
+     "source": "data/contests.json id=14 台账既有字段 + 2026-11-30 简报历史口径；本轮未获官方页直读",
+     "checked_at": "2026-12-01"
     }
    ],
    "corrections": [],
@@ -7378,6 +7458,20 @@
      "tier": "B",
      "source": "B站官方活动页 + xiaoan.cc 规则解读 + 10-24 启动通稿",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "deadline",
+     "value": "D级｜待核实：本轮检索（关键词含「B站AI创造公开赛 第二赛季 S2 投稿截止 2026 公告」）仅得营销综述稿（网易《从焕新到唤心》）、百度百科财报条目与两条无正文的短视频标题，未取到官方赛程页 / 官方投稿截止公告。检索结果中「大赛总设现金奖池 220 万」为无 URL 正文的短视频标题，属 D 级线索，不采信、不写入台账主字段、不进决策表。台账 cash_max 口径亦未本轮复核，维持原值不动。",
+     "tier": "D",
+     "source": "WebSearch 2026-12-01（163.com 营销稿 / baidu.com 百科 / 无正文短视频标题）；台账既有口径：承诺至少提前 30 个自然日公告投稿截止，聚合站 12-31 不作依据",
+     "checked_at": "2026-12-01"
+    },
+    {
+     "field": "status",
+     "value": "D级｜未落定 → status 维持 pending，不进决策表。既有 hard_flags＝voting_ranked（拉票排名，用户红线）亦在，双重出局。若后续官方公布投稿截止再按 R9 追加改口留痕。",
+     "tier": "D",
+     "source": "WebSearch 2026-12-01 + 台账 id=75 既有记录",
+     "checked_at": "2026-12-01"
     }
    ],
    "corrections": [],
@@ -8408,7 +8502,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 100.0,
+   "prize_cash": 5000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（税前，代扣代缴个税）",
+   "prize_detail": "五大首席：最高荣誉1席得iPhone DUO（实物非现金），其余4席各5000元现金（税前）；V1/V2阶段另有29/32元咖啡券（非现金）。官方未公布现金池总额，2万元系按4席×5000推算。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "原文明列参赛对象含「个人开发者」「AI 爱好者」「高校学生」「企业内部」；采用个人参赛制，报名/认证/评审/荣誉均归个人，允许协作但申报人须为主要完成人；每人限提交 1 份 V2 作品。"
   },
   {
    "id": 83,
@@ -8519,7 +8625,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 60.0,
+   "prize_cash": 500.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（按篇结算）",
+   "prize_detail": "每期独立评奖：一等奖1名500元、二等奖1名300元、三等奖1名200元、优秀奖10名各50元现金；共8期（高校专场4期+开发者专场4期），每期现金池1500元。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "开发者专场面向「广大技术爱好者」，原文明确参与门槛更宽松，不要求在职或学生身份；高校专场才限在校学生。用华为云码道 CodeArts 代码智能体独立完成网站/小游戏/小程序/鸿蒙应用/桌面应用任一类，文章须 CSDN 首发原创并完成报名表填写。"
   },
   {
    "id": 84,
@@ -8614,7 +8732,19 @@
    "score_known": 6,
    "gate_flags": [
     "proprietary_stack"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "验收通过并 PR 合入后申领，发放周期未核实",
+   "prize_detail": "官方口径「15 万+奖金池，单个任务最高激励达 8 万+」；激励规则为按任务逐个结算：每个任务按提交验收材料先后测试，首位通过测试并完成 PR 合入的参与者领取该任务对应奖金（赢者通吃）。单个任务金额需见任务书，本批次页面未公开逐任务数字。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向 CANN/昇腾社区开发者开放领取任务，个人可参与（未设学生或企业门槛），需在昇腾社区注册报名并领取任务；任务形式为算子开发（如参考 cublasCgemm3m 用 Ascend C 实现单精度复数 GEMM），提交设计文档 + 验收材料，官方提供免费环境资源。"
   },
   {
    "id": 86,
@@ -8693,7 +8823,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 87,
@@ -8779,7 +8921,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：两赛道奖金合计74,000元（含税），每赛道一等奖1名、奖金10,000元；合计24个获奖名额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 88,
@@ -8865,7 +9019,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：一等奖3个、奖金各2000元；二等奖6个、奖金各1000元；三等奖10个、奖金各800元；优秀奖10个、奖金各500元；各奖项均颁发证书",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 89,
@@ -8979,7 +9145,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 1000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "一等奖1名100万元；二等奖3名各30万元；三等奖6名各5万元；按公布名额合计220万元（税前）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "哔哩哔哩全体内部；个人UP主可投多件作品；作品须为AI工具为核心的原创可运行/可交互产品（纯AIGC作品不接受）"
   },
   {
    "id": 90,
@@ -9065,7 +9243,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：最高30000元（税前）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 91,
@@ -9144,7 +9334,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：大赛设最佳奖项若干名",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 92,
@@ -9230,7 +9432,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：最高30000元（公告未说明税务口径）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 93,
@@ -9317,7 +9531,19 @@
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
-   "url_status": "official_home"
+   "url_status": "official_home",
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：金奖：1名，奖金30,000元",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 94,
@@ -9424,7 +9650,19 @@
    },
    "score_confidence": 0.642,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "最高现金奖金10,000元；另有算力礼包、文创、证书",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 95,
@@ -9524,7 +9762,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：一等奖1名、二等奖3名、三等奖5名，均含奖金；具体金额及税务口径未公布",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 96,
@@ -9610,7 +9860,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：TOP1—10名各获人民币1万元（税前），不同作品可累计获奖",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 97,
@@ -9703,7 +9965,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：总奖金10万元（税前），每赛道一等奖1.5万元，单项奖可兼得",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 98,
@@ -9831,7 +10105,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金池 ¥42,000 现金（另配 100,000 AI 积分，积分不计入现金）；最高单项奖金 ¥10,000。已知分档：二等奖 1 名 ¥5,000、三等奖 2 名 ¥3,000（其余档位未核实）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 99,
@@ -10020,7 +10306,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 30000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "全场冠军 3 万元、亚军 2 万元、季军 1.5 万元；赛道大奖 12 名（4 赛道各 3 名）：一等奖 4 名各 8000 元、二等奖 4 名各 5000 元、三等奖 4 名各 3000 元；TRAE BUILDER 创造者奖 5 名各 2000 元。现金合计约 13.9 万元。另设优秀奖 TOP300 各 200 元京东卡（非现金，不计入）；报名送 2000 积分（非现金）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "全国全日制高校在校生，不限专业、不限年级，个人参赛（可选多条赛道）；零 AI 基础可参与，用 TRAE 对话式生成作品即可。"
   },
   {
    "id": 100,
@@ -10113,7 +10411,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "订阅源 prize 原文：一等奖10万",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 101,
@@ -10220,7 +10530,19 @@
    },
    "score_confidence": 0.642,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 15000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "最高单项15,000元（税前）+200,000积分；奖项不重复",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 102,
@@ -10299,7 +10621,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：₹ 100,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 103,
@@ -10378,7 +10712,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：€500",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 104,
@@ -10457,7 +10803,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$6,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 105,
@@ -10536,7 +10894,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 106,
@@ -10615,7 +10985,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$CAD 10,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 107,
@@ -10694,7 +11076,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$10,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 108,
@@ -10773,7 +11167,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 109,
@@ -10852,7 +11258,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$15,560",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 110,
@@ -10931,7 +11349,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 111,
@@ -11010,7 +11440,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$250",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 112,
@@ -11089,7 +11531,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$10,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 113,
@@ -11199,7 +11653,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 64000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$64,000 total across 16 cash prizes, no non-cash prizes listed (per Devpost).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Devpost-hosted; see official rules. 617 registrations."
   },
   {
    "id": 114,
@@ -11278,7 +11744,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$100",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 115,
@@ -11357,7 +11835,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$12,500",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 116,
@@ -11436,7 +11926,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$10,200",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 117,
@@ -11515,7 +12017,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 118,
@@ -11625,7 +12139,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 50000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$50,000 total across 15 cash prizes, no non-cash prizes (per Devpost).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Devpost-hosted online; see official rules. 503 registrations."
   },
   {
    "id": 119,
@@ -11704,7 +12230,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$250",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 120,
@@ -11783,7 +12321,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$300",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 121,
@@ -11862,7 +12412,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 122,
@@ -11941,7 +12503,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 123,
@@ -12020,7 +12594,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$12,500",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 124,
@@ -12099,7 +12685,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 125,
@@ -12178,7 +12776,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 126,
@@ -12257,7 +12867,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$100",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 127,
@@ -12336,7 +12958,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$2,830",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 128,
@@ -12415,7 +13049,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 129,
@@ -12494,7 +13140,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：₹ 30,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 130,
@@ -12573,7 +13231,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$10,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 131,
@@ -12652,7 +13322,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$15,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 132,
@@ -12731,7 +13413,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：$2,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 133,
@@ -12810,7 +13504,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 134,
@@ -12889,7 +13595,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 135,
@@ -12968,7 +13686,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 136,
@@ -13047,7 +13777,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 137,
@@ -13126,7 +13868,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 138,
@@ -13205,7 +13959,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 139,
@@ -13284,7 +14050,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 140,
@@ -13363,7 +14141,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 141,
@@ -13442,7 +14232,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 142,
@@ -13521,7 +14323,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 143,
@@ -13600,7 +14414,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 144,
@@ -13679,7 +14505,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 145,
@@ -13758,7 +14596,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 146,
@@ -13837,7 +14687,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 147,
@@ -13916,7 +14778,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 148,
@@ -13995,7 +14869,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 149,
@@ -14074,7 +14960,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 150,
@@ -14153,7 +15051,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 151,
@@ -14232,7 +15142,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 152,
@@ -14311,7 +15233,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 153,
@@ -14390,7 +15324,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 154,
@@ -14469,7 +15415,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 155,
@@ -14548,7 +15506,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 156,
@@ -14627,7 +15597,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 157,
@@ -14706,7 +15688,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥2,200",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 158,
@@ -14785,7 +15779,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥86,700",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 159,
@@ -14864,7 +15870,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 160,
@@ -14943,7 +15961,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 161,
@@ -15022,7 +16052,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 162,
@@ -15101,7 +16143,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥3,900",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 163,
@@ -15180,7 +16234,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥3,900",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 164,
@@ -15259,7 +16325,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 165,
@@ -15338,7 +16416,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥17,300",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 166,
@@ -15417,7 +16507,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥104,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 167,
@@ -15496,7 +16598,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源 prize 原文：¥72,000",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 168,
@@ -15575,7 +16689,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 169,
@@ -15654,7 +16780,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 170,
@@ -15733,7 +16871,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 171,
@@ -15812,7 +16962,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 172,
@@ -15891,7 +17053,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 173,
@@ -15970,7 +17144,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 174,
@@ -16049,7 +17235,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 175,
@@ -16128,7 +17326,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 176,
@@ -16207,7 +17417,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 177,
@@ -16286,7 +17508,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 178,
@@ -16365,7 +17599,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 179,
@@ -16444,7 +17690,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "订阅源未给金额",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "订阅源条目；资格以官方页为准"
   },
   {
    "id": 180,
@@ -16572,7 +17830,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 50000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "两赛道分设奖：一等奖 ¥50,000×1、二等奖 ¥30,000×1、三等奖 ¥10,000×1、4~8强 ¥8,000×5；赛道一（指令跟随操作）总奖池 ¥140,000，赛道二（机器人拳击）总奖池 ¥130,000，合计 ¥270,000。纯现金，无积分/云资源折算。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "以高校在校生为主（据百度百科/力扣赛事报道；官方页“参赛对象”栏在抓取内容中被截断，未逐条核实）"
   },
   {
    "id": 181,
@@ -16672,7 +17942,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "每题设一等奖1名（1万元）、二等奖1名（5千元）、三等奖1名（2千元），S10共5道赛题；另为每队提供最多5次×300元华为云算力代金券（非现金）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向昇腾/CANN 开发者，队伍制报名（队长统一申请算力代金券）"
   },
   {
    "id": 182,
@@ -16772,7 +18054,19 @@
    },
    "score_confidence": 0.583,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 80000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金池近40万元：一等奖1支 8万元、二等奖2支各4万元、三等奖5支各2万元；另设硬件生态贡献奖、AI最佳实践奖、未来之星奖（高校组/少年组）、手表应用创新奖及优秀奖（部分为非现金/硬件）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全球开发者，1—5人/队，个人、企业开发者、学生均可"
   },
   {
    "id": 183,
@@ -16872,7 +18166,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 20000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖池 64,500 美元：年度影像大师1名 20,000 美元；年度影像银奖2名各 8,000 美元；铜奖3名各 3,000 美元；（图片）单元佳作15名各 1,000 美元；（视频）单元佳作3名各 1,500 美元",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "全球 OPPO / 一加 / realme 内部，年满18周岁（或所在地法定成年年龄）"
   },
   {
    "id": 184,
@@ -16987,7 +18293,19 @@
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
    "score_known": 6,
-   "url_status": "official_home"
+   "url_status": "official_home",
+   "prize_ev": 0.0,
+   "prize_cash": 10000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实（首轮 2026-12-07 至 12-15 评审并公布结果；年度最佳智能体 2027 Q4 颁奖）",
+   "prize_detail": "总奖池 ¥10,000,000；年度最佳智能体单项最高 ¥1,000,000（2027 年 Q4 评选并颁奖）；首轮按「生活好帮手（个人开发者/创作者）」「消费新体验（商家/经营者/服务开发者）」两赛道设奖，单档金额与名额未核实",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "个人开发者、普通创作者、商家、经营者与服务开发者均可投递；官方原文「哪怕没有开发经验，也能投递你的愿望赢取奖励」；全程线上投递，未见国别/学生身份限制（未逐条核实）"
   },
   {
    "id": 185,
@@ -17125,7 +18443,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 50000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实（12-18 线下决赛结束后；官方海报未写发放周期）",
+   "prize_detail": "官方标称总奖金池近 5 万元，全部为人民币现金并颁发证书：冠军 1 名 8,888 元、亚军 3 名各 5,888 元、季军 6 名各 2,888 元、脑洞创新奖若干名各 999 元；未见虚拟币或实物折算",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全社会：AI 开发者、文创设计师、音视频创作者、高校团队、OPC 创业者、制造业数字化从业者；支持个人或不超过 5 人团队，非仅限在校生、非封闭邀请赛"
   },
   {
    "id": 186,
@@ -17243,7 +18573,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 34000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实（2027-01-09 线下颁奖）",
+   "prize_detail": "现金合计人民币 34,000 元：第一名 1 组 15,000 元（另奖 AI NAS iDX6011 Pro 一台）、第二名 1 组 10,000 元、第三名 1 组 5,000 元、创新奖 2 组各 2,000 元；后三档另附礼盒（实物不计入现金）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "开发者、AI 爱好者、创作者及对 AI NAS 创新应用感兴趣的个人或团队；无需提前购买 NAS，入围后由官方提供设备与账号远程验证"
   },
   {
    "id": 187,
@@ -17350,7 +18692,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 30000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实（多个源标示 2026-12-13 公布获奖）",
+   "prize_detail": "总奖池 $30,000（hackquest 标 30,000 USD available in prizes）；分档、名额、是否含 credits 未核实",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全球开发者，免费参加（Cost: Free to enter）；作品需构建在 Arbitrum 生态（Arbitrum One / Orbit chains），可用 Solidity 或 Arbitrum Stylus"
   },
   {
    "id": 188,
@@ -17450,7 +18804,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "DataCastle / DC竞赛列表页标注「奖励 150,000」（专题赛与应用赛各标 ¥150,000）；分档、名额、税前税后未核实",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实（列表显示参赛人数 84~334，疑为公开征集；是否需机构资质/邀请未核实）"
   },
   {
    "id": 189,
@@ -17543,7 +18909,19 @@
    },
    "score_confidence": 0.583,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 20000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实（厂商复审通过后按计划发放）",
+   "prize_detail": "各厂商 SRC 按漏洞等级给现金；示例奖励计划奖金范围 50 ~ 20,000 元（如 plan 65166）、另有 10~3,600 / 40~1,500 / 100~10,000 等分档差异极大；平台累计发放奖金以官网为准",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "注册白帽并完善信息 → 完成身份认证 → 提交漏洞 → 补天初审 → 厂商复审 → 获得奖励；个人可参与，无学生限制"
   },
   {
    "id": 190,
@@ -17629,7 +19007,19 @@
    },
    "score_confidence": 0.467,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "提交有效漏洞获赏金；碎银可兑换现金红包与「专属」项目接单权（独享项目赏金）；单项目金额未公开，页面只写「独享项目赏金」",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "注册白帽即可参与闪测（低门槛加入众测项目），综合能力达标后升级接单「专属」项目；需完成平台认证"
   },
   {
    "id": 191,
@@ -17722,7 +19112,19 @@
    },
    "score_confidence": 0.3,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "比赛结束后 1 个月内发放（页面原文）",
+   "prize_detail": "「参赛奖励最高 200 元」；比赛结束后 1 个月内发放；按场次设奖（挑战赛 ACM 赛制 6 题 / 入门赛）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "任何内部均可参加（入门赛对积分 ≥1200 者不计积分与奖励）；无学生限制"
   },
   {
    "id": 192,
@@ -17822,7 +19224,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 300000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖池 ₹8,00,000：冠军 ₹3,00,000（1队）、亚军 ₹2,00,000（1队）、季军 ₹1,25,000（1队）、5个安慰奖各 ₹35,000（合计 ₹1,75,000）；另设 $100 Google Cloud credits（与奖金分开）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "仅限印度境内参与者；在职专业人士（开发者/AI-ML工程师/数据科学家/技术创始人）；学生与非专业人士不具资格；团队1-4人"
   },
   {
    "id": 193,
@@ -17921,7 +19335,19 @@
    },
    "score_confidence": 0.642,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "一等奖10万元；其余奖项档位未在可核实页面公布",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 194,
@@ -18042,7 +19468,19 @@
    },
    "score_confidence": 0.917,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 5000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金 1,500만원：대상 1팀 500만원（서울시장상）、최우수상 2팀 각 250만원、우수상 3팀 각 100만원；已公示档位合计1,300만원",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 195,
@@ -18142,7 +19580,19 @@
    },
    "score_confidence": 0.642,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 25000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金池25万元（预赛+决赛）；预赛单题最高4,000元（每队最多获奖两题，取奖金最高两题）；决赛冠军25,000元",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 196,
@@ -18221,7 +19671,19 @@
    },
    "score_confidence": 0.3,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "总奖金 ¥230,000（奖项档位未在可核实文本中列出）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 197,
@@ -18321,7 +19783,19 @@
    },
    "score_confidence": 0.75,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 49050.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "按任务逐项标价（税前人民币）：MindSpeed/MindSpeed-LLM/MindSpeed-MM/MindSpeed-Ops/VeRL/DrivingSDK 各仓任务单笔 1,635～49,050 元（如算子优化49,050、模型迁移32,700、UT/ST补充3,270）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 198,
@@ -18400,7 +19874,19 @@
    },
    "score_confidence": 0.3,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "页面设有\"奖项设置\"（获奖队伍/每队奖金/奖金小计）表，但总奖金池数值未在可核实文本中出现",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 199,
@@ -18493,7 +19979,19 @@
    },
    "score_confidence": 0.583,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 800.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "三种授权方式：①版权归极客邦（专家约稿）150 元/千字、单篇 800 元封顶；②内部投稿被采纳 200 元/篇；③共享知识授权 无稿费。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "技术作者/架构师/技术管理者；深度稿建议 3000–4000 字，需原创、有观点或一手实践。"
   },
   {
    "id": 200,
@@ -18579,7 +20077,19 @@
    },
    "score_confidence": 0.367,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "第 1 名 1000 元现金 + 5000 平台积分；第 2 名 500 元 + 3000 积分；第 3 名 300 元 + 2000 积分。积分不计。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "个人开发者（无需组队），不限语言/工具，AI 辅助开发可；核心要求「原创 + 开源」。"
   },
   {
    "id": 201,
@@ -18651,7 +20161,19 @@
    },
    "score_confidence": 0.267,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "按盐选会员「有效完读量」分成，作者默认分成约 50%，折算千字约 30–100 元；质量/数据潜力高的稿件可获预付金（保底收益）。属稿费分成，非固定奖金。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "1 万字以上完本故事即可投（虚构/非虚构），成人向；需签约。"
   },
   {
    "id": 202,
@@ -18730,7 +20252,19 @@
    },
    "score_confidence": 0.525,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "现金奖池总额 300,000 美元（分阶段发放）；各阶段分档金额未在可访问页面确认，cash_max 记 null。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 203,
@@ -18823,7 +20357,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "省级财政科技经费按项目任务书分阶段拨付（竞争择优，同一方向原则上只立项1项）；通知正文未公开单项目资助上限，资助强度须登录广东省科技业务管理阳光政务平台查看申报指南；要求自筹经费占项目总投入不低于50%，企业牵头不低于70%。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "项目牵头单位须为广东省内注册、具独立法人资格的企业/科研院所/高校/其他事业单位/行业组织，或港澳特区高等院校和科研机构；同一项目牵头+参与单位合计不超过5家；省外企业不参与分配财政资金。"
   },
   {
    "id": 204,
@@ -18942,7 +20488,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "金奖10万元/项、银奖3万元/项、铜奖1万元/项，均为税前；获奖项目指导老师团队另奖3万/1万/0.5万元。奖金须通过尽职调查后方可发放。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "大学生创业项目，不限地域、户籍、国籍；每名学生最多担任1个项目负责人，可作为成员参与其他项目；每个项目只能选择1个赛道。"
   },
   {
    "id": 205,
@@ -19042,7 +20600,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 2000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "一等奖12名×200万元/项；二等奖36名×100万元/项；三等奖68名×50万元/项；优胜奖84名×20万元/项（官网首页奖金表，现金奖金）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全球创业项目/初创企业（官网“基础参赛条件”需登录查看，本轮未取得完整条件文本）。"
   },
   {
    "id": 206,
@@ -19121,7 +20691,19 @@
    },
    "score_confidence": 0.333,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "通知称“揭榜项目组织评审后择优予以支持”，可见片段未列明单项支持金额，金额待官方原文核实（null）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未在可见片段中明确（待核）；依据《北京经济技术开发区关于进一步激发创新活力 打造高精尖产业主阵地的若干意见》（京技管发〔2025〕4号）“揭榜挂帅”政策执行。"
   },
   {
    "id": 207,
@@ -19225,7 +20807,19 @@
    },
    "score_confidence": 0.267,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "总决赛一等奖100万元、二等奖50万元、三等奖20万元；单场选拔赛一/二/三等奖分别2万元/1.5万元/1万元“落地现金奖励”。以上金额仅来自C级转载，且疑与项目落地相城区挂钩，cash_max 留空不采信，须以相城区官方公告核实。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未取得完整条件文本；已知：历届阳澄湖创客大赛获奖项目及“相清SHOW”系列赛获奖项目不得报名。"
   },
   {
    "id": 208,
@@ -19304,7 +20898,19 @@
    },
    "score_confidence": 0.467,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "赛制允许需求方自愿设立“需求悬赏奖金”，金额随每条需求公告单独公布（征集模板分档：2万元以下/2-5万/5-10万/10万以上），无统一奖金。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "挑战者（高校、科研院所、企业、团队）面向全国公开征集解决方案；需在挑战赛官网注册并按单条需求报名。"
   },
   {
    "id": 209,
@@ -19397,7 +21003,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "项目经费资助，按榜单核定额度（金额在附件1榜单内，正文未披露具体数额）；实施周期1年",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "揭榜单位须为国内注册、具独立法人资格的高校/科研机构/企事业单位；揭榜负责人须为中国工程院院士，且牵头单位为其人事关系所在单位；未注册在川内的须联合川内符合条件单位共同揭榜"
   },
   {
    "id": 210,
@@ -19497,7 +21115,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 3000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "财政资金按揭榜对象投入科研经费总额的30%给予资助，最高不超过300万元；原则上技术攻关类支持需求方、成果转化类支持揭榜方",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "能对接榜单技术需求的单位；技术攻关类由需求方牵头、成果转化类由揭榜方牵头（以榜单为准）"
   },
   {
    "id": 211,
@@ -19576,7 +21206,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "按榜单规定的支持额度给予项目经费（通知正文未列具体金额，需查榜单）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "符合榜单揭榜条件的单位（详见榜单及申报指南）"
   },
   {
    "id": 213,
@@ -19683,13 +21325,25 @@
    },
    "score_confidence": 0.642,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "设金奖/银奖/铜奖（综合奖），提供现金奖励 + 官方荣誉证书 + 奖杯 + 价值最高10万元成长赋能包（产业对接、路演、媒体、国际交流等权益）；现金具体金额未公开",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全国“超级个体”/个人或团队，AI 方向创新创业项目，契合 OPC（一人公司）轻量创业定位"
   },
   {
    "id": 214,
    "key": "第三届金种子杯创新创业大赛@@未核实",
    "name": "第三届“金种子杯”创新创业大赛",
-   "organizer": "未核实",
+   "organizer": "湖南省教育厅（金种子杯大学生创业大赛）",
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.huaihua.gov.cn/huaihua/c101115/202609/b9a9afb42eb34edd97f2a98477e00ab7.shtml",
@@ -19697,26 +21351,26 @@
    "grade": "S",
    "currency": "CNY",
    "cash_max": 100000.0,
-   "cash_pool": 0.0,
+   "cash_pool": 3420000,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [
     {
-     "tier": "优胜奖",
-     "amount": 100000.0,
-     "slots": null,
+     "tier": "金奖",
+     "amount": 100000,
+     "slots": 18,
      "prob": null
     },
     {
      "tier": "银奖",
-     "amount": 30000.0,
-     "slots": null,
+     "amount": 30000,
+     "slots": 36,
      "prob": null
     },
     {
      "tier": "铜奖",
-     "amount": 10000.0,
-     "slots": null,
+     "amount": 10000,
+     "slots": 54,
      "prob": null
     }
    ],
@@ -19736,14 +21390,14 @@
    "gates": [],
    "track": "未核实",
    "topic": "未核实",
-   "eligibility": "分6个主赛道征集项目（面向创业者/团队，具体组别条件见公告）",
+   "eligibility": "大学生（全日制高校/技师学院在校生，或2022-01-01后毕业5年内）；不限地域、户籍、国籍；个人或团队；往届金/银/铜奖项目不得重复参赛",
    "payout": "现金（可提现/转账；税前与发放节奏待核）",
    "evidence": "B",
    "perennial": false,
    "certainty": null,
    "certainty_basis": "",
    "media_need": "none",
-   "notes": "源清单外（湖南怀化市政府门户转载怀化新闻网，2026-09-30）；主办单位页面未明示，organizer=null 待核；现金为团队奖金。",
+   "notes": "2026-12-01 官方页补充：第二届 725 所高校、4.36 万人、24,995 个项目参赛；第三届 6 赛道、金奖18/银36/铜54；报名 2026-12-31。｜源清单外（湖南怀化市政府门户转载怀化新闻网，2026-09-30）；主办单位页面未明示，organizer=null 待核；现金为团队奖金。",
    "facts": [
     {
      "field": "note",
@@ -19779,23 +21433,45 @@
      "tier": "C",
      "source": "规则估算（交付物类型）",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "participants",
+     "value": "43600",
+     "tier": "A",
+     "source": "https://www.huaihua.gov.cn/huaihua/c101115/202609/b9a9afb42eb34edd97f2a98477e00ab7.shtml",
+     "checked_at": "2026-12-01"
     }
    ],
    "corrections": [],
    "deadline": "2026-12-31T00:00",
    "scores": {
     "cash": 0.714,
-    "structure": 0.5,
+    "structure": 1.0,
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
     "time": 0.742,
-    "evidence": 0.642,
-    "competition": null
+    "evidence": 0.7,
+    "competition": 0.131
    },
-   "score_confidence": 0.642,
+   "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 8,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "6个主赛道设金奖18项、银奖36项、铜奖54项及优胜奖若干；金奖团队10万元、银奖3万元、铜奖1万元；指导老师团队另奖3万元/1万元/0.5万元",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "分6个主赛道征集项目（面向创业者/团队，具体组别条件见公告）",
+   "url_status": "official_detail",
+   "participants": 43600,
+   "winner_slots": 108
   },
   {
    "id": 215,
@@ -19905,7 +21581,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 5000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "1st $2,500 USD; 2nd $1,500 USD; 3rd $1,000 USD (total $5,000). Plus 5,000 Zindi points.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Open to all; teams up to 4; open-source tools only; frugal inference limits (<=1000MB, RTF<=1 on 1 CPU thread, <=2GB RAM, offline)."
   },
   {
    "id": 216,
@@ -19994,7 +21682,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "$2,500 pool: 1st $1,200 / 2nd $800 / 3rd $500 (per aggregator).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 219,
@@ -20090,7 +21790,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 3000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$3,000 total across 7 cash prizes, no non-cash prizes (per Devpost).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Devpost-hosted online; student-oriented per organizer. 152 registrations."
   },
   {
    "id": 220,
@@ -20193,7 +21905,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$100,000 prize purse (per HeroX challenge page); per-place split not read.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Open submission window; judging 2027-04-30 to 2027-06-30, winner 2027-09-01. Detailed eligibility on HeroX page (not read)."
   },
   {
    "id": 221,
@@ -20282,7 +22006,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "Prize Pool 6,000 USD (per DoraHacks listing); per-place split not read.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "未核实"
   },
   {
    "id": 222,
@@ -20539,7 +22275,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金 27.5 万元（税前，经百家号发放）。互动游戏方向：最佳 AI 互动游戏 10 万元×1、优秀 1 万元×2、创意 5000 元×7；视频自由赛：Bai Genius 奖 2 万元×1、一等奖 1 万元×2、二等奖 5000 元×7（三等奖为投稿量 4%，仅证书）；互动剧方向：最佳 AI 互动剧 2 万元×1、最佳互动体验 1 万元×1、优秀 5000 元×3。二/三等奖（16/6/32/10 名）为证书无奖金。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "国内外普通高校、高等职业院校在校学生；可任选一个或多个方向，免费参赛，直接进入国赛评选、无需院校管理员审核；需学信网在线验证报告等核验材料。"
   },
   {
    "id": 223,
@@ -20659,7 +22407,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖金50万元（产品设计组35万元、概念设计组15万元）；两组共评金奖2名、一等奖4名、二等奖6名、三等奖10名，颁发奖金+奖杯+证书；金奖单个约10万元（分项金额来自赛事公告转载，待核）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向国内外开放：企事业单位、设计机构、高等院校、科研院所、自由设计师、创新创业团队及个人均可报名，不限国籍、户籍、地域；产品设计组征集近两年已量产上市、无知识产权纠纷的设计产品；概念设计组征集未量产、未投入市场的原创概念作品；团队报名人数不超过5人"
   },
   {
    "id": 224,
@@ -20766,7 +22526,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "一次性现金补贴：离校2年内高校毕业生、院校在校生创办的市场主体按不低于1万元/家；就业困难人员、返乡入乡农民工创办的市场主体按不低于5000元/家（各市州可从高执行）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "在湖南省内首次创办小微企业或从事个体经营，且自工商登记注册之日起正常运营1年以上的：离校2年内高校毕业生、院校在校学生、就业困难人员、返乡入乡农民工"
   },
   {
    "id": 225,
@@ -20873,7 +22645,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 1000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "获奖作品颁发证书并给予1000元奖金；另设最佳组织奖（颁发给机构/团体，公告未列现金金额）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向所有在敦煌开展主题视频拍摄创作的个人、团体：商协会、企事业单位、社会组织、教育机构、村社区、自媒体创作者、本地市民、来敦游客等均可报名；团队参赛每件作品作者原则上不超过3人并须指定一名主创"
   },
   {
    "id": 226,
@@ -20980,7 +22764,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "一次性现金资助10000元/户，补贴期限为一次性，同一人只能享受一次",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "在广东省领取工商营业执照或其他法定注册登记手续、本人为法定代表人或经营者的：普通高校/中职/技工院校学生（在校及毕业5年内）、毕业5年内国（境）外留学回国人员、军转干部与退役军人、登记失业人员、就业困难人员、本省脱贫人口、返乡创业人员等"
   },
   {
    "id": 227,
@@ -21087,7 +22883,19 @@
    },
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 1000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "现金口径：经常态化评审入选孵化奖励清单、并按规定在海曙区完成工商注册的项目，可申领 2 万元落地奖励（每项目限 1 次）；晋级年度总决赛的项目按路演定级获总决赛奖金，官方称“总奖池具体金额另行公布”，未披露故 cash_max 只取已确证的 2 万元；另有 20 万–50 万元专项股权投资（属投资，非奖金），海曙区政府另设 100 万元专项资金支撑落地奖励与总决赛奖励池。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "满足其一即可：①参加过第一/二届 CACC 区域赛且成绩非零分；②CACC 赛点推荐选手（需加盖公章推荐表）；③CACC 创新创业训练营历届优秀结业选手。个人或团队均可，团队须至少 1 名核心成员具备上述资格并承担项目主要工作。"
   },
   {
    "id": 228,
@@ -21180,7 +22988,19 @@
    },
    "score_confidence": 0.583,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "媒体口径为“百万奖金”总额池；每个赛道分设一、二、三等奖，“给予相应奖金支持”，单赛道/单奖项具体金额未在任何可核验公开文本出现，cash_max 记 null，按待核处理。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "2021-01-01 之后至报名截止时已在中华人民共和国行政区域内登记注册的企业，或具有原创性科技成果的团队；重点征集已完成样机研制、拥有自主知识产权且具备市场潜力的项目。"
   },
   {
    "id": 229,
@@ -21290,7 +23110,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "总奖池 US$20,000（Codabench 赛事页与 IEEE CIS 官方规则一致）；已取证第二名 US$5,000（UGR/IFMIF-DONES 通稿）。冠军及第三名金额未取得原文，cash_max 留空待核。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "18 岁以上；每队最多 4 人；对 Sponsor 员工开放（IEEE Technical Activities 运营单位员工除外）；全球可参加，以当地法律允许为限。"
   },
   {
    "id": 230,
@@ -21407,7 +23239,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 300000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "总奖池 ₹8,00,000，单一全国池评出 8 支队伍：冠军 ₹3,00,000；亚军 ₹2,00,000；季军 ₹1,25,000；5 个安慰奖各 ₹35,000（合计 ₹1,75,000）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向印度在职专业人士（working professionals），围绕 Gemini Enterprise 与 Google Cloud AI 技术栈做语音 AI 方案；全线上。"
   },
   {
    "id": 231,
@@ -21503,7 +23347,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "官方活动页口径为 ₹6,00,000 现金奖池；分档明细未在可见文本中给出，cash_max 留空待核。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "报名 2026-11-19~2026-11-30；总决赛 2026-12-15 在印度印多尔（Indore）线下举行，入围者需到场。"
   },
   {
    "id": 232,
@@ -21613,7 +23469,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "Grand Prize US$10,000，总奖池 US$15,000（官方活动页）。其余分档未在可见文本中列出。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "北美地区高校在读学生，不限专业、不限 AI 基础（无需编程经验）；线上，2026-11-02~2026-12-02。"
   },
   {
    "id": 233,
@@ -21706,7 +23574,19 @@
    },
    "score_confidence": 0.583,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "总奖池 500 万元人民币（官方口径）：其中 AI 赛道 210 万元，AI 赛道每周 TOP5 均有现金（TOP1 最高 2,000 元/周，共 12 周）；声网 Agora 另设对话式 AI 专项奖可叠加。单项最高奖金未公开，cash_max 留空待核。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全球开发者；按赛道（AI 应用/AI 硬件等）分组，需基于 Rokid 平台与眼镜设备开发。报名细则与赛道门槛以大赛官网为准（本轮未取得官方页原文）。"
   },
   {
    "id": 234,
@@ -21816,7 +23696,19 @@
    "score_known": 5,
    "gate_flags": [
     "student_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "得物官方宣讲口径为「为参与学生设立 500 万元现金池」，另有现金激励+实物奖励+种草赏金/视频收益；校级通知仅写「优胜者可获现金奖励」。单项金额与分档均未公开，cash_max 留空待核（500 万元为平台内容创作者激励总口径，不等于单一赛事奖金池）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "面向全国大学生（官方口径零门槛、支持个人自主报名）；本条报名/初赛时间为浙江农林大学暨阳学院商学院校赛版：报名及初赛 2026-11-30~2026-12-27，决赛 2027-01-04~2027-01-17。"
   },
   {
    "id": 235,
@@ -21912,7 +23804,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "按各项目自设的 bounty table 逐条漏洞付费，单笔从数十美元到上万美元不等（如 Anker/eufy 项目 Critical 档 US$1,000）；无统一奖池，另有 live hacking 活动与季度奖金。cash_max 留空（取决于所选项目）。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "全球安全研究人员，通常需 18 岁以上；每个 program 另有 scope、地区与身份限制，需通过平台注册/受邀后才能提交。"
   },
   {
    "id": 236,
@@ -22008,7 +23912,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "按 P1–P5 优先级分级付费：平台公开口径平均 P1 奖励约 US$3,000、累计已向白帽支付 US$200M+；月度 P1/P2 排行榜前三另有额外奖金。无统一奖池，cash_max 留空。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "全球安全研究人员；每个 program 单独设定 scope 与资格，需平台账号并通过项目 brief 审核。"
   },
   {
    "id": 237,
@@ -22104,7 +24020,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "按 GitHub issue 逐条悬赏，单笔常见 US$50~US$2,000+（如 ProjectDiscovery 榜单可见单笔 US$200）；金额由项目方或赞助方设定，完成后按条结算，无统一奖池。",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "全球开发者，需 GitHub 账号并按各仓库的 bounty 规则提 PR；部分 repo 有贡献者协议与 KYC 要求。"
   },
   {
    "id": 238,
@@ -22221,7 +24149,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 1000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "Single $1,000,000 grand prize, paid by bank transfer within 60 days of the announcement. Top 5 films premiere at the 1 Billion Followers Summit in Dubai (2027-01-08 to 01-10), where the winner is announced live.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "18+, open worldwide; free entry; one film per application (multiple applications allowed as separate entries); 5–7 minute original film with at least 70% generated in Seedance; English subtitles and the supplied intro required (2nd-edition ruleset)."
   },
   {
    "id": 239,
@@ -22331,7 +24271,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 450000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$450,000+ in cash and travel perks across five divisions (Film, Advertising, Music Video, Games, Behind-the-Scenes) plus Student Awards.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Open internationally; projects made after 2026-02-01 are eligible; unlimited entries; one category per project; winners announced 2027-02-11, gala April 2027."
   },
   {
    "id": 240,
@@ -22441,7 +24393,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 100000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$100,000 total: $50,000 / $30,000 / $20,000 for the top three series, plus five $1,000 runner-up prizes; top three also get a distribution deal on ReelFlix.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free entry; original, fully AI-made vertical drama series of at least 20 episodes; series format (not one-off shorts)."
   },
   {
    "id": 241,
@@ -22551,7 +24515,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 20000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$20,000 total prize pool (single pool, per-category split not published on the tracker page).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Make a 2–20 minute short film inside Showrunner Studio set in the Gossip Goblin universe; every story must begin with a client in a Ripper Doc's chair; free entry."
   },
   {
    "id": 242,
@@ -22661,7 +24637,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 20000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$20,000+ spread across nine prize lanes; the pool mixes cash and HeyGen credits, and per-lane amounts are not published on the tracker page.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Videos produced with HeyGen Video 1.0 or HeyGen MCP; nine lanes (product ads, skits, stories and others); judged on creativity, craft and storytelling; free entry."
   },
   {
    "id": 243,
@@ -22771,7 +24759,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 12000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$12,000+ total prize pool across three tracks (e-commerce product ads, AI short films / AI influencer, marketing brand ads); per-track split not published on the tracker page.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free entry; every entry must be created inside Migoo; three tracks as listed above."
   },
   {
    "id": 244,
@@ -22871,7 +24871,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "€10,000 Grand Prix, plus a 30-second cut of the winning film screened in all mk2 theatres for one week.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Films up to 314 seconds; one entry per person; at least one generative AI tool must be used in each of pre-production, production and post-production; free entry; theme \"(Dis)Connection\"."
   },
   {
    "id": 245,
@@ -22981,7 +24993,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 10000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$10,000 cash top prize (Best Film) plus six further category awards; per-category cash amounts not itemised on the tracker page.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free global online festival; films made with Flick or any outside AI tools; seven categories; judged story first."
   },
   {
    "id": 246,
@@ -23084,7 +25108,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 7500.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$7,500+ in cash prizes to winners (placement-level split not published on the tracker page).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free entry; fully AI-generated holiday short film; billed as the largest prize pool for a fully-AI holiday short."
   },
   {
    "id": 247,
@@ -23184,7 +25220,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 21000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "₩21,000,000 total (≈US$15,000 at sweep-time rates) across 32 winners, split into General and Student divisions; winning tracks get a professional re-arrangement and an official idol-album debut.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free entry; build an original AI-made song plus music video around one of 24 AI idol-hopeful characters supplied by NEXMUSE; General and Student divisions."
   },
   {
    "id": 248,
@@ -23287,7 +25335,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 3000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "$3,000 total: $2,000 grand prize + 10 x $100 early-entry bonuses; plus 100% of revenue from paid views for the first six months.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Free entry; upload a complete 20+ episode AI short-drama series to NEXTALE Studio by 2026-12-14."
   },
   {
    "id": 249,
@@ -23397,7 +25457,19 @@
    "score_known": 6,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 4500.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "Up to $4,500 in prizes plus a screening at CUT Night in Mallorca (June 2027); placement split not itemised on the tracker page.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Open to students, professionals and filmmakers worldwide; no architecture background required; 30-second to 3-minute short films about architecture and cities, made entirely with AI."
   },
   {
    "id": 250,
@@ -23511,7 +25583,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 40000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "총 상금 4,000만 원 (₩40,000,000 total); per-place breakdown not published on the public overview page (submission page is login-gated).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "만 19세 이상 anyone interested in AI agents (as of announcement date); individual or team (up to 10 including the leader); entry via the '참가 신청하기' button on the AI Factory page; builder platform opens 2026-12-04."
   },
   {
    "id": 251,
@@ -23618,7 +25702,19 @@
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 6
+   "score_known": 6,
+   "prize_ev": 0.0,
+   "prize_cash": 20000000.0,
+   "prize_kind": "",
+   "payout_mechanism": "现金（可提现/转账；税前与发放节奏待核）",
+   "prize_detail": "총상금 20,000,000원: 1등 500만원 x 1명, 2등 200만원 x 3명, 인기상 50만원 x 18명.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "제한없음 — anyone interested in AI video creation; must sign up on VIVID, pick one of six licensed IPs (리트와 메트, 패트와 매트, 럭키짱, 위리이야기, 더 나이트, 이카루스), follow that IP's mission brief; 30–120 second video, 16:9, HD (720p)+; multiple entries allowed but only one prize per entrant."
   },
   {
    "id": 253,
@@ -23714,7 +25810,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：Prize Pool\r\n\r\nTotal Prize Pool: SAR 790,000 (Approx. USD 210,000)\r\n\r\nOverall Winners\r\n\r\n1st Place: SAR 300,000 (Approx. USD 80,000)\r\n2nd Place: SAR 200,000 (Approx. USD 53,500)\r\n3rd Place: SAR 100,000 (Approx. USD 26,500)\r\n4th Place: SAR 60,000 (Approx. USD 16,000)\r\n5th Place: SAR 40,000 (Approx. USD 10,500)\r\n\r\nLocal Team Awards\r\n\r\n1st Local Team: SAR 40,000 (Approx. USD 10,500)\r\n2nd Local Team: SAR 30,000 (Approx. USD 8,000)\r\n3rd Local Team: SAR 20,000 (Approx. USD 5,300)",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 254,
@@ -23810,7 +25918,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime 未给奖金",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 255,
@@ -23906,7 +26026,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime 未给奖金",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 256,
@@ -24002,7 +26134,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：TBA but they will be cute",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 257,
@@ -24098,7 +26242,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：TBA",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 258,
@@ -24194,7 +26350,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：TBA",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 259,
@@ -24290,7 +26458,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：1st place: USD 512\r\n2nd place: USD 256\r\n3rd place: USD 128\r\nBounty: USD 64 for the first team to fully solve problem T during the contest",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 260,
@@ -24386,7 +26566,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：1st place: 500€ + goodies\r\n\r\n2nd place: 300€ + goodies\r\n\r\n3rd place: 150€ + goodies\r\n\r\nTop 10 teams: Direct admission interview eligibility at OTERIA, without a technical test.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 261,
@@ -24482,7 +26674,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：Prizes will be announced soon.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 262,
@@ -24578,7 +26782,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：Plus de 1 500 € de lots à remporter pour les 5 meilleurs participants !\r\n\r\n1re place :\r\n- Raspberry Pi / Flipper Zero\r\n- Admissibilité au Bachelor OTERIA\r\n\r\n2e place :\r\n- Kit Arduino\r\n- Admissibilité au Bachelor OTERIA\r\n\r\n3e place :\r\n- Enceinte JBL Clip\r\n- Admissibilité au Bachelor OTERIA\r\n\r\n4e et 5e places :\r\n- Kit OTERIA\r\n\r\nTop 5 :\r\n- T-shirt collector exclusif\r\n\r\nQualifications :\r\nLes 25 premiers du classement des qualifications sont directement admissibles au Bachelor OTERIA.\r\n\r\nLes 80 meilleurs participants du classement sans IA agentique seront invités à participer à la finale en présentiel, le 16 janvier 2027, au campus OTERIA.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 263,
@@ -24674,7 +26890,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：The prize pool for BackdoorCTF 2026 will be announced soon.\r\n\r\nStay tuned for the complete prize details and special awards!",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 264,
@@ -24770,7 +26998,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：CASH PRIZE POOL TBA\r\n\r\n1st place - 5x .xyz domains\r\n2nd place - 4x .xyz domains\r\n3rd place - 3x .xyz domains\r\n4th place - 2x .xyz domains\r\n5th place - 1x .xyz domain\r\nMassive thanks to gen.xyz for sponsoring us!!\r\n\r\nMore prizes TBD as we reach out to other sponsors!",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 265,
@@ -24866,7 +27106,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：.:: TBA ::.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 266,
@@ -24962,7 +27214,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：TBD",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 267,
@@ -25058,7 +27322,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：Sponsors:::::\r\n\r\nInfrastructure: Google Cloud • AlexHost\r\n\r\nDiamond: Replit • The XSS Rat • Mile2 • n8n • Agentboxd • Dahono Router • Netra Runtime • XYZ Registry • Sigreturn Labs\r\n\r\nGold: Antisyphon Training • SEKTOR7 Institute • Exegol • Netlas • Vulners • CTI Academy • ThinkCyber Group • O-Range Cybersecurity • Crypto Forensic Technology • Xploit Academy • RxCloud CyberLab • GiveMyCertificate • White Knight Labs\r\n\r\nSilver: Altered Security • HackerDNA • CyberHELP Asia • CyberHX • Aklera • BlueTeam Academy • Scrimba • Paraben • 010 Editor • Qualflare • Vorant • Jsmon Security • XHack AI • IteraCompute • OpenOSINT • ROCK KOREA\r\n\r\nMedia Partner: Team Cymru",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 268,
@@ -25154,7 +27430,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：The top three teams and the best write-up will receive the following prizes:\r\n1st Place: 40,000 SATS\r\n2nd Place: 30,000 SATS\r\n3rd Place: 25,000 SATS\r\n\r\nBest Write-Up: 25,000 SATS (awarded to the team with the most detailed and insightful post-event write-up, as judged by GaianSpace)",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 269,
@@ -25250,7 +27538,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：To be announced.",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 270,
@@ -25346,7 +27646,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime 未给奖金",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 271,
@@ -25442,7 +27754,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime 未给奖金",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 272,
@@ -25538,7 +27862,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "CTFtime prizes：The top teams will be invited to a workshop/seminar,\r\nwhere there will be food, beverages and demos. The #1 team will also receive a special symbolic prize.\r\n\r\nThere will also be seminar invites sent out to other teams based on how many slots end up being available.\r\n\r\n(You will need to register interest for the seminar on the website to be eligible for an invite, regardless of how well your team did).",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "CTFtime 公开赛事；以赛事页为准"
   },
   {
    "id": 276,
@@ -25634,7 +27970,19 @@
    "score_known": 5,
    "gate_flags": [
     "english_only"
-   ]
+   ],
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "官方 prize_amount：$<span data-currency-value>0</span>（现金席位数 7）",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "Devpost 公开黑客松；资格以项目页为准"
   },
   {
    "id": 398,
@@ -25720,7 +28068,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "官方 Bonus：0；BonusDesc：",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "ModelScope 活动/比赛；资格以活动页为准"
   },
   {
    "id": 399,
@@ -25806,7 +28166,19 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "官方 Bonus：0；BonusDesc：",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "ModelScope 活动/比赛；资格以活动页为准"
   },
   {
    "id": 400,
@@ -25892,16 +28264,30 @@
    },
    "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 5
+   "score_known": 5,
+   "prize_ev": 0.0,
+   "prize_cash": 0.0,
+   "prize_kind": "",
+   "payout_mechanism": "未核实",
+   "prize_detail": "官方 Bonus：0；BonusDesc：",
+   "reuse": 45.0,
+   "strategic": 40.0,
+   "friction": 0.0,
+   "real_name_required": "未核实",
+   "team_requirement": "未核实",
+   "platform_required": "未核实",
+   "threshold": "ModelScope 活动/比赛；资格以活动页为准"
   }
  ],
  "version": 5,
- "updated_at": "2026-11-30T14:03:23+08:00",
+ "updated_at": "2026-12-01 11:13 GMT+8",
  "schema_version": 5,
  "schema_note": "v5 合并台账：四类形态 + 纯现金档位 + 三种 EV 模型 + 门槛折算 + 事实/改口 + 证据等级",
  "bridge_note": "2026-11-26 起补齐 v3 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），原 v5 字段全部保留、主字段(deadline/prize/status/cash_max/ev)一律未覆盖；30 项按 name 与 _历史版本/v3-20261120/data/contests.json 100% 对齐无损回补，17 项 v5 新增按 ev→prize_ev、cash_max→prize_cash、gates→hard_flags 规则派生，prize_ev 缺失记 0（EV未核实，不参与期望值榜），绝不回退为「最高奖金×确定性」。备份：data/contests.bak-20261126.json。",
  "bridge_note_20261129": "2026-11-29：11-28 合入的 20 项（id 48-68）按 11-26 既定 BRIDGE/GATE_MAP 规则派生补齐 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），v5 主字段全部保留、主字段(deadline/prize/status/cash_max/ev/gates/evidence)一律未覆盖；prize_ev 取台账按结构估的 ev，未核实记 0（EV 未核实），绝不退化成「最高奖金×确定性」。补齐后全英文/需到场/资质硬排除项正确出局。备份：data/contests.bak-20261129.json。",
  "bridge_note_20261129_b": "2026-11-29 二次核验：14:08 并发流程又合入 13 项（id 69-81，海外赛/开源贡献赛/创作赛），全部缺 prize_ev 等契约字段。本轮按同一 BRIDGE/GATE_MAP 规则派生补齐，ev→prize_ev（缺失记 0，EV 未核实，绝不退化成 cash_max×certainty）、gates→hard_flags；主字段与既有 facts 全部未动。补齐后台账 77 项全部具备评分契约。",
  "sweep_note_20261129_b": "2026-11-29 14:12 RANK 会话 SWEEP：新发现 4 项赛事均命中硬排除，按 -学生 -校园 与 R5 在简报「已出局与待核实」留痕、未新增 items（沿用并发会话 14:08 处置，避免台账再膨胀）：①贵安新区智能体应用大赛（人民网贵州 11-20，总池 ¥11.6 万 / 89 亿算力 Token / 零收费，11-18~29 线上报名，11-30 初赛，12-10 贵阳决赛线下路演答辩；创新赛道限省内高校在校师生、创业赛道限省内注册企业、牵头单位须省内主体）→ 地区排除 + 学生向 + 需线下到场；②北大首届「AI+化学」Agent&Skills 挑战赛（11-27~12-20 报名，2027-02-22 交作品，2027-03 现场答辩，最高 ¥3,000/队，限北大在校本科生/研究生）→ 学生向 + 需线下到场；③河北科技大学首届 AI 智能体与技能开发应用大赛（11-29 前报名，校内师生，线下决赛答辩）→ 学生向 + 需线下到场；④网易智企 ClawHive 全国 Skill 技能大赛·长沙站（11-23~12-18 线上开发初审，现金池 ¥2.1 万＝冠军 ¥4,500×1 / 亚军 ¥2,500×3 / 季军 ¥1,500×6，另有约 ¥5 万平台权益池为非现金不折算；12-18 长沙决赛现场 TOP10 路演，须现场真实运行任务链路、禁 PPT/录屏）→ 需线下到场 + 游戏行业赛道。",
- "verify_note_20261130": "2026-11-30 11:10 增量 VERIFY：本轮只追加 facts 与 corrections，未覆盖任何既有 fact；status 改动 1 项（id22 pending→verified）、deadline_submission 补齐 1 项（id22）。id6/id21 的 closed 状态由今早 08:24 会话写入，本轮补 R9 改口留痕。新赛事线索 4 项全部命中硬排除，按 -学生 -校园 在简报留痕、不入库。备份：data/contests.bak-20261130-1110.json。"
+ "verify_note_20261130": "2026-11-30 11:10 增量 VERIFY：本轮只追加 facts 与 corrections，未覆盖任何既有 fact；status 改动 1 项（id22 pending→verified）、deadline_submission 补齐 1 项（id22）。id6/id21 的 closed 状态由今早 08:24 会话写入，本轮补 R9 改口留痕。新赛事线索 4 项全部命中硬排除，按 -学生 -校园 在简报留痕、不入库。备份：data/contests.bak-20261130-1110.json。",
+ "sweep_note_20261201": "2026-12-01 11:13 GMT+8 增量 SWEEP（只找三类变化：新赛事 / 状态变更 / pending 落定）：【结论】无新可参与赛事、无延期-关闭-改规则状态变更、pending 项 id=75 未落定 → 今日无实质变化。【A 级复核无变更】①绿联 hackathon.ugnas.com 官网全文直读：赛程 11.09-12.07/12.08-12/12.13-17/12-18/2027-01-09、¥34,000 现金结构、个人或团队可报，无变更；②龙蜥：openanolis.cn 官方大会页 + 官方公众号 A 级确认二期征集10-30~12-13/评审 12-14-15/公布 12-29，补齐 11-30 遗留的二次确认待办（见 id=5 correction）；③skillhub.cn/contest 仍第 3 期「宝藏母校」Skill 大赛（8.12-9.9 截止、校园向、6 万 Credits+SVIP 无现金），第 4 期未启动；④WorkBuddy 官网无 12 月新活动入口；⑤腾讯云开发者社区 WorkBuddy 频道无新现金征集。【pending 落定核查】id=75 B站 S2 仍无官方投稿截止，维持 pending（详见其 facts）。【同名易混，不作为状态变更】央广网 11-30《2026CCF 科技创业大赛行业赛总决赛 11-27 张家港举办》指的是 CCF TEC 行业赛（AI+智能制造赛道），与台账历史 id=23「CCF TEC-AGI」非同一赛事；深圳光明网 11-26「2026 CCF 大数据与计算智能大赛（BDCI）成都颁奖」为第三个赛。三者不混记、不编造台账项。【华为云小红书 Skill 赛】11-25 华为云社区参赛者一手实操博客（bbs.huaweicloud.cn/blogs/543023：11-06 提交、11-24 起抽奖子活动、11-26 抽奖结束、大赛整体报名到 11-29）为 B 级佐证，与 11-30 已判 closed 一致，无新证据推翻；id=21 已被 11-30 下午 S3 流程清理出台账，不再重复登记。【新线索均硬排除/非赛事/纯非现金，未入库】（检索负词 -学生 -校园）：①2026 全国大学生 AI 应用实践大赛·腾讯 WorkBuddy 创作挑战赛＝限在校生 + 29 元报名费（双红线）；②西安邮电大学 WorkBuddy 实战训练营（12-01 线下校园活动、非赛事）；③WorkBuddy 开发者沙龙·珠海（12-06 线下、非赛事、无奖金）；④腾讯光子/造化首届体素游戏创作大赛＝存量 id=19，已 excluded（作品主体为游戏 + 视频 Demo）；⑤腾讯混元 Hy4 flash「小钱办大事」挑战（至 12-20，奖池千亿 Token 前十分 200 亿/100 亿）＝纯资源非现金、需社媒发回答晒作品，按 R2 不折算、不进主榜；⑥腾讯游戏创作大赛 / 高校黑客松＝学生向 + 游戏方向 + Credits 非现金。【环境事实】11-30 14:03 S3 全量扫描把台账 80→249 项（id 1-400、唯一 249），190 项缺 brief.py 契约字段，本脚本按 11-26 既定 BRIDGE/GATE_MAP 派生补齐，主字段一律未覆盖；老 id 6/21/23/29/30 已被该流程清理出台账。",
+ "bridge_note_20261201": "2026-12-01：11-30 下午 S3 全量扫描合入的 190 项按 11-26/11-29 既定 BRIDGE/GATE_MAP 规则派生补齐 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），v5 主字段全部保留、主字段(deadline/prize/status/cash_max/ev/gates/evidence)一律未覆盖；prize_ev 取台账按结构估的 ev，未核实记 0（EV 未核实），绝不退化成「最高奖金×确定性」。补齐后 45 项全英文 + 学生向 + 需到场等硬排除项正确出局。备份：data/contests.bak-20261201-1113.json。"
 }

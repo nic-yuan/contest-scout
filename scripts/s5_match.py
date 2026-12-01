@@ -80,6 +80,8 @@ def hard_fail(it, p, f):
         reasons.append("device")
     if c.get("exclude_security") and f["security"]:
         reasons.append("security")
+    if c.get("avoid_mass_competitions") and crowd_level(it):
+        reasons.append("mass_competition")
     if (c.get("exclude_qualification") or "qualification_required" in rl) and f["qualification"]:
         reasons.append("qualification")
     if f["region_foreign"]:
@@ -107,7 +109,36 @@ def hard_fail(it, p, f):
     return reasons
 
 
+MASS_STRICT = ("金种子杯", "中国国际大学生创新大赛", "互联网+", "挑战杯", "创青春",
+               "中国创翼", "创客中国", "中国创新创业大赛", "大学生创业大赛", "职业技能大赛")
+MASS_GENERIC = ("创新创业大赛", "创业大赛", "创客大赛", "创新大赛")
+GOV_WORDS = ("教育厅", "人社厅", "科技厅", "共青团", "政府", "委员会", "人社局", "科技局")
+
+
+def crowd_level(it):
+    """判断是否“报名极多、拿奖概率低”的政府大众赛。"""
+    t = txt(it)
+    org = str(it.get("organizer") or "")
+    strict = any(k in t for k in MASS_STRICT)
+    generic = any(k in t for k in MASS_GENERIC)
+    gov = any(k in org for k in GOV_WORDS) or any(k in t for k in GOV_WORDS)
+    broad = any(k in t for k in ("不限地域", "不限户籍", "不限国籍", "全国", "全省", "全球"))
+    import re as _re
+    m = _re.search(r"(?:参赛|报名|项目|团队)[^。；;]{0,24}?(\d{4,})", t)
+    big = bool(m and int(m.group(1)) >= 5000)
+    if strict or big:
+        return "very_high"
+    if generic and gov and broad:
+        return "high"
+    return None
+
+
 def competition_est(it):
+    c = crowd_level(it)
+    if c == "very_high":
+        return 0.03
+    if c == "high":
+        return 0.1
     t = txt(it)
     try:
         parts = int(it.get("participants") or 0)

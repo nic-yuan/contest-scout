@@ -498,7 +498,7 @@ body.modal-open{overflow:hidden}
       <a href="#/profiles" data-route="profiles">画像匹配</a>
       <a href="#/about" data-route="about">数据说明</a>
     </nav>
-    <span class="snapshot">数据快照 <b>2026-11-30</b></span>
+    <span class="snapshot">数据截至 <b>@@DATA_DATE@@</b> · 构建 @@BUILD_DATE@@</span>
   </div>
 </header>
 
@@ -520,7 +520,7 @@ body.modal-open{overflow:hidden}
           <div class="stat"><strong data-meta="sourceTotal">282</strong><span>个信息源</span><small>海外 / 大厂 / 政府 / 社区</small></div>
           <div class="stat"><strong>31</strong><span>个省级地区</span><small>31 / 31 省全覆盖</small></div>
         </div>
-        <p class="hero-note">数据快照 2026-11-30 · 非官方聚合站，报名前请以主办方页面为准。</p>
+        <p class="hero-note">数据截至 @@DATA_DATE@@ · 非官方聚合站，报名前请以主办方页面为准。</p>
       </div>
     </div>
 
@@ -716,7 +716,7 @@ body.modal-open{overflow:hidden}
       <div class="about-grid">
         <section class="card about-card">
           <h2>一、数据快照</h2>
-          <p>当前站点为静态快照，数据日期 <b>2026-11-30</b>，共 <b data-meta="total">249</b> 条赛事，来自 <b data-meta="sourceTotal">282</b> 个启用信息源，覆盖 <b>31 / 31</b> 个省级地区。以下数字均由 <code>outputs/contests.json</code> 与 <code>data/sources.json</code> 在构建时计算。</p>
+          <p>当前站点为静态快照，数据截至 <b>@@DATA_DATE@@</b> · 构建 @@BUILD_DATE@@，共 <b data-meta="total">249</b> 条赛事，来自 <b data-meta="sourceTotal">282</b> 个启用信息源，覆盖 <b>31 / 31</b> 个省级地区。以下数字均由 <code>outputs/contests.json</code> 与 <code>data/sources.json</code> 在构建时计算。</p>
           <table class="metric-table">
             <thead><tr><th>指标</th><th>数值</th></tr></thead>
             <tbody id="overviewBody"></tbody>
@@ -794,7 +794,7 @@ body.modal-open{overflow:hidden}
             <li><b>无报名人数：</b>多数赛事缺少参赛人数、获奖席位与历史中签率，竞争维度多为空值，fit 的置信度有限。</li>
             <li><b>截止格式：</b>截止日期格式不统一，<b data-meta="unknownDeadline">4</b> 条为未核实 / TBA / 滚动开放，本页按「未核实」或「常设」处理。</li>
             <li><b>现金口径：</b>折人民币使用快照汇率，未扣税、未计非现金权益（积分、流量、云资源、旅游、实物）；「单赛最高现金」不等于奖池总额。</li>
-            <li><b>时效与存量：</b>数据为 2026-11-30 快照，主办方可能延期或改规则；另有 <b data-meta="expired">6</b> 条截止日已过，为保留记录仍展示，详情中可确认。</li>
+            <li><b>时效与存量：</b>数据截至 @@DATA_DATE@@，主办方可能延期或改规则；另有 <b data-meta="expired">6</b> 条截止日已过，为保留记录仍展示，详情中可确认。</li>
             <li><b>画像为示例：</b>4 个画像是典型示例，不代表你的真实偏好；fit 与档位仅用于收敛范围，不是报名建议。</li>
           </ul>
         </section>
@@ -822,7 +822,7 @@ body.modal-open{overflow:hidden}
       <span aria-hidden="true">·</span>
       <a href="#/home">回到顶部</a>
     </div>
-    <div class="footer-meta">数据日期 <b>2026-11-30</b> · 静态快照</div>
+    <div class="footer-meta">数据截至 <b>@@DATA_DATE@@</b> · 构建 @@BUILD_DATE@@ · 静态快照</div>
     <p class="footer-disclaimer">非官方聚合站，报名前以主办方页面为准。本站不代报名、不收费、不保证信息实时完整。</p>
   </div>
 </footer>
@@ -993,7 +993,10 @@ var state = {
   sortDir:1,
   filters:{ q:"", tier:"", evidence:"", kind:"", deadline:"", minCash:null, maxHours:null },
   compare:[],
-  showAvoid:false
+  showAvoid:false,
+  favorites:[],
+  decisions:{},
+  favOnly:false
 };
 var countsCache = {};
 function profileCounts(pid){
@@ -1213,7 +1216,11 @@ function matchesFilters(x){
   return true;
 }
 function filteredRows(){
-  return DATA.items.filter(matchesFilters);
+  var rows = DATA.items.filter(matchesFilters);
+  if (state.favOnly && Array.isArray(state.favorites)) {
+    rows = rows.filter(function(x){ return state.favorites.indexOf(x.id) >= 0; });
+  }
+  return rows;
 }
 function sortValue(x, key){
   switch (key) {
@@ -1670,17 +1677,18 @@ route();
 </div>
 <script>
 (function(){
+  var CS = window.__cs || {};
   var KEY = "cs-prefs-v1";
   function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
-  function write(){ try { localStorage.setItem(KEY, JSON.stringify({version:1, profile:state.profile, compare:state.compare, showAvoid:state.showAvoid})); } catch(e){} }
-  var origSet = window.setProfile;
-  if (origSet) window.setProfile = function(pid){ origSet(pid); write(); };
-  var origToggle = window.toggleCompare;
-  if (origToggle) window.toggleCompare = function(id){ origToggle(id); write(); };
+  function write(){ try { localStorage.setItem(KEY, JSON.stringify({version:1, profile:CS.state.profile, compare:CS.state.compare, showAvoid:CS.state.showAvoid})); } catch(e){} }
+  var origSet = CS.setProfile;
+  if (origSet) CS.setProfile = function(pid){ origSet(pid); write(); };
+  var origToggle = CS.toggleCompare;
+  if (origToggle) CS.toggleCompare = function(id){ origToggle(id); write(); };
   setTimeout(function(){
     var p = read();
-    if (p.profile) { try { window.setProfile(p.profile); } catch(e){} }
-    if (Array.isArray(p.compare)) { state.compare = p.compare.slice(0,3); if (window.syncCompare) syncCompare(); }
+    if (p.profile) { try { CS.setProfile(p.profile); } catch(e){} }
+    if (Array.isArray(p.compare)) { CS.state.compare = p.compare.slice(0,3); if (CS.syncCompare) CS.syncCompare(); }
     var s = document.getElementById("prefStatus"); if (s) s.textContent = "偏好已本地保存";
   }, 0);
   document.getElementById("prefExport").onclick = function(){
@@ -1701,6 +1709,90 @@ route();
     };
     r.readAsText(f);
   };
+})();
+</script>
+
+<style>
+.cs-fav{display:inline-flex;gap:6px;flex-wrap:wrap;margin-right:8px}
+.cs-fav button{font:inherit;font-size:12px;padding:4px 8px;border:1px solid var(--line,#e5e6eb);border-radius:7px;background:#fff;cursor:pointer}
+.cs-fav button.on{background:#fff7e6;border-color:#f59e0b;color:#b45309}
+.cs-onboard{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:120;display:flex;align-items:center;justify-content:center;padding:18px}
+.cs-onboard .box{background:#fff;max-width:520px;width:100%;border-radius:14px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.cs-onboard h2{font-size:18px;margin:0 0 6px}
+.cs-onboard p{color:#64748b;font-size:13px;margin:0 0 14px}
+.cs-onboard .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cs-onboard .opt{border:1px solid #e2e8f0;border-radius:10px;padding:10px;cursor:pointer;font-size:13px}
+.cs-onboard .opt:hover{border-color:#2563eb;background:#f8faff}
+.cs-onboard .skip{float:right;font-size:12px;color:#64748b;cursor:pointer;background:none;border:0}
+</style>
+<script>
+(function(){
+  var CS = window.__cs; if (!CS) return;
+  var state = CS.state;
+  var KEY = "cs-v2", ONB = "cs-onboarded";
+  function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
+  var saved = read();
+  state.favorites = Array.isArray(saved.favorites) ? saved.favorites.slice() : [];
+  state.decisions = saved.decisions && typeof saved.decisions === "object" ? saved.decisions : {};
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify({favorites:state.favorites, decisions:state.decisions})); } catch(e){} }
+  function toastSafe(m){ try { CS.toast(m); } catch(e){} }
+  function isFav(id){ return state.favorites.indexOf(id) >= 0; }
+  function toggleFav(id){
+    var i = state.favorites.indexOf(id);
+    if (i >= 0) { state.favorites.splice(i,1); toastSafe("已取消收藏"); } else { state.favorites.push(id); toastSafe("已收藏"); }
+    save();
+    if (state.route === "contests") CS.renderTable();
+    enhance(id);
+  }
+  function setDecision(id, v){ state.decisions[id] = v; save(); toastSafe(v === "applied" ? "已标记已投" : "已标记放弃"); enhance(id); }
+  window.csToggleFav = toggleFav;
+  window.csDecision = setDecision;
+  window.csShare = function(id){
+    var url = location.origin + location.pathname + "?item=" + encodeURIComponent(id);
+    function fallback(u){ var ta=document.createElement("textarea"); ta.value=u; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");toastSafe("链接已复制");}catch(e){toastSafe("复制失败，请手动复制");} ta.remove(); }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){toastSafe("链接已复制");},function(){fallback(url);});
+      else fallback(url);
+    } catch(e){ fallback(url); }
+  };
+  var origDetail = CS.openDetail;
+  function enhance(id){
+    var foot = document.getElementById("detailFoot"); if (!foot) return;
+    var old = foot.querySelector(".cs-fav"); if (old) old.remove();
+    var app = state.decisions[id] === "applied", skip = state.decisions[id] === "skipped", fav = isFav(id);
+    var html = '<span class="cs-fav">' +
+      '<button class="' + (fav ? 'on' : '') + '" onclick="csToggleFav(' + id + ')">' + (fav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
+      '<button class="' + (app ? 'on' : '') + '" onclick="csDecision(' + id + ',\'applied\')">' + (app ? '✓ 已投' : '标记已投') + '</button>' +
+      '<button class="' + (skip ? 'on' : '') + '" onclick="csDecision(' + id + ',\'skipped\')">' + (skip ? '✕ 已放弃' : '放弃') + '</button>' +
+      '<button onclick="csShare(' + id + ')">分享链接</button>' +
+      '</span>';
+    foot.insertAdjacentHTML("afterbegin", html);
+  }
+  CS.openDetail = function(id){ origDetail(id); setTimeout(function(){ enhance(id); }, 0); };
+  var bar = document.getElementById("prefsBar");
+  if (bar) {
+    var lab = document.createElement("label");
+    lab.style.cssText = "display:flex;gap:4px;align-items:center;cursor:pointer";
+    lab.innerHTML = '<input type="checkbox" id="csFavOnly"> 只看收藏';
+    bar.appendChild(lab);
+    lab.querySelector("input").onchange = function(e){ state.favOnly = e.target.checked; if (state.route === "contests") CS.renderTable(); };
+  }
+  function onboard(){
+    if (localStorage.getItem(ONB)) return;
+    var opts = [["mine","现金优先"],["university-student-cn","大学生"],["enterprise-only-cn","企业"],["opc-cn-cash","OPC"]];
+    var html = '<div class="cs-onboard"><div class="box"><button class="skip" id="csSkip">跳过</button>' +
+      '<h2>先选一个画像</h2><p>30 秒选一个，之后可随时切换。画像只存本地，不上传。</p><div class="opts">' +
+      opts.map(function(o){ return '<div class="opt" data-p="'+o[0]+'"><b>'+o[1]+'</b><br><small>按这个口径看推荐</small></div>'; }).join("") +
+      '</div></div></div>';
+    document.body.insertAdjacentHTML("beforeend", html);
+    var box = document.querySelector(".cs-onboard");
+    function close(){ box.remove(); localStorage.setItem(ONB,"1"); }
+    box.querySelector("#csSkip").onclick = close;
+    Array.prototype.forEach.call(box.querySelectorAll(".opt"), function(el){ el.onclick = function(){ try{ CS.setProfile(el.getAttribute("data-p")); }catch(e){} close(); }; });
+  }
+  setTimeout(onboard, 700);
+  var item = new URLSearchParams(location.search).get("item");
+  if (item) setTimeout(function(){ try{ CS.openDetail(Number(item)); }catch(e){} }, 900);
 })();
 </script>
 </body>

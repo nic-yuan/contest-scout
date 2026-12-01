@@ -66,6 +66,14 @@ def action(it, today):
     return "先确认投入产出，再排期"
 
 
+def active(it, today):
+    if it.get("perennial"):
+        return True
+    ds = [day(it.get(k)) for k in ("deadline_registration", "deadline_submission")]
+    ds = [x for x in ds if x]
+    return (not ds) or min(ds) >= today
+
+
 def line(it, fit, today):
     ds = []
     for k, label in (("deadline_registration", "报名"), ("deadline_submission", "交付")):
@@ -107,6 +115,8 @@ def main():
         if r["tier"] != "重点攻":
             continue
         it = by_id.get(r["id"])
+        if not active(it, today):
+            continue
         d = day(it.get("deadline_registration") or it.get("deadline_submission"))
         urgency = 0.05 if d and (d.date() - today.date()).days <= 7 else 0
         start.append((r["fit"] + urgency, r, it))
@@ -119,14 +129,18 @@ def main():
         if r["id"] in start_ids or r["tier"] != "重点攻":
             continue
         it = by_id.get(r["id"])
+        if not active(it, today):
+            continue
         d = day(it.get("deadline_registration") or it.get("deadline_submission"))
         if d and 0 <= (d.date() - today.date()).days <= 7:
             week.append((d, r, it))
     week.sort(key=lambda x: x[0])
     week = week[:5]
     used = start_ids | {r["id"] for _, r, _ in week}
+    cash_primary = "cash" in (p.get("goals", {}).get("primary") or [])
     new = [r for r in good if r["id"] not in used and r["tier"] == "可看"
-           and r["evidence"] in ("A", "B")][:5]
+           and r["evidence"] in ("A", "B") and active(by_id.get(r["id"]), today)
+           and (not cash_primary or r.get("cash") is not None)][:5]
     bad = [r for r in rows if r["tier"] == "别碰"]
     reasons = {}
     for r in bad:

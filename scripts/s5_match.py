@@ -196,6 +196,8 @@ def rank(items, p):
             cash0 = it.get("cash_max")
             if cash0 is None or cash0 < 10000:
                 tier, reason = "可看", "C 级/金额低，降为可看"
+        if tier == "重点攻" and it.get("cash_max") is None and "cash" in (p.get("goals", {}).get("primary") or []):
+            tier, reason = "可看", "现金未核实，降为可看"
         rows.append({"id": it.get("id"), "name": it.get("name"), "cash": it.get("cash_max"),
                      "currency": it.get("currency"), "deadline": it.get("deadline_submission") or it.get("deadline_registration"),
                      "hours": it.get("hours"), "evidence": it.get("evidence"),

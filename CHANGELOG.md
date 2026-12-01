@@ -1,20 +1,24 @@
 # CHANGELOG
 
-## Unreleased (v1.1.0-dev)
+## v1.1.0 · 2026-12-01
 
-- 站点显示动态「数据截至/构建日期」
-- GitHub Actions 失败自动建 Issue（daily/weekly）
-- 版本管理：VERSION、release.py、versioning.md
+Phase 1：数据新鲜 + 留存 UI。
 
-# v1.0.0 · 2026-12-01
+- 站点显示动态「数据截至 / 构建日期」
+- 收藏 / 标记已投 / 标记放弃（localStorage）
+- 分享单条赛事链接（`?item=id` 直达详情）
+- 首次访问 onboarding：30 秒选画像
+- 只看收藏筛选
+- 日报过滤：已截止不进「今天能开始」，现金未核实不进重点攻
+- GitHub Actions 失败自动建 Issue
+- KPI 脚本 `scripts/kpi.py`
+- 版本管理：VERSION / release.py / versioning.md
+- 测试：68 通过
 
-首个可发布基线：
-
-- 249 条正式台账、4 个画像、静态聚合站
-- 日报/工作台/一键 runbook/Windows 定时任务
-- GitHub Actions 每日站点构建 + 每周全量
-- C 级金额清零、0 金额归一、68 测试
-- 线上：https://nic-yuan.github.io/contest-scout/
+已知遗留（P1.2 数据长尾，v1.1.1 继续）：
+- 全库 114 条 URL 为首页/列表，3 条无 URL
+- EV 仅 23/249 可算
+- 55 源未扫
 
 ## v7.2 · 2026-11-30（S6.4 定时 + 发布包）
 

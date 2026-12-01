@@ -993,7 +993,10 @@ var state = {
   sortDir:1,
   filters:{ q:"", tier:"", evidence:"", kind:"", deadline:"", minCash:null, maxHours:null },
   compare:[],
-  showAvoid:false
+  showAvoid:false,
+  favorites:[],
+  decisions:{},
+  favOnly:false
 };
 var countsCache = {};
 function profileCounts(pid){
@@ -1213,7 +1216,11 @@ function matchesFilters(x){
   return true;
 }
 function filteredRows(){
-  return DATA.items.filter(matchesFilters);
+  var rows = DATA.items.filter(matchesFilters);
+  if (state.favOnly && Array.isArray(state.favorites)) {
+    rows = rows.filter(function(x){ return state.favorites.indexOf(x.id) >= 0; });
+  }
+  return rows;
 }
 function sortValue(x, key){
   switch (key) {
@@ -1670,17 +1677,18 @@ route();
 </div>
 <script>
 (function(){
+  var CS = window.__cs || {};
   var KEY = "cs-prefs-v1";
   function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
-  function write(){ try { localStorage.setItem(KEY, JSON.stringify({version:1, profile:state.profile, compare:state.compare, showAvoid:state.showAvoid})); } catch(e){} }
-  var origSet = window.setProfile;
-  if (origSet) window.setProfile = function(pid){ origSet(pid); write(); };
-  var origToggle = window.toggleCompare;
-  if (origToggle) window.toggleCompare = function(id){ origToggle(id); write(); };
+  function write(){ try { localStorage.setItem(KEY, JSON.stringify({version:1, profile:CS.state.profile, compare:CS.state.compare, showAvoid:CS.state.showAvoid})); } catch(e){} }
+  var origSet = CS.setProfile;
+  if (origSet) CS.setProfile = function(pid){ origSet(pid); write(); };
+  var origToggle = CS.toggleCompare;
+  if (origToggle) CS.toggleCompare = function(id){ origToggle(id); write(); };
   setTimeout(function(){
     var p = read();
-    if (p.profile) { try { window.setProfile(p.profile); } catch(e){} }
-    if (Array.isArray(p.compare)) { state.compare = p.compare.slice(0,3); if (window.syncCompare) syncCompare(); }
+    if (p.profile) { try { CS.setProfile(p.profile); } catch(e){} }
+    if (Array.isArray(p.compare)) { CS.state.compare = p.compare.slice(0,3); if (CS.syncCompare) CS.syncCompare(); }
     var s = document.getElementById("prefStatus"); if (s) s.textContent = "偏好已本地保存";
   }, 0);
   document.getElementById("prefExport").onclick = function(){
@@ -1719,60 +1727,39 @@ route();
 </style>
 <script>
 (function(){
+  var CS = window.__cs; if (!CS) return;
+  var state = CS.state;
   var KEY = "cs-v2", ONB = "cs-onboarded";
   function read(){ try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ return {}; } }
   var saved = read();
   state.favorites = Array.isArray(saved.favorites) ? saved.favorites.slice() : [];
   state.decisions = saved.decisions && typeof saved.decisions === "object" ? saved.decisions : {};
-  state.favOnly = false;
-  function save(){
-    try { localStorage.setItem(KEY, JSON.stringify({favorites:state.favorites, decisions:state.decisions})); } catch(e){}
-  }
-  function toastSafe(m){ try { toast(m); } catch(e){} }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify({favorites:state.favorites, decisions:state.decisions})); } catch(e){} }
+  function toastSafe(m){ try { CS.toast(m); } catch(e){} }
   function isFav(id){ return state.favorites.indexOf(id) >= 0; }
   function toggleFav(id){
     var i = state.favorites.indexOf(id);
-    if (i >= 0) { state.favorites.splice(i,1); toastSafe("已取消收藏"); }
-    else { state.favorites.push(id); toastSafe("已收藏"); }
+    if (i >= 0) { state.favorites.splice(i,1); toastSafe("已取消收藏"); } else { state.favorites.push(id); toastSafe("已收藏"); }
     save();
-    if (state.route === "contests") renderTable();
-    var foot = document.getElementById("detailFoot");
-    if (foot && foot.querySelector(".cs-fav")) { enhance(id); }
-  }
-  function setDecision(id, v){
-    state.decisions[id] = v; save(); toastSafe(v === "applied" ? "已标记已投" : "已标记放弃");
+    if (state.route === "contests") CS.renderTable();
     enhance(id);
   }
-  window.csToggleFav = function(id){ toggleFav(id); };
-  window.csDecision = function(id,v){ setDecision(id,v); };
+  function setDecision(id, v){ state.decisions[id] = v; save(); toastSafe(v === "applied" ? "已标记已投" : "已标记放弃"); enhance(id); }
+  window.csToggleFav = toggleFav;
+  window.csDecision = setDecision;
   window.csShare = function(id){
-    var base = location.origin + location.pathname;
-    var url = base + "?item=" + encodeURIComponent(id);
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function(){ toastSafe("链接已复制"); }, function(){ fallback(url); });
-      } else fallback(url);
-    } catch(e){ fallback(url); }
+    var url = location.origin + location.pathname + "?item=" + encodeURIComponent(id);
     function fallback(u){ var ta=document.createElement("textarea"); ta.value=u; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");toastSafe("链接已复制");}catch(e){toastSafe("复制失败，请手动复制");} ta.remove(); }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){toastSafe("链接已复制");},function(){fallback(url);});
+      else fallback(url);
+    } catch(e){ fallback(url); }
   };
-
-  // 收藏过滤：包一层 filteredRows
-  var origFilter = window.filteredRows;
-  if (origFilter) {
-    window.filteredRows = function(){
-      var rows = origFilter();
-      if (state.favOnly) rows = rows.filter(function(x){ return isFav(x.id); });
-      return rows;
-    };
-  }
-  // 详情页操作按钮
-  var origDetail = window.openDetail;
+  var origDetail = CS.openDetail;
   function enhance(id){
-    var foot = document.getElementById("detailFoot");
-    if (!foot) return;
+    var foot = document.getElementById("detailFoot"); if (!foot) return;
     var old = foot.querySelector(".cs-fav"); if (old) old.remove();
-    var app = state.decisions[id] === "applied", skip = state.decisions[id] === "skipped";
-    var fav = isFav(id);
+    var app = state.decisions[id] === "applied", skip = state.decisions[id] === "skipped", fav = isFav(id);
     var html = '<span class="cs-fav">' +
       '<button class="' + (fav ? 'on' : '') + '" onclick="csToggleFav(' + id + ')">' + (fav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
       '<button class="' + (app ? 'on' : '') + '" onclick="csDecision(' + id + ',\'applied\')">' + (app ? '✓ 已投' : '标记已投') + '</button>' +
@@ -1781,27 +1768,19 @@ route();
       '</span>';
     foot.insertAdjacentHTML("afterbegin", html);
   }
-  if (origDetail) window.openDetail = function(id){ origDetail(id); setTimeout(function(){ enhance(id); }, 0); };
-
-  // 只看收藏
+  CS.openDetail = function(id){ origDetail(id); setTimeout(function(){ enhance(id); }, 0); };
   var bar = document.getElementById("prefsBar");
   if (bar) {
     var lab = document.createElement("label");
     lab.style.cssText = "display:flex;gap:4px;align-items:center;cursor:pointer";
     lab.innerHTML = '<input type="checkbox" id="csFavOnly"> 只看收藏';
     bar.appendChild(lab);
-    lab.querySelector("input").onchange = function(e){
-      state.favOnly = e.target.checked;
-      if (state.route === "contests") renderTable();
-    };
+    lab.querySelector("input").onchange = function(e){ state.favOnly = e.target.checked; if (state.route === "contests") CS.renderTable(); };
   }
-
-  // 首次 onboarding
   function onboard(){
     if (localStorage.getItem(ONB)) return;
     var opts = [["mine","现金优先"],["university-student-cn","大学生"],["enterprise-only-cn","企业"],["opc-cn-cash","OPC"]];
-    var html = '<div class="cs-onboard"><div class="box">' +
-      '<button class="skip" id="csSkip">跳过</button>' +
+    var html = '<div class="cs-onboard"><div class="box"><button class="skip" id="csSkip">跳过</button>' +
       '<h2>先选一个画像</h2><p>30 秒选一个，之后可随时切换。画像只存本地，不上传。</p><div class="opts">' +
       opts.map(function(o){ return '<div class="opt" data-p="'+o[0]+'"><b>'+o[1]+'</b><br><small>按这个口径看推荐</small></div>'; }).join("") +
       '</div></div></div>';
@@ -1809,15 +1788,11 @@ route();
     var box = document.querySelector(".cs-onboard");
     function close(){ box.remove(); localStorage.setItem(ONB,"1"); }
     box.querySelector("#csSkip").onclick = close;
-    Array.prototype.forEach.call(box.querySelectorAll(".opt"), function(el){
-      el.onclick = function(){ try{ setProfile(el.getAttribute("data-p")); }catch(e){} close(); };
-    });
+    Array.prototype.forEach.call(box.querySelectorAll(".opt"), function(el){ el.onclick = function(){ try{ CS.setProfile(el.getAttribute("data-p")); }catch(e){} close(); }; });
   }
   setTimeout(onboard, 700);
-
-  // 分享链接直达
   var item = new URLSearchParams(location.search).get("item");
-  if (item) setTimeout(function(){ try{ window.openDetail(Number(item)); }catch(e){} }, 900);
+  if (item) setTimeout(function(){ try{ CS.openDetail(Number(item)); }catch(e){} }, 900);
 })();
 </script>
 </body>

@@ -1,5 +1,15 @@
 # CHANGELOG
 
+# v1.0.0 · 2026-12-01
+
+首个可发布基线：
+
+- 249 条正式台账、4 个画像、静态聚合站
+- 日报/工作台/一键 runbook/Windows 定时任务
+- GitHub Actions 每日站点构建 + 每周全量
+- C 级金额清零、0 金额归一、68 测试
+- 线上：https://nic-yuan.github.io/contest-scout/
+
 ## v7.2 · 2026-11-30（S6.4 定时 + 发布包）
 
 - 注册 Windows 计划任务 `ContestScout-Daily`（每日 08:30），实测通过。

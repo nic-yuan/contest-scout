@@ -24,7 +24,8 @@
     ],
     "min_cash": 5000,
     "max_hours_per_deal": 60,
-    "deadline_window_days": null
+    "deadline_window_days": null,
+    "avoid_mass_competitions": true
   },
   "capacity": {
     "hours_per_week": 30,
@@ -52,5 +53,5 @@
     "ev": 0.0
   },
   "profile_id": "opc-cn-cash",
-  "notes": "典型画像：OPC 一人公司，现金优先、30h/周、可少量现场、不接受学生/英文/露脸"
+  "notes": "典型画像：OPC 一人公司，现金优先、30h/周、可少量现场、不接受学生/英文/露脸；大众创业赛（报名极多）基本不参与"
 }

@@ -11,8 +11,8 @@
       "type": "bigtech",
       "url": "https://tianchi.aliyun.com",
       "cadence_days": 7,
-      "last_checked": "2026-11-30",
-      "found_last": 9,
+      "last_checked": "2026-12-07",
+      "found_last": 1,
       "note": "scanned｜天池 v3 API 抓取"
     },
     {
@@ -791,8 +791,8 @@
       "type": "bigtech",
       "url": "https://mp.weixin.qq.com",
       "cadence_days": 7,
-      "last_checked": "2026-11-28",
-      "found_last": 0,
+      "last_checked": "2026-12-07",
+      "found_last": 12,
       "note": "blocked_captcha：多篇B级公众号原文触发验证码，未能取正文，仅采用标题级信息"
     },
     {
@@ -2424,7 +2424,7 @@
       "type": "gov",
       "url": "https://sti.xizang.gov.cn/",
       "cadence_days": 14,
-      "last_checked": null,
+      "last_checked": "2026-12-07",
       "found_last": 0,
       "note": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
     },

@@ -10451,14 +10451,14 @@
     "https://doc.weixin.qq.com/forms/AJEAIQdfAAoAJsAbgY0AAgCNkcvrjSLSf?page=1"
    ],
    "status": "discovered",
-   "grade": "N",
+   "grade": "B",
    "currency": "CNY",
-   "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_max": 10000.0,
+   "cash_pool": 42000.0,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
-   "cash_structure_text": "总奖金池 ¥42,000 现金（另配 100,000 AI 积分，积分不计入现金）；最高单项奖金 ¥10,000。已知分档：二等奖 1 名 ¥5,000、三等奖 2 名 ¥3,000（其余档位未核实）。",
+   "cash_structure_text": "腾讯设计Ardot官方活动页：UI设计与营销设计两赛道分别评选，每赛道一等奖1名¥10000、二等奖1名¥5000、三等奖2名各¥3000，两赛道合计现金¥42000；另设100000 AI积分（非现金，不折算）。优秀作品最多50名获1000 AI积分。",
    "ev_model": "missing",
    "ev": null,
    "ev_basis": "无可用现金结构/概率",
@@ -10483,7 +10483,7 @@
    "topic": "未核实",
    "eligibility": "未核实",
    "payout": "现金（可提现/转账；税前与发放节奏待核）",
-   "evidence": "C",
+   "evidence": "A",
    "perennial": false,
    "certainty": null,
    "certainty_basis": "",
@@ -10552,9 +10552,26 @@
      "tier": "C",
      "source": "规则估算（交付物类型）",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "cash_structure_official",
+     "value": "官方页确认每赛道 1万/5千/3千×2，合计 4.2 万现金；优秀作品 50 名仅得积分",
+     "tier": "A",
+     "source": "https://activity.ardot.tencent.com/ai-flavor",
+     "checked_at": "2026-12-07"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": "0",
+     "new": "10000",
+     "basis": "官方活动页核验：两赛道各一等奖1万元，单笔最高现金1万元；原台账记0与已有现金结构原文自相矛盾",
+     "tier": "A",
+     "source": "https://activity.ardot.tencent.com/ai-flavor",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-20T23:59",
    "scores": {
     "cash": null,
@@ -18999,7 +19016,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "duplicate",
+     "old": "支付宝「智能体涌现奖」2026",
+     "new": "已合并/删除重复记录 #418",
+     "basis": "去重：同赛事/同主办，保留信息更完整记录",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
    "deadline": "2026-12-06T00:00",
    "scores": {
     "cash": 1.0,
@@ -29438,6 +29464,14 @@
      "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；https://www.prnasia.com/story/558719-1.shtml（网龙 12-01 官方公告，A 级） ＋ https://www.163.com/dy/article/LD2UKFKC05509EKV.html（同源通稿）；https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions（数码港官方规则页，A 级）",
      "date": "2026-12-03",
      "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "duplicate",
+     "old": "首届「智赋香江」AI 智能体应用大赛",
+     "new": "已合并/删除重复记录 #407",
+     "basis": "去重：同赛事/同主办，保留信息更完整记录",
+     "date": "2026-12-07",
+     "tier": "A"
     }
    ],
    "reuse": 45,
@@ -29456,10 +29490,1452 @@
    "score_confidence": "low",
    "formula_version": "brief.py-v3",
    "score_known": false
+  },
+  {
+   "id": 402,
+   "key": "邯郸「和氏璧奖」2026aigc短视频创作大赛@@邯郸市文化广电和旅游局邯郸市文化投资集团有限公司",
+   "name": "邯郸「和氏璧奖」2026 AIGC 短视频创作大赛",
+   "organizer": "邯郸市文化广电和旅游局 · 邯郸市文化投资集团有限公司",
+   "organizer_type": "gov",
+   "kind": "race",
+   "url": "https://www.hdopc.com/",
+   "official_sources": [
+    "https://www.hdopc.com/"
+   ],
+   "status": "verified",
+   "grade": "S",
+   "currency": "CNY",
+   "cash_max": 100000.0,
+   "cash_pool": 450000.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "一等奖",
+     "amount": 100000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "二等奖",
+     "amount": 50000,
+     "slots": 3,
+     "prob": null
+    },
+    {
+     "tier": "三等奖",
+     "amount": 20000,
+     "slots": 5,
+     "prob": null
+    },
+    {
+     "tier": "单项奖",
+     "amount": 10000,
+     "slots": 10,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "官网原文：一等奖 10 万元·1 名；作品类奖金合计 45 万元；公开轨道报名费 0 元。聚合站（C 级）补充：二等奖 3 名各 5 万、三等奖 5 名各 2 万、单项奖 10 名各 1 万。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「一等奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 12,
+   "deadline_registration": "2026-12-28",
+   "deadline_submission": "2026-12-28 23:59",
+   "deadline_conflicts": [],
+   "deadline_note": "官网首页倒计时显示距作品征集截止 21 天；评审 12.28—2027.01.07，线下颁奖 2027.01.20。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "面向全国征集，免报名费，个人可参加，不需要先有团队；AIGC 作品，横屏或竖屏。",
+   "payout": "未核实",
+   "evidence": "A",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "本轮最高价值发现：A 级官网回查成功（聚合站 C 级线索升级）。R7 口径冲突：作品时长官网写 1—10 分钟、AITOP100 写 1—3 分钟，以官网为准但仍需回赛程页复核；奖项名额二三等仅 C 级来源，待官网赛程与奖项页复核。须在个人社交平台带官方话题发布作品并将高清原片投至指定邮箱（社媒发布要求，不等于拉票排名）；官网开放邯郸场景资产库实拍素材，可显著降低实地取景成本；获奖作品著作权归创作者本人。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "一等奖 10 万元 / 作品类奖金合计 45 万元 / 0 元报名费",
+     "tier": "A",
+     "source": "https://www.hdopc.com/",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "deadline",
+     "value": "2026-12-28 23:59 作品征集截止",
+     "tier": "A",
+     "source": "https://www.hdopc.com/",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "duration_conflict",
+     "value": "官网 1—10 分钟 vs AITOP100 汇总 1—3 分钟",
+     "tier": "C",
+     "source": "https://www.aitop100.cn/infomation/details/35068.html",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "ladder",
+     "value": "二等 3×5万 / 三等 5×2万 / 单项 10×1万",
+     "tier": "C",
+     "source": "https://www.aitop100.cn/infomation/details/35068.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2026-12-28T00:00"
+  },
+  {
+   "id": 403,
+   "key": "第二届国际工程智能大赛cad+赛道工程图纸矢量重建(png2svg)@@阿里云天池同济大学工程智能研究院",
+   "name": "第二届国际工程智能大赛 CAD+ 赛道 · 工程图纸矢量重建（PNG2SVG）",
+   "organizer": "阿里云天池 · 同济大学工程智能研究院",
+   "organizer_type": "bigtech",
+   "kind": "race",
+   "url": "https://tianchi.aliyun.com/competition/entrance/532537/information",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532537/information"
+   ],
+   "status": "verified",
+   "grade": "B",
+   "currency": "CNY",
+   "cash_max": 25000.0,
+   "cash_pool": 100000.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "PNG2SVG 一等奖",
+     "amount": 25000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "PNG2SVG 二等奖",
+     "amount": 15000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "PNG2SVG 三等奖",
+     "amount": 10000,
+     "slots": 1,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "天池官方赛制页：CAD+ 赛道总奖金 ¥100000（含 PNG2SVG 与 CAD2BIM 两道独立排名赛题）。公众号（C 级）：PNG2SVG 单题奖池 5 万，一等奖 25000×1、二等奖 15000×1、三等奖 10000×1。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「PNG2SVG 一等奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 40,
+   "deadline_registration": "2027-02-15",
+   "deadline_submission": "2027-02-15 23:59:59",
+   "deadline_conflicts": [],
+   "deadline_note": "官方页显示报名剩 71 日 16 时；12.15 开放初赛测试集，2.16—3.11 复赛代码复核，3.12 公布获奖名单。报名系统开放时间 2026-11-30（C 级）。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 8.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "在校学生、社会人员、个人开发者、一人公司团队均可；1 人可开赛、最多 5 人组队（C 级口径，官方赛制页未列资格条款）。",
+   "payout": "未核实",
+   "evidence": "A",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "A 级官方页已确认赛道总池与赛程；但单题奖池/档位/参赛资格均来自 C 级公众号，须回天池赛制正文复核（R10）。评分要求几何重建+30 类语义标注+文字定位，预估 ≥40h，正好触及单场上限，且复赛在无公网环境复现代码，需预留环境封装工时。12.15 才开放初赛测试集，当前只能做样题 baseline。",
+   "facts": [
+    {
+     "field": "cash_pool",
+     "value": "CAD+ 赛道 ¥100000 / 团队数 96 / 报名剩 71 日",
+     "tier": "A",
+     "source": "https://tianchi.aliyun.com/competition/entrance/532537/information",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "scoring",
+     "value": "有效性检查前置；图元重建 60% / 语义标注 30% / 文字识别 10%；初赛每天最多提交 3 次",
+     "tier": "A",
+     "source": "https://tianchi.aliyun.com/competition/entrance/532537/information",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "ladder",
+     "value": "单题奖池 5 万，一等 2.5 万 / 二等 1.5 万 / 三等 1 万",
+     "tier": "C",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzI4MTMxNDY3MQ==&mid=2247484755&idx=1&sn=560da85f29ed4ef32ed579ec608976c4",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2027-02-15T00:00"
+  },
+  {
+   "id": 404,
+   "key": "杭州市「ai+制造」创新应用大赛@@杭州市经信局指导杭州市实业投资集团上城区人民政府主办",
+   "name": "杭州市「AI+制造」创新应用大赛",
+   "organizer": "杭州市经信局指导 · 杭州市实业投资集团 / 上城区人民政府主办",
+   "organizer_type": "gov",
+   "kind": "race",
+   "url": "https://ori.hangzhou.com.cn/ornews/content/2026-12/01/content_9379256.htm",
+   "official_sources": [
+    "https://ori.hangzhou.com.cn/ornews/content/2026-12/01/content_9379256.htm"
+   ],
+   "status": "verified",
+   "grade": "B",
+   "currency": "CNY",
+   "cash_max": 10000.0,
+   "cash_pool": 0.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "杭州网官方报道：四个赛道分别独立评选一二三等奖，各赛道一等奖 10000 元、二等奖 5000 元、三等奖 3000 元；二三等奖名额未公布，合计奖金无法核算。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 24,
+   "deadline_registration": "2026-12-15",
+   "deadline_submission": "2026-12-15",
+   "deadline_conflicts": [],
+   "deadline_note": "12 月中旬集中评审、12 月下旬杭州现场路演总决赛；颁奖时间另行公布。",
+   "gates": [
+    {
+     "gate": "business_license",
+     "severity": "convertible",
+     "resolve": "用现有公司主体（注册资本 10 万）；核注册时间/行业/对公账户",
+     "cost_hours": 24.0
+    },
+    {
+     "gate": "qualification_required",
+     "severity": "unknown",
+     "resolve": "无资质无案例，短期无法达成",
+     "cost_hours": 8.0
+    },
+    {
+     "gate": "onsite_required",
+     "severity": "convertible",
+     "resolve": "按 2 天脱产 + 差旅计；S/A 档列「成本待你拍板」，其余默认不做",
+     "cost_hours": 4.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "面向全国 AI 技术服务商及制造业企业；项目须已完成实验室测试并在生产/业务场景实际落地（含试点）；鼓励技术方+应用方联合报名，须一方为杭州本地注册企业；每项目核心代表 ≤3 人。",
+   "payout": "未核实",
+   "evidence": "B",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "本地（杭州），现场路演当天可往返，线下成本最低的一档。但门槛按 R5 折成本：需已有制造业真实落地案例与完整自主知识产权，且联合方须为杭州本地注册企业；内部目前无制造业案例，实际可行性低——只列门槛与成本，不代为放弃。报名入口为二维码（平台报名），未取得直链。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "各赛道一等奖 1 万 / 二等 5 千 / 三等 3 千",
+     "tier": "B",
+     "source": "https://ori.hangzhou.com.cn/ornews/content/2026-12/01/content_9379256.htm",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "deadline",
+     "value": "报名截至 2026-12-15",
+     "tier": "B",
+     "source": "https://ori.hangzhou.com.cn/ornews/content/2026-12/01/content_9379256.htm",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "gate",
+     "value": "需已落地制造业项目 + 联合参赛一方须杭州本地注册企业",
+     "tier": "B",
+     "source": "https://ori.hangzhou.com.cn/ornews/content/2026-12/01/content_9379256.htm",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2026-12-15T00:00"
+  },
+  {
+   "id": 405,
+   "key": "「苕溪有戏想象仓前」aigc创作大赛@@余杭区仓前街道办事处指导仓前a³opc国际社区主办",
+   "name": "「苕溪有戏 想象仓前」AIGC 创作大赛",
+   "organizer": "余杭区仓前街道办事处指导 · 仓前 A³ OPC 国际社区主办",
+   "organizer_type": "gov",
+   "kind": "race",
+   "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjkxNjQwMw==&mid=2247700731&idx=1&sn=64369abf28e32cbf3281bbc304471e12",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s?__biz=Mzg3MjkxNjQwMw==&mid=2247700731&idx=1&sn=64369abf28e32cbf3281bbc304471e12"
+   ],
+   "status": "verified",
+   "grade": "C",
+   "currency": "CNY",
+   "cash_max": 2000.0,
+   "cash_pool": 9800.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "一等奖",
+     "amount": 2000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "二等奖",
+     "amount": 1500,
+     "slots": 2,
+     "prob": null
+    },
+    {
+     "tier": "三等奖",
+     "amount": 1000,
+     "slots": 3,
+     "prob": null
+    },
+    {
+     "tier": "单项奖",
+     "amount": 600,
+     "slots": 3,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "仓前发布官方公众号奖项表：一等奖 1 名 2000 元、二等奖 2 名各 1500 元、三等奖 3 名各 1000 元、最佳创意/叙事/视觉奖各 1 名各 600 元；赛事为公益性质，参赛不收费。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「一等奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 8,
+   "deadline_registration": "2026-12-15",
+   "deadline_submission": "2026-12-15",
+   "deadline_conflicts": [],
+   "deadline_note": "作品征集 11.24—12.15，评审 12.16—12.23；活动期 11.24—12.23。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "AIGC 创作者、短视频团队、高校创作社团、AI 内容爱好者；公益免费；作品须横版 16:9、1—12 分钟（1—5 集）、≥1080P、中文字幕，有机融入苕溪文旅元素。",
+   "payout": "未核实",
+   "evidence": "B",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "地理最贴合：仓前街道本地（家附近），主办方提供苕溪采风素材、免费创作空间与 AIGC 培训。非现金权益（荣誉证书、羊锅村消费券、咖啡券、农产品）按 R2 只备注不折算。限制：未官宣前不得私自发布成片，主办方有权无偿用于宣传/展映/成果转化等非商业活动；投稿须扫码登记并加官方通知群。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "一等 2000 / 二等 2×1500 / 三等 3×1000 / 单项 3×600，合计 9800 元",
+     "tier": "B",
+     "source": "https://mp.weixin.qq.com/s?__biz=Mzg3MjkxNjQwMw==&mid=2247700731&idx=1&sn=64369abf28e32cbf3281bbc304471e12",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "deadline",
+     "value": "作品征集截止 12-15",
+     "tier": "B",
+     "source": "https://mp.weixin.qq.com/s?__biz=Mzg3MjkxNjQwMw==&mid=2247700731&idx=1&sn=64369abf28e32cbf3281bbc304471e12",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2026-12-15T00:00"
+  },
+  {
+   "id": 406,
+   "key": "2026杭州亚运会博物馆全民文创大赛@@杭州亚运会博物馆",
+   "name": "2026 杭州亚运会博物馆全民文创大赛",
+   "organizer": "杭州亚运会博物馆",
+   "organizer_type": "gov",
+   "kind": "race",
+   "url": "https://www.cnyisai.com/event/c178.html",
+   "official_sources": [
+    "https://www.cnyisai.com/event/c178.html"
+   ],
+   "status": "pending",
+   "grade": "C",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "聚合站转载：A—D 类每类一等奖 1 名 1200 元、二等奖 1 名 800 元、三等奖 1 名 500 元；公众人气奖 800 元；吉祥物专项优胜奖 1200 元。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 4,
+   "deadline_registration": "2026-12-13",
+   "deadline_submission": "2026-12-13",
+   "deadline_conflicts": [],
+   "deadline_note": "征集 11.26—12.13；评审 12.14—12.18；公众投票 12.14—12.19 12:00；12.20 颁奖。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "面向社会公开征集，个人、家庭及团队均可，不限专业背景；每人/团队最多 2 件；AI 辅助创作须如实说明参与环节。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "【本轮修正】原导入误把 voting_ranked 登记为整条硬红线：公众投票只决定「公众人气奖」1 名 800 元，A—D 类一二三等奖由专家评审产生，不牵连主奖。已移除该 gate，仅保留备注。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "每类一等 1200 / 二等 800 / 三等 500 元",
+     "tier": "C",
+     "source": "https://www.cnyisai.com/event/c178.html",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "submit",
+     "value": "唯一投稿邮箱 hzasiangamesmuseum@163.com",
+     "tier": "C",
+     "source": "https://www.cnyisai.com/event/c178.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 1200.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-13T00:00"
+  },
+  {
+   "id": 408,
+   "key": "intersystems编程竞赛购物旺季供应链挑战@@intersystems开发者社区",
+   "name": "InterSystems 编程竞赛 · 购物旺季供应链挑战",
+   "organizer": "InterSystems 开发者社区",
+   "organizer_type": "overseas",
+   "kind": "race",
+   "url": "https://cn.community.intersystems.com/post/intersystems-%E7%BC%96%E7%A8%8B%E7%AB%9E%E8%B5%9B%EF%BC%9A%E8%B4%AD%E7%89%A9%E6%97%BA%E5%AD%A3%E4%BE%9B%E5%BA%94%E9%93%BE%E6%8C%91%E6%88%98%EF%BC%8C%E8%BF%8E%E6%88%98%E8%AE%A2%E5%8D%95%E9%AB%98%E5%B3%B0%EF%BC%81",
+   "official_sources": [
+    "https://cn.community.intersystems.com/post/intersystems-%E7%BC%96%E7%A8%8B%E7%AB%9E%E8%B5%9B%EF%BC%9A%E8%B4%AD%E7%89%A9%E6%97%BA%E5%AD%A3%E4%BE%9B%E5%BA%94%E9%93%BE%E6%8C%91%E6%88%98%EF%BC%8C%E8%BF%8E%E6%88%98%E8%AE%A2%E5%8D%95%E9%AB%98%E5%B3%B0%EF%BC%81"
+   ],
+   "status": "verified",
+   "grade": "B",
+   "currency": "USD",
+   "cash_max": 4000.0,
+   "cash_pool": 12100.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "专家提名第一名",
+     "amount": 4000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "专家提名第二名",
+     "amount": 3000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "专家提名第三名",
+     "amount": 1500,
+     "slots": 1,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "官方中文社区页：专家提名奖第一名 4000 美元、第二 3000、第三 1500、第四 500、第五 300、第 6—10 名各 100；社区提名奖 600/400/100；新秀提名 600/400/100。仅向能证明身份的参赛者发放现金奖。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「专家提名第一名」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 20,
+   "deadline_registration": "未核实",
+   "deadline_submission": "2026-12-20 23:59",
+   "deadline_conflicts": [],
+   "deadline_note": "R6 双截止分列：2026-12-07 为开赛日而非报名截止；官方中文社区页未公布报名截止，代码提交截止 2026-12-20 23:59 美东时间；投票 12.21—12.27。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "除 InterSystems 员工外任何开发者社区成员均可参与；可 2—5 人组队；README 须含视频演示或应用说明，申请技术加分须填加分表。",
+   "payout": "未核实",
+   "evidence": "B",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "海外源（overseas）本轮唯一 A/B 级发现。$4000 按约 7.0 汇率约合 ¥2.8 万（A 档），但台账 cash_max 记原币数值 4000，脚本按数值定档会显示为 C 档——定档口径待用外币折算规则修正，报告显示原币。待核：① 提交语言是否要求英文（若要求则触发 english_only 红线）；② 单人参赛是否允许（页面只写可 2—5 人组队）；③ 需证明身份才能领现金。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "一等奖 4000 美元，合计约 12100 美元",
+     "tier": "B",
+     "source": "https://cn.community.intersystems.com/",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "deadline",
+     "value": "2026-12-20 23:59 EST 代码提交截止",
+     "tier": "B",
+     "source": "https://cn.community.intersystems.com/",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2026-12-20T23:59"
+  },
+  {
+   "id": 409,
+   "key": "千问ai创造大赛aigc赛道@@阿里千问(qwen)",
+   "name": "千问 AI 创造大赛 · AIGC 赛道",
+   "organizer": "阿里千问（Qwen）",
+   "organizer_type": "bigtech",
+   "kind": "creator",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4"
+   ],
+   "status": "pending",
+   "grade": "N",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "骨朵汇总（C 级）：总奖池 18.5 万元、155 个获奖名额；高校专项小应用赛道另设 10 万元激励。单项最高金额未公布。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 8,
+   "deadline_registration": "2026-12-15",
+   "deadline_submission": "2026-12-15",
+   "deadline_conflicts": [],
+   "deadline_note": "C 级来源仅给出截止时间，报名起始日与公示日未公布。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 4.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "作品需 ≥70% 由千问生成；报名入口为千问 App 官方报名入口。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "大额待补结构：只给总池与名额，未给单笔最高，按 R4 不得用总池定档。须回千问 App 官方报名页核验奖金结构、截止时间与作品工具占比要求（R10）。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash_pool",
+     "value": "总奖池 18.5 万 / 155 个获奖名额",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-15T00:00"
+  },
+  {
+   "id": 410,
+   "key": "libtv×vogue「影像合伙人计划」ai短片征集@@libtvphotovogue",
+   "name": "LibTV × VOGUE「影像合伙人计划」AI 短片征集",
+   "organizer": "LibTV · PhotoVOGUE",
+   "organizer_type": "platform",
+   "kind": "creator",
+   "url": "https://www.aitop100.cn/infomation/details/35094.html",
+   "official_sources": [
+    "https://www.aitop100.cn/infomation/details/35094.html"
+   ],
+   "status": "pending",
+   "grade": "B",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "金奖",
+     "amount": 20000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "银奖",
+     "amount": 10000,
+     "slots": 2,
+     "prob": null
+    },
+    {
+     "tier": "铜奖",
+     "amount": 5000,
+     "slots": 3,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "骨朵汇总（C 级）：总奖池 10 万元现金 + 100 万 LibTV 积分；金奖 1 名 2 万元、银奖 2 名各 1 万元、铜奖 3 名各 5000 元。AITOP100 汇总只写「奖池 10 万元现金和 100 万积分」，未列名额。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「金奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 10,
+   "deadline_registration": "2026-12-20",
+   "deadline_submission": "2026-12-20",
+   "deadline_conflicts": [],
+   "deadline_note": "征集 12.02—12.20；评审 12.20—12.24；公示 12.25—12.28；12.29 线下展映颁奖。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 8.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "须用 LibTV APP 或网页端全新原创、首发于活动平台、画布公开并留存创作过程；80% 以上制作流程需在 LibTV 完成。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "R7 多口径全列：两聚合站对奖项名额口径不一致，须回 LibTV 官方活动页定稿；100 万积分为非现金，不折算（R2）。80% 制作流程绑定 LibTV 属工具栈门槛，按 8h 折算。线下展映在异地，非必须到场。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "金奖 2 万 / 银奖 2×1 万 / 铜奖 3×5000，另 100 万积分",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "conflict",
+     "value": "AITOP100 未列奖项名额，骨朵列明名额——两聚合站口径不一致",
+     "tier": "C",
+     "source": "https://www.aitop100.cn/infomation/details/35094.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 20000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-20T00:00"
+  },
+  {
+   "id": 411,
+   "key": "「数生光影」数智ai短剧大赛@@贵州省委宣传部等七部门指导贵州大数据集团贵州广电网络传媒集团主办",
+   "name": "「数生光影」数智 AI 短剧大赛",
+   "organizer": "贵州省委宣传部等七部门指导 · 贵州大数据集团 / 贵州广电网络传媒集团主办",
+   "organizer_type": "gov",
+   "kind": "creator",
+   "url": "https://gasdc.gzdex.com.cn",
+   "official_sources": [
+    "https://gasdc.gzdex.com.cn"
+   ],
+   "status": "pending",
+   "grade": "S",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "一等奖",
+     "amount": 100000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "二等奖",
+     "amount": 50000,
+     "slots": 2,
+     "prob": null
+    },
+    {
+     "tier": "三等奖",
+     "amount": 30000,
+     "slots": 3,
+     "prob": null
+    },
+    {
+     "tier": "优秀奖",
+     "amount": 5000,
+     "slots": 10,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "骨朵汇总（C 级）：总奖金 34 万元、16 个名额；一等奖 1 名 10 万、二等奖 2 名各 5 万、三等奖 3 名各 3 万、优秀奖 10 名各 5000 元。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「一等奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 20,
+   "deadline_registration": "2027-02-27",
+   "deadline_submission": "2027-02-27",
+   "deadline_conflicts": [],
+   "deadline_note": "征集 2026.11.06—2027.02.27，2027 年 3 月评审公示；窗口 82 天，在 120 天窗内。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "需融入贵州元素，方向为文化根脉 / 时代风采 / 山水黔韵；个人参赛资格未在汇总中明确。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "S 档票面但证据仅 C 级，须回官方站 gasdc.gzdex.com.cn 核验奖金结构与个人资格后再升级（R10）。窗口长、可做长线项目；需贵州地域元素，素材获取成本待评估。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "总奖金 34 万 / 一等奖 10 万 / 16 个名额",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "deadline",
+     "value": "2027-02-27 征集截止",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 100000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2027-02-27T00:00"
+  },
+  {
+   "id": 412,
+   "key": "红果ai短剧创作计划@@红果短剧短剧创作者中心即梦",
+   "name": "红果 AI 短剧创作计划",
+   "organizer": "红果短剧 · 短剧创作者中心 / 即梦",
+   "organizer_type": "platform",
+   "kind": "creator",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4"
+   ],
+   "status": "pending",
+   "grade": "S",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "骨朵汇总（C 级）：总奖池 300 万元保底 + 450 万即梦积分 + 20 万 DOU+ 流量激励；一等奖 1 人 100 万保底 + 100 万即梦积分。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 40,
+   "deadline_registration": "2027-01-06",
+   "deadline_submission": "2027-01-06",
+   "deadline_conflicts": [],
+   "deadline_note": "征稿 2026.10.15—2027.01.06，2027.02.02 公布获奖。",
+   "gates": [
+    {
+     "gate": "qualification_required",
+     "severity": "unknown",
+     "resolve": "无资质无案例，短期无法达成",
+     "cost_hours": 8.0
+    },
+    {
+     "gate": "ip_assignment",
+     "severity": "convertible",
+     "resolve": "读细则确认是否只授使用权",
+     "cost_hours": 4.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "须以个人身份完成版权人-漫剧认证的创作者；四端（短剧创作者中心 / 即梦网页端 / 番茄小说 APP / 红果短剧 APP）均可报名。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "本轮票面最高（S 档）但证据最薄（C 级聚合站）。R4：100 万是「保底」而非最高奖金×确定性，EV 必须按中奖率算，当前概率未核实 → EV 未核实。须回红果/即梦官方页核验：保底兑现条件、认证流程、是否要求独家/版权转让。非现金的 450 万积分与流量不折算。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "一等奖 100 万保底 / 总池 300 万保底",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "eligibility",
+     "value": "须完成版权人-漫剧认证",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 1000000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2027-01-06T00:00"
+  },
+  {
+   "id": 413,
+   "key": "奇想ai×火山引擎「创意无界」ai影视创作大赛@@奇想ai火山引擎",
+   "name": "奇想AI × 火山引擎「创意无界」AI 影视创作大赛",
+   "organizer": "奇想AI · 火山引擎",
+   "organizer_type": "bigtech",
+   "kind": "creator",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4"
+   ],
+   "status": "pending",
+   "grade": "A",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "剧情奖最高",
+     "amount": 50000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "创意奖最高",
+     "amount": 20000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "传播奖最高",
+     "amount": 5000,
+     "slots": 1,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "骨朵汇总（C 级）：总奖池 1 亿积分 + 百万现金；剧情奖最高 500 万积分 + 5 万元现金、创意奖最高 200 万积分 + 2 万元现金、传播奖最高 50 万积分 + 5000 元现金；有效投稿即得 1 万积分。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「剧情奖最高」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 16,
+   "deadline_registration": "2026-12-24",
+   "deadline_submission": "2026-12-24",
+   "deadline_conflicts": [],
+   "deadline_note": "投稿 2026.11.27—12.24，2027.01.14 前完成评审公示。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "剧情叙事类 ≥3 分钟、创意影像类 >30 秒；推荐使用 Seedance / Seedream 系列模型（汇总未写强制）。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "现金与积分混合，按 R2 只计现金部分；总现金「百万」为多奖项合计，单笔最高 5 万（A 档）。须回奇想AI 官网核验工具是否强制绑定与作品版权条款。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "剧情奖最高 5 万现金 / 创意奖 2 万 / 传播奖 5000",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 50000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-24T00:00"
+  },
+  {
+   "id": 414,
+   "key": "可灵klingimage40「界面之外」图片创作大赛@@waytoagi快手可灵",
+   "name": "可灵 Kling Image 4.0「界面之外」图片创作大赛",
+   "organizer": "WaytoAGI · 快手可灵",
+   "organizer_type": "platform",
+   "kind": "creator",
+   "url": "https://hackathon.waytoagi.com/c/kling-image4",
+   "official_sources": [
+    "https://hackathon.waytoagi.com/c/kling-image4"
+   ],
+   "status": "pending",
+   "grade": "C",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "骨朵汇总（C 级）：现金奖池 1 万元；最佳图片奖 1 名 3000 元、优秀图片奖 4 名各 1000 元、每周精选 6 名各 500 元。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 3,
+   "deadline_registration": "2026-12-13",
+   "deadline_submission": "2026-12-13 23:59",
+   "deadline_conflicts": [],
+   "deadline_note": "征集 2026.11.18—12.13。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 2.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "基于 Kling Image 4.0 四个赛道创作；个人参赛资格未在汇总中明确。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "金额小但 3h 量级可顺手做（C 档 / 顺手）；C 级线索，回 hackathon.waytoagi.com 官方页核验后升级。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "最佳 3000 / 优秀 4×1000 / 每周精选 6×500",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 3000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-13T00:00"
+  },
+  {
+   "id": 415,
+   "key": "pavo「第一镜」ai短片创作大赛@@pavoai",
+   "name": "Pavo「第一镜」AI 短片创作大赛",
+   "organizer": "Pavo AI",
+   "organizer_type": "platform",
+   "kind": "creator",
+   "url": "https://www.aitop100.cn/infomation/details/35097.html",
+   "official_sources": [
+    "https://www.aitop100.cn/infomation/details/35097.html"
+   ],
+   "status": "pending",
+   "grade": "C",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "AITOP100 / 骨朵（C 级）：奖池 3 万元、69 个获奖名额，单项最高 2000 元（最佳新导演奖），另设 8 项趣味特别奖各 200 元。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 6,
+   "deadline_registration": "2026-12-27",
+   "deadline_submission": "2026-12-27",
+   "deadline_conflicts": [],
+   "deadline_note": "报名 11.25—12.27，征集 12.04—12.27；审核 12.28—12.31；2027.01.08 公示。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 4.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "面向成年个人创作者；按片长分 30 秒内 / 31—90 秒 / 91 秒以上三赛道；Pavo 生成内容占比 ≥80%，须抖音公开发布带话题并 @官方账号、标注 AI 生成；作品 IP 归创作者。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "社媒公开发布为投稿条件，但不是按点赞排名（voting_ranked 红线不触发）；Pavo 工具栈绑定 ≥80% 折 4h。C 级线索待回官方。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "总奖池 3 万 / 69 个名额 / 单项最高 2000 元",
+     "tier": "C",
+     "source": "https://www.aitop100.cn/infomation/details/35097.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 2000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2026-12-27T00:00"
+  },
+  {
+   "id": 416,
+   "key": "「ai北京」城市公共品牌ip共创大赛@@北京国际设计周组委会北京反侵权假冒联盟caasa",
+   "name": "「AI 北京」城市公共品牌 IP 共创大赛",
+   "organizer": "北京国际设计周组委会 · 北京反侵权假冒联盟 CAASA",
+   "organizer_type": "gov",
+   "kind": "race",
+   "url": "https://www.aitop100.cn/infomation/details/35077.html",
+   "official_sources": [
+    "https://www.aitop100.cn/infomation/details/35077.html"
+   ],
+   "status": "pending",
+   "grade": "A",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "AITOP100（C 级）：赛道金奖每赛道 1 名 5 万元、银奖 2 名各 1 万元、铜奖 3 名各 3500 元、专项特色奖各 2000 元；不收参赛费。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 16,
+   "deadline_registration": "2027-04-15",
+   "deadline_submission": "2027-04-15",
+   "deadline_conflicts": [],
+   "deadline_note": "作品征集 2026.11.07—2027.04.15；剩余 129 天，略超范围卡 120 天窗，按附录 F 标注。",
+   "gates": [
+    {
+     "gate": "ip_assignment",
+     "severity": "convertible",
+     "resolve": "读细则确认是否只授使用权",
+     "cost_hours": 2.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "机构、个人、青少年和家庭创作者均可参加，不收参赛费；AI 辅助作品可用。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "长窗口、零门槛；但获奖作品授予主办方境内 5 年专有许可，未获奖作品赛后 24 个月非营利使用授权——按 ip_assignment 折成本。C 级线索待回北京国际设计周官方页核验。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "赛道金奖 5 万 / 银奖 1 万 / 铜奖 3500",
+     "tier": "C",
+     "source": "https://www.aitop100.cn/infomation/details/35077.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 50000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2027-04-15T00:00"
+  },
+  {
+   "id": 417,
+   "key": "北京日报×seko「京彩羊溢新年有好戏」ai短剧征集@@北京日报seko",
+   "name": "北京日报 × Seko「京彩羊溢·新年有好戏」AI 短剧征集",
+   "organizer": "北京日报 · Seko",
+   "organizer_type": "platform",
+   "kind": "creator",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s?__biz=MzAxNzc0NDc5OA==&mid=2651261556&idx=2&sn=9d766622cdaf401354f4f3f9322044c4"
+   ],
+   "status": "pending",
+   "grade": "A",
+   "currency": "CNY",
+   "cash_max": null,
+   "cash_pool": null,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [
+    {
+     "tier": "金奖",
+     "amount": 30000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "银奖",
+     "amount": 20000,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "铜奖",
+     "amount": 5000,
+     "slots": 2,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "骨朵汇总（C 级）：金奖 1 名 3 万元、银奖 1 名 2 万元、铜奖 2 名各 5000 元；金奖另享全渠道推广资源（非现金）。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "档位「金奖」缺落档概率，不能算 EV",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 12,
+   "deadline_registration": "2027-01-10",
+   "deadline_submission": "2027-01-10 23:59",
+   "deadline_conflicts": [],
+   "deadline_note": "征集 2026.11.17—2027.01.10。",
+   "gates": [
+    {
+     "gate": "proprietary_stack",
+     "severity": "convertible",
+     "resolve": "迁移/学习成本",
+     "cost_hours": 4.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "2027 羊年贺岁主题 AI 短剧，作品需 ≥70% 由 Seko 生成；报名入口为北京日报客户端 / Seko。",
+   "payout": "未核实",
+   "evidence": "C",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "A 档票面、34 天窗口；工具绑定 ≥70% 折 4h。C 级线索待回官方核验。｜2026-12-07 清洗：C级金额置空，状态改 pending，待官网核实。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "金奖 3 万 / 银奖 2 万 / 铜奖 2×5000",
+     "tier": "C",
+     "source": "骨朵AI 12月AIGC赛事清单",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 30000.0,
+     "new": null,
+     "basis": "C级证据不得设置 cash_max；回官网核实后再升级（R2/R10）",
+     "date": "2026-12-07",
+     "tier": "A"
+    }
+   ],
+   "deadline": "2027-01-10T00:00"
+  },
+  {
+   "id": 419,
+   "key": "whitecirclehalo后训练大赛@@whitecircleai安全实验室(联合openaigoogledeepmindmistral等)",
+   "name": "WhiteCircle Halo 后训练大赛",
+   "organizer": "WhiteCircle AI 安全实验室（联合 OpenAI / Google DeepMind / Mistral 等）",
+   "organizer_type": "overseas",
+   "kind": "race",
+   "url": "https://whitecircle.com/halo/competition",
+   "official_sources": [
+    "https://whitecircle.com/halo/competition"
+   ],
+   "status": "discovered",
+   "grade": "N",
+   "currency": "USD",
+   "cash_max": 0.0,
+   "cash_pool": 200000.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "二手资讯站（D 级）：20 万美元以上现金奖励 + 150 万美元免费算力；单项奖金与名额均未公布。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 40,
+   "deadline_registration": "2026-12-10",
+   "deadline_submission": "2026-12-10",
+   "deadline_conflicts": [],
+   "deadline_note": "赛事 12.01—12.10 线上举行；剩 3 天。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "面向全球开发者，需使用 WhiteCircle 开源训练框架 Halo 做模型后训练；个人/小团队可参与（D 级口径）。",
+   "payout": "未核实",
+   "evidence": "D",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "R8 未核实：仅二手站转述且引用社交平台推文，官方 whitecircle.com 未回查，不得据此投入。剩 3 天且需 ≥40h 模型后训练，按「今天能开始」判据本条做不完。列入待核而非可投榜单。",
+   "facts": [
+    {
+     "field": "cash",
+     "value": "20 万美元以上现金 + 150 万美元免费算力",
+     "tier": "D",
+     "source": "http://a.71muke.com/announcement/2026084669",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2026-12-10T00:00"
+  },
+  {
+   "id": 420,
+   "key": "2026年度长治市科技计划「揭榜挂帅」项目榜单@@长治市科学技术局",
+   "name": "2026 年度长治市科技计划「揭榜挂帅」项目榜单",
+   "organizer": "长治市科学技术局",
+   "organizer_type": "gov",
+   "kind": "grant",
+   "url": "https://kxjsj.changzhi.gov.cn/tzgg/202612/t20261203_3233182.html",
+   "official_sources": [
+    "https://kxjsj.changzhi.gov.cn/tzgg/202612/t20261203_3233182.html"
+   ],
+   "status": "verified",
+   "grade": "N",
+   "currency": "CNY",
+   "cash_max": 0.0,
+   "cash_pool": 0.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "官方通知正文未公布榜单经费金额，经费在附件《2026年度长治市科技计划揭榜挂帅项目榜单.docx》中；按 R8 记「未核实」，不用票面兜底。",
+   "ev_model": "missing",
+   "ev": null,
+   "ev_basis": "未登记现金结构",
+   "unit_price": null,
+   "units": null,
+   "accept_prob": null,
+   "grant_amount": null,
+   "hours": 24,
+   "deadline_registration": "2027-01-11 18:00",
+   "deadline_submission": "2027-01-20 18:00",
+   "deadline_conflicts": [],
+   "deadline_note": "网络申报 2026.12.01 08:00—2027.01.11 18:00；纸质受理 2027.01.11—01.20；盖章材料 01.18 前报组织部门。项目实施周期一般 ≤3 年。",
+   "gates": [
+    {
+     "gate": "qualification_required",
+     "severity": "unknown",
+     "resolve": "无资质无案例，短期无法达成",
+     "cost_hours": 24.0
+    },
+    {
+     "gate": "onsite_required",
+     "severity": "convertible",
+     "resolve": "按 2 天脱产 + 差旅计；S/A 档列「成本待你拍板」，其余默认不做",
+     "cost_hours": 8.0
+    }
+   ],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "揭榜方须为市内外具有独立法人资格的高校、科研院所、企事业单位在职科研人员；项目负责人须中级及以上职称或本科+3年相关工作经历，且经所在单位同意；揭榜方与需求方无隶属/股权关联。",
+   "payout": "未核实",
+   "evidence": "A",
+   "perennial": false,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "grant 形态覆盖样本。R5：资格门槛折成本而非整类误杀——需法人单位在职身份、职称/学历、单位盖章、纸质一式9份，个人/一人公司主体资格存疑（须查榜单附件是否允许企业揭榜）。经费金额未公布，档位与 EV 待补结构。保留在库，不代为放弃。",
+   "facts": [
+    {
+     "field": "deadline",
+     "value": "网络申报截止 2027-01-11 18:00",
+     "tier": "A",
+     "source": "https://kxjsj.changzhi.gov.cn/tzgg/202612/t20261203_3233182.html",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "eligibility",
+     "value": "需法人单位在职科研人员 + 职称/学历 + 单位同意 + 一式9份盖章纸质材料",
+     "tier": "A",
+     "source": "https://kxjsj.changzhi.gov.cn/tzgg/202612/t20261203_3233182.html",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": "2027-01-11T18:00"
+  },
+  {
+   "id": 421,
+   "key": "linuxdochief开源项目「每个合并pr悬赏5元」@@hupaocreatorchief(社区个人项目)",
+   "name": "Linux.do Chief 开源项目「每个合并 PR 悬赏 5 元」",
+   "organizer": "hupao-creator/Chief（社区个人项目）",
+   "organizer_type": "community",
+   "kind": "bounty",
+   "url": "https://feedbbs.com/linuxdo/230781",
+   "official_sources": [
+    "https://feedbbs.com/linuxdo/230781"
+   ],
+   "status": "discovered",
+   "grade": "C",
+   "currency": "CNY",
+   "cash_max": 5.0,
+   "cash_pool": 0.0,
+   "cash_equiv": "",
+   "noncash": "",
+   "cash_structure": [],
+   "cash_structure_text": "社区推广帖（D 级）：每个被合并的 PR 悬赏 5 元，按件计酬，无评奖概率。",
+   "ev_model": "unit",
+   "ev": 50.0,
+   "ev_basis": "单价 × 可交付量 × 被选中概率",
+   "unit_price": 5,
+   "units": 10,
+   "accept_prob": 1.0,
+   "grant_amount": null,
+   "hours": 4,
+   "deadline_registration": "未核实",
+   "deadline_submission": "未核实",
+   "deadline_conflicts": [],
+   "deadline_note": "常设/滚动：常设/滚动；常设/滚动；常设/滚动：帖子未给截止日，按长期任务处理。",
+   "gates": [],
+   "track": "未核实",
+   "topic": "未核实",
+   "eligibility": "向 Chief 仓库提交 PR，合并后计酬；项目处于 Alpha 阶段（D 级口径）。",
+   "payout": "未核实",
+   "evidence": "D",
+   "perennial": true,
+   "certainty": null,
+   "certainty_basis": "",
+   "media_need": "none",
+   "notes": "bounty 形态与 EV 模型的可复算样本：EV = 单价 5 × 可交付件数 10 × 选中率 1.0 = 50 元（选中率 1.0 依据为「合并即计酬」，非概率评奖）。待核：是否真为可提现现金、结算方式、是否仍有效；仅 D 级社区帖，金额极小，不作投入建议。",
+   "facts": [
+    {
+     "field": "unit_price",
+     "value": "每个合并 PR 5 元",
+     "tier": "D",
+     "source": "https://feedbbs.com/linuxdo/230781",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "corrections": [],
+   "deadline": ""
   }
  ],
  "version": 5,
- "updated_at": "2026-12-03 11:00 GMT+8",
+ "updated_at": "2026-12-07T11:11:27+08:00",
  "schema_version": 5,
  "schema_note": "v5 合并台账：四类形态 + 纯现金档位 + 三种 EV 模型 + 门槛折算 + 事实/改口 + 证据等级",
  "bridge_note": "2026-11-26 起补齐 v3 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），原 v5 字段全部保留、主字段(deadline/prize/status/cash_max/ev)一律未覆盖；30 项按 name 与 _历史版本/v3-20261120/data/contests.json 100% 对齐无损回补，17 项 v5 新增按 ev→prize_ev、cash_max→prize_cash、gates→hard_flags 规则派生，prize_ev 缺失记 0（EV未核实，不参与期望值榜），绝不回退为「最高奖金×确定性」。备份：data/contests.bak-20261126.json。",

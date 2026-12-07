@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v1.1.6 · 2026-12-07
+
+- 修复 weekly-full-refresh 采集步骤：`run_all.py` 调用 `collect.py` 缺少 `--all`，立即退出
+- 每周全量采集恢复可执行；后续在 Actions 用 workflow_dispatch 验证
 ## v1.1.5 · 2026-12-07
 
 - 修复 `window.__cs` 未暴露：onboarding / 收藏 / 分享 / 偏好持久化恢复

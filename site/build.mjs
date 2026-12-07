@@ -34,6 +34,10 @@ if (!fs.existsSync(path.join(rootDir, "data/sources.json"))) fail("缺少 data/s
 
 const contests = readJson("outputs/contests.json");
 const sourcesDoc = readJson("data/sources.json");
+const coverageDoc = readJson("data/coverage.json");
+const coverageSources = Array.isArray(coverageDoc.sources) ? coverageDoc.sources : [];
+const coverageChecked = coverageSources.filter((s) => s.last_checked).length;
+const coverageBlocked = coverageSources.filter((s) => /blocked/i.test(String(s.note || ""))).length;
 const items = Array.isArray(contests.items) ? contests.items : [];
 if (!items.length) fail("contests.items 为空");
 if (!Array.isArray(contests.profiles) || contests.profiles.length !== 4) {
@@ -45,7 +49,7 @@ const KEEP = [
   "id", "name", "organizer", "kind", "grade", "evidence", "status",
   "cash", "currency", "cash_cny", "hours", "deadline", "perennial",
   "url", "eligibility", "notes", "cash_structure_text", "missing",
-  "ev", "ev_model", "fit", "tier", "reason"
+  "ev", "ev_model", "fit", "tier", "reason", "scores", "facts"
 ];
 const compactItems = items.map((x) => {
   const out = {};
@@ -148,6 +152,17 @@ const meta = {
   statusVerified: statusCounts.verified || 0,
   statusDiscovered: statusCounts.discovered || 0,
   sourceTotal: enabledSources.length,
+  coverageTotal: coverageSources.length,
+  coverageChecked,
+  coverageBlocked,
+  dataAge: (() => {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(contests.date || ""));
+    if (!m) return null;
+    const d = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    const n = new Date();
+    const today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.round((today - d) / 86400000);
+  })(),
   sourceConfigured: allSources.length,
   tierS: sourceTierCounts.S || 0,
   tierA: sourceTierCounts.A || 0,

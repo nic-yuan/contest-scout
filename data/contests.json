@@ -8,6 +8,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://wj.qq.com/s2/28559783/6ddh/",
+   "official_sources": [
+    "https://wj.qq.com/s2/28559783/6ddh/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -161,6 +164,9 @@
    "organizer_type": "other",
    "kind": "race",
    "url": "https://hackathon.ugnas.com",
+   "official_sources": [
+    "https://hackathon.ugnas.com"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -188,7 +194,7 @@
    "deadline_registration": "2026-12-07T23:59",
    "deadline_submission": "2026-12-07T23:59",
    "deadline_conflicts": [],
-   "deadline_note": "官方仅披露单一截止日，未区分报名与作品提交",
+   "deadline_note": "12-07 初稿截止；12-18 决赛提交",
    "gates": [],
    "track": "未核实",
    "topic": "未核实",
@@ -388,6 +394,90 @@
      "tier": "A",
      "source": "hackathon.ugnas.com（绿联官方赛事页，2026-12-01 A 级实时全文直读）",
      "checked_at": "2026-12-01"
+    },
+    {
+     "field": "deadline",
+     "value": "2026-12-07 初稿提交；12-18 决赛提交",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-01T16:45+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "总奖池¥34,000：冠军15000/亚军10000/季军5000/创新奖2×2000",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-01T16:45+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "个人或团队均可；无需提前购买 NAS；不限在校生",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-01T16:45+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "B级｜报名与开发期 11-09~12-07；初稿提交 12-07；初赛评审 12/08-12 公布 25 强；12/13-17 官方分配远程实机账号做真实 AI NAS 压测；决赛作品提交 12-18；Winner 公布&线下颁奖 2027-01-09。本轮官方社区帖＋赛事长图＋第三方简报交叉复核，与台账 A 级记录一致，无延期/关闭/改规则。",
+     "tier": "B",
+     "source": "https://club.ugnas.com/forum.php?mod=viewthread&tid=7230 ＋ UGREEN绿联官方微信公众号赛事长图（2026-11-09） ＋ CSDN DAMO 开发者矩阵 11-16 简报",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "B级｜纯现金奖池 ¥34,000：第一名 1 组 ¥15,000（另奖 iDX6011 Pro 一台）、第二名 1 组 ¥10,000、第三名 1 组 ¥5,000、优秀创意奖 2 组各 ¥2,000；实物、礼盒、Skill Hub 上架为非现金，不折算。",
+     "tier": "B",
+     "source": "https://club.ugnas.com/forum.php?mod=viewthread&tid=7230 ＋ UGREEN绿联官方微信公众号赛事长图（2026-11-09） ＋ CSDN DAMO 开发者矩阵 11-16 简报",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "B级｜个人或团队均可，不收报名费，无需提前购买 NAS；入围 25 强由官方分配远程实机账号验证（远程，非线下）。初稿需 Skill 作品 + README + 视频 Demo；决赛须真实 NAS 实机 Demo，禁模拟数据/虚拟演示。",
+     "tier": "B",
+     "source": "https://club.ugnas.com/forum.php?mod=viewthread&tid=7230 ＋ UGREEN绿联官方微信公众号赛事长图（2026-11-09） ＋ CSDN DAMO 开发者矩阵 11-16 简报",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜官网全文直读：报名与开发 11-09~12-07、初稿提交 12-07、初赛评审 12-08~12 公布 25 强、12-13~17 官方分配远程实机测试、决赛作品提交 12-18、Winner 公布&线下颁奖 2027-01-09。与台账一致，无延期/关闭/改规则。",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com（绿联官方赛事页，12-03 全文直读）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜纯现金总池 ¥34,000：第一名 ¥15,000×1、第二名 ¥10,000×1、第三名 ¥5,000×1、创新奖 ¥2,000×2；实物（AI NAS iDX6011 Pro、礼盒）与 Skill Hub 上架为非现金，不折算。与台账一致。",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com（奖励政策明细表）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜「个人或团队均可参加」、不收报名费、无需提前购买 NAS；初赛必交三项＝开发规划书（站内表单）+Skill 功能介绍视频 + 预测试安装包；决赛须真实 UGREEN NAS 实机 Demo，禁模拟数据/虚拟演示。与台账一致。",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com（HOW TO JOIN / SUBMISSION 段）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "报名与开发 11-09—12-07；初稿提交 12-07 23:59",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-07T10:45+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "总奖池¥34,000：冠军15000/亚军10000/季军5000/创新奖2×2000",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-07T10:45+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "个人或团队；无需提前购买 NAS；不限在校生",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "checked_at": "2026-12-07T10:45+08:00"
     }
    ],
    "corrections": [],
@@ -427,6 +517,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://skillhub.openanolis.cn",
+   "official_sources": [
+    "https://skillhub.openanolis.cn"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -452,7 +545,7 @@
    "track": "未核实",
    "topic": "龙蜥社区 SkillHub 技能征集（Agentic OS 生态）",
    "eligibility": "未核实",
-   "payout": "未核实",
+   "payout": "非现金（礼包/推广）",
    "evidence": "A",
    "certainty": 85,
    "certainty_basis": "投稿通过审核即得优秀Skill礼包，早鸟前50名加赠；非排名制，名额充足",
@@ -577,6 +670,69 @@
      "tier": "A",
      "source": "openanolis.cn/openanolisconference2026（OpenAnolis 官方 2026 大会页，A 级直读）＋ 龙蜥社区官方微信公众号《第二期 SkillHub 技能与最佳实践征集》全文（A 级）＋ 阿里云开发者社区 / 稀土掘金 / SegmentFault A 级同口径转载",
      "checked_at": "2026-12-01"
+    },
+    {
+     "field": "deadline",
+     "value": "征集 2026-10-30—12-13；评审 12-14/15；公布 12-29",
+     "tier": "A",
+     "source": "https://skillhub.openanolis.cn/awards/",
+     "checked_at": "2026-12-01T16:45+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "非现金：限定礼包+官方推广+大会颁奖/候选资格（不折算现金）",
+     "tier": "A",
+     "source": "https://skillhub.openanolis.cn/awards/",
+     "checked_at": "2026-12-01T16:45+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜作品征集 2026-10-30~12-13；评审 2026-12-14~15；评选公布 2026-12-29。OpenAnolis 官方大会页、阿里云开发者社区全文、CSDN DevPress 三处字段级一致，本轮复核无变更。skillhub.openanolis.cn 首页本身仍动态「加载中」，确认入口为官方大会页。",
+     "tier": "A",
+     "source": "https://openanolis.cn/openanolisconference2026 ＋ https://developer.aliyun.com/article/1780160 ＋ https://devpress.csdn.net/shanghai/6ae9f39ce5f4ca4eff8e3c00.html",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜无现金：限定礼包 + 官方渠道推广 + 媒体宣发矩阵 + 龙蜥年度大会现场颁奖（最佳解决方案）+ Agentic OS 预装候选；早鸟奖为前 50 位提交并审核通过者额外获周边礼。积分/Credit/权益一律不折算成金额。",
+     "tier": "A",
+     "source": "https://openanolis.cn/openanolisconference2026 ＋ https://developer.aliyun.com/article/1780160 ＋ https://devpress.csdn.net/shanghai/6ae9f39ce5f4ca4eff8e3c00.html",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜原创或已获合法授权、与 SkillHub/AI Agent 相关；提交方式 GitHub 仓库链接（平台自动解析 SKILL.md）或本地 ZIP；最佳实践文章须基于真实实践、原创首发；涉及企业内部案例/日志/配置/截图须事先授权确认与脱敏。",
+     "tier": "A",
+     "source": "https://openanolis.cn/openanolisconference2026 ＋ https://developer.aliyun.com/article/1780160 ＋ https://devpress.csdn.net/shanghai/6ae9f39ce5f4ca4eff8e3c00.html",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜龙蜥 SkillHub 二期征集 2026-10-30~12-13、评审 12-14~15、公布 12-29（12-01 已由 OpenAnolis 官方大会页＋官方公众号字段级确认）。本轮 skillhub.openanolis.cn 首页仍动态「加载中」、未见二期征集入口，沿用 A 级记录，无变更。",
+     "tier": "A",
+     "source": "https://skillhub.openanolis.cn（首页直读，仍加载中）＋ https://openanolis.cn/openanolisconference2026（A 级既有）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜无现金：限定礼包 + 官方渠道推广 + 媒体宣发 + 龙蜥年度大会现场颁奖 + Agentic OS 预装候选；早鸟前 50 名额外周边礼。积分/Credit/权益不折算成金额。",
+     "tier": "A",
+     "source": "https://openanolis.cn/openanolisconference2026（A 级既有，本轮无变更）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "征集截止 2026-12-13 23:59；评审12-14/15；公布12-29",
+     "tier": "A",
+     "source": "https://skillhub.openanolis.cn/awards/",
+     "checked_at": "2026-12-07T10:45+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "非现金：限定礼包+官方推广+大会颁奖/候选资格",
+     "tier": "A",
+     "source": "https://skillhub.openanolis.cn/awards/",
+     "checked_at": "2026-12-07T10:45+08:00"
     }
    ],
    "corrections": [
@@ -625,6 +781,7 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "",
+   "official_sources": [],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -701,6 +858,9 @@
    "organizer_type": "other",
    "kind": "race",
    "url": "https://aipay.alipay.com/community/events/payathon-2026",
+   "official_sources": [
+    "https://aipay.alipay.com/community/events/payathon-2026"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -897,6 +1057,27 @@
      "tier": "C",
      "source": "data/contests.json id=14 台账既有字段 + 2026-11-30 简报历史口径；本轮未获官方页直读",
      "checked_at": "2026-12-01"
+    },
+    {
+     "field": "deadline",
+     "value": "B级｜报名截止 2026-12-01 23:59（今日 2026-12-02 已过，报名窗口自然关闭）；作品提交截止 12-09；线下决赛 12-26。百度百科词条与台账赛程一致，本轮未检索到官方延期或关闭公告。",
+     "tier": "B",
+     "source": "https://baike.baidu.com/item/PAYATHON%202026/69559452 ＋ data/contests.json id=14 台账既有字段",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "B级｜全赛总池 ¥20 万（五赛道 ¥17 万 + 惊喜奖 ¥3 万，税前）；Skill Pay 主赛道一等奖 ¥10,000×1 / 二等奖 ¥5,000×3 / 三等奖 ¥3,000×5，该赛道现金池 ¥40,000。台账 prize_cash 记全赛总池，报告展示层按单赛道票面分列。",
+     "tier": "B",
+     "source": "https://baike.baidu.com/item/PAYATHON%202026/69559452 ＋ data/contests.json id=14 台账既有字段",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "B级｜面向个人开发者与团队；须接入支付宝 AI 支付并跑通收款→交付，商业化表现与真实用户付费为评选指标；决赛 12-26 线下为 convertible 门槛（非硬排除），与用户「需线下到场＝硬排除」口径冲突，是否参与由用户决定。",
+     "tier": "B",
+     "source": "https://baike.baidu.com/item/PAYATHON%202026/69559452 ＋ data/contests.json id=14 台账既有字段",
+     "checked_at": "2026-12-02T16:27+08:00"
     }
    ],
    "corrections": [],
@@ -935,6 +1116,7 @@
    "organizer_type": "other",
    "kind": "race",
    "url": "",
+   "official_sources": [],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -1035,6 +1217,7 @@
    "organizer_type": "other",
    "kind": "race",
    "url": "https://zaohua.qq.com/activity/voxel-jam-2026",
+   "official_sources": [],
    "status": "excluded",
    "grade": "S",
    "currency": "CNY",
@@ -1136,6 +1319,7 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "",
+   "official_sources": [],
    "status": "watching",
    "grade": "N",
    "currency": "CNY",
@@ -1212,6 +1396,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://atomgit.com/org/ModelEngine/discussions/26",
+   "official_sources": [
+    "https://atomgit.com/org/ModelEngine/discussions/26"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -1438,6 +1625,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://kiroween.devpost.com",
+   "official_sources": [
+    "https://kiroween.devpost.com"
+   ],
    "status": "excluded",
    "grade": "S",
    "currency": "USD",
@@ -1538,6 +1728,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://codegeist2026.devpost.com",
+   "official_sources": [
+    "https://codegeist2026.devpost.com"
+   ],
    "status": "watching",
    "grade": "S",
    "currency": "USD",
@@ -1641,6 +1834,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://developer.huaweicloud.com/hackathon",
+   "official_sources": [
+    "https://developer.huaweicloud.com/hackathon"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -1758,6 +1954,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3",
+   "official_sources": [
+    "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -1887,6 +2086,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://hackathon.d-robotics.cc/",
+   "official_sources": [
+    "https://hackathon.d-robotics.cc/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -2029,6 +2231,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://www.butian.net/Reward/pub",
+   "official_sources": [
+    "https://www.butian.net/Reward/pub"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -2148,6 +2353,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://summer.ospp.ac.cn/",
+   "official_sources": [
+    "https://summer.ospp.ac.cn/"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -2276,6 +2484,9 @@
    "organizer_type": "overseas",
    "kind": "bounty",
    "url": "https://issuehunt.io/programs",
+   "official_sources": [
+    "https://issuehunt.io/programs"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "JPY",
@@ -2397,6 +2608,9 @@
    "organizer_type": "overseas",
    "kind": "bounty",
    "url": "https://issuehunt.io/programs/bitFlyer",
+   "official_sources": [
+    "https://issuehunt.io/programs/bitFlyer"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "JPY",
@@ -2511,6 +2725,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://www.vulbox.com/bounties/src-1",
+   "official_sources": [
+    "https://www.vulbox.com/bounties/src-1"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -2616,6 +2833,9 @@
    "organizer_type": "community",
    "kind": "creator",
    "url": "https://builderx.csdn.net/activity-site/blogsoduwork/blogsoduwork",
+   "official_sources": [
+    "https://builderx.csdn.net/activity-site/blogsoduwork/blogsoduwork"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -2721,6 +2941,9 @@
    "organizer_type": "bigtech",
    "kind": "grant",
    "url": "https://www.chaspark.com/",
+   "official_sources": [
+    "https://www.chaspark.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -2847,6 +3070,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://www.nbjssc.org.cn/techNeed.html?code=330200",
+   "official_sources": [
+    "https://www.nbjssc.org.cn/techNeed.html?code=330200"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -2978,6 +3204,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://tianchi.aliyun.com/competition/entrance/532510",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532510"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -3116,6 +3345,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://tianchi.aliyun.com/competition/entrance/532536",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532536"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -3269,6 +3501,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://www.volcengine.com",
+   "official_sources": [
+    "https://www.volcengine.com"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -3397,6 +3632,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://workshop-ui-platform-outside.eop.hollicube.com/competition/",
+   "official_sources": [
+    "https://workshop-ui-platform-outside.eop.hollicube.com/competition/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -3540,6 +3778,9 @@
    "organizer_type": "community",
    "kind": "grant",
    "url": "https://www.kczg.org.cn/needs/index?type=1",
+   "official_sources": [
+    "https://www.kczg.org.cn/needs/index?type=1"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -3659,6 +3900,9 @@
    "organizer_type": "company",
    "kind": "grant",
    "url": "https://www.kczg.org.cn/needs/detailThe?type=1&id=8427557",
+   "official_sources": [
+    "https://www.kczg.org.cn/needs/detailThe?type=1&id=8427557"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -3784,6 +4028,9 @@
    "organizer_type": "platform",
    "kind": "bounty",
    "url": "https://bugcrowd.com/engagements",
+   "official_sources": [
+    "https://bugcrowd.com/engagements"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -3917,6 +4164,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://gitcode.blog.csdn.net/article/details/170981629",
+   "official_sources": [
+    "https://gitcode.blog.csdn.net/article/details/170981629"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -4047,6 +4297,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://gitcode.blog.csdn.net/article/details/170918289",
+   "official_sources": [
+    "https://gitcode.blog.csdn.net/article/details/170918289"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -4186,6 +4439,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://gitcode.blog.csdn.net/article/details/170918289",
+   "official_sources": [
+    "https://gitcode.blog.csdn.net/article/details/170918289"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -4329,6 +4585,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.ysx.com.cn/",
+   "official_sources": [
+    "https://www.ysx.com.cn/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -4524,6 +4783,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://tianchi.aliyun.com/competition/entrance/532515",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532515"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -4643,6 +4905,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://tianchi.aliyun.com/competition/entrance/532460",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532460"
+   ],
    "status": "closed",
    "grade": "S",
    "currency": "USD",
@@ -4767,6 +5032,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://modelscope.cn/events/394",
+   "official_sources": [
+    "https://modelscope.cn/events/394"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -5009,6 +5277,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://modelscope.cn/events/342",
+   "official_sources": [
+    "https://modelscope.cn/events/342"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -5121,6 +5392,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://competehub.dev/zh/competitions/huawei1300000366",
+   "official_sources": [
+    "https://competehub.dev/zh/competitions/huawei1300000366"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -5242,6 +5516,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://tianchi.aliyun.com/competition/entrance/532338",
+   "official_sources": [
+    "https://tianchi.aliyun.com/competition/entrance/532338"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -5347,6 +5624,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://cognizant-agenticweb.devpost.com/",
+   "official_sources": [
+    "https://cognizant-agenticweb.devpost.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -5572,6 +5852,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://qnx.devpost.com/",
+   "official_sources": [
+    "https://qnx.devpost.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -5717,6 +6000,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://cloud9.devpost.com/",
+   "official_sources": [
+    "https://cloud9.devpost.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -5856,6 +6142,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://redditgameofday2026.devpost.com/",
+   "official_sources": [
+    "https://redditgameofday2026.devpost.com/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -6001,6 +6290,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://firebasehybridaihackathon.devpost.com/",
+   "official_sources": [
+    "https://firebasehybridaihackathon.devpost.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -6152,6 +6444,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://learn-specs.devpost.com/",
+   "official_sources": [
+    "https://learn-specs.devpost.com/"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "USD",
@@ -6285,6 +6580,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://deckthepixels.devpost.com/",
+   "official_sources": [
+    "https://deckthepixels.devpost.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -6430,6 +6728,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.drivendata.org/competitions/306/competition-doe-gems/",
+   "official_sources": [
+    "https://www.drivendata.org/competitions/306/competition-doe-gems/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -6582,6 +6883,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+   "official_sources": [
+    "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -6721,6 +7025,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://zindi.world/competitions/ai-agents-for-ran-challenge",
+   "official_sources": [
+    "https://zindi.world/competitions/ai-agents-for-ran-challenge"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "EUR",
@@ -6872,6 +7179,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "official_sources": [
+    "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "EUR",
@@ -7017,6 +7327,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "official_sources": [
+    "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -7150,6 +7463,9 @@
    "organizer_type": "overseas",
    "kind": "grant",
    "url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+   "official_sources": [
+    "https://zindi.world/competitions/GenAI-for-Good-Challenge"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -7289,6 +7605,9 @@
    "organizer_type": "community",
    "kind": "creator",
    "url": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html",
+   "official_sources": [
+    "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html"
+   ],
    "status": "pending",
    "grade": "S",
    "currency": "CNY",
@@ -7472,9 +7791,48 @@
      "tier": "D",
      "source": "WebSearch 2026-12-01 + 台账 id=75 既有记录",
      "checked_at": "2026-12-01"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜官方 2026-10-24 启动公告：投稿自 10-24 00:00 开启，原文明确「投稿&数据截止时间将提前不少于 30 日发布官方公告」→ 截至 12-02 官方仍未公布具体投稿截止日。C 级招商方案 roadmap 称运营期 2026-11-01~2027-04-30、2027-06-30 收官并启动 S3，仅招商材料，不作官方截止采信。",
+     "tier": "A",
+     "source": "https://finance.sina.com.cn/tob/2026-10-24/doc-iniwhxpq8092815.shtml（新浪科技 10-24）＋ 上海证券报/极客公园 10-24 官宣 ＋ https://www.yydm.cn/article/6175.html（C级招商方案）",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜现金奖励池 ¥220 万（税前），冠军一等奖 1 名独享 ¥100 万；另设亿级流量扶持、创投对接、媒体资源等非现金权益（不折算）。",
+     "tier": "A",
+     "source": "https://finance.sina.com.cn/tob/2026-10-24/doc-iniwhxpq8092815.shtml（新浪科技 10-24）＋ 上海证券报/极客公园 10-24 官宣 ＋ https://www.yydm.cn/article/6175.html（C级招商方案）",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "status",
+     "value": "D级｜pending 未落定：官方投稿&数据截止仍未公布 → 维持 pending、不进决策表；既有 hard_flags=voting_ranked（拉票排名，用户红线）亦在，双重出局。若后续官方发布截止公告，再按 R9 追加改口留痕。",
+     "tier": "D",
+     "source": "官方 10-24 公告 + 台账 id=75 既有记录",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜本轮复查：官方仍未发布投稿&数据统计截止公告（10-24 启动公告原文承诺『提前不少于 30 个自然日公告』）。检索仅命中 10-24 开赛稿与赛制介绍，无新截止公告 → pending 未落定，维持不进决策表。",
+     "tier": "A",
+     "source": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html ＋ 12-03 定向检索（无新公告）",
+     "checked_at": "2026-12-03T11:00+08:00"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "correction",
+     "old": "12-01 记录：『总现金奖池 220 万/一等奖 100 万』为 D 级线索（来自无正文短视频标题），按 D 级不采信。",
+     "new": "12-02 结论：新浪科技、上海证券报·中国证券网、极客公园 10-24 三家 A 级官宣均明确「高达 220 万的现金奖励池，其中冠军可独享百万元奖金」，奖金事实层级 D→A。",
+     "basis": "A 级多家官媒交叉推翻『不采信』旧结论；结论层面不变（status 仍 pending、不进决策表，因官方截止未公布 + voting_ranked 红线）。按 R9 追加改口留痕，不覆盖旧 fact、不改主字段 prize_detail。",
+     "tier": "A",
+     "source": "https://finance.sina.com.cn/tob/2026-10-24/doc-iniwhxpq8092815.shtml（新浪科技 10-24）＋ 上海证券报/极客公园 10-24 官宣 ＋ https://www.yydm.cn/article/6175.html（C级招商方案）",
+     "date": "2026-12-02",
+     "checked_at": "2026-12-02T16:27+08:00"
+    }
+   ],
    "deadline": "",
    "prize_ev": 0.0,
    "prize_cash": 1000000.0,
@@ -7513,6 +7871,9 @@
    "organizer_type": "community",
    "kind": "creator",
    "url": "https://app-ff4fu5hi054x.appmiaoda.com/",
+   "official_sources": [
+    "https://app-ff4fu5hi054x.appmiaoda.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -7738,6 +8099,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://www.cvmart.net/topList/10030",
+   "official_sources": [
+    "https://www.cvmart.net/topList/10030"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -7882,6 +8246,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://competition.openatom.tech/competitionInfo?id=a3621254e3edc1797e6600f43fe3d07d",
+   "official_sources": [
+    "https://competition.openatom.tech/competitionInfo?id=a3621254e3edc1797e6600f43fe3d07d"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -8013,6 +8380,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://competition.openatom.tech/competitionInfo?id=113152703e920623f109c0433cc934ac",
+   "official_sources": [
+    "https://competition.openatom.tech/competitionInfo?id=113152703e920623f109c0433cc934ac"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -8144,6 +8514,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://competition.openatom.tech/competitionInfo?id=064bfb298e9e4499120fb05d0ab80974",
+   "official_sources": [
+    "https://competition.openatom.tech/competitionInfo?id=064bfb298e9e4499120fb05d0ab80974"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -8275,6 +8648,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://competition.openatom.tech/competitionInfo?id=3fbe9cc1fbc88fcb9b771daffa8e4cfe",
+   "official_sources": [
+    "https://competition.openatom.tech/competitionInfo?id=3fbe9cc1fbc88fcb9b771daffa8e4cfe"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -8406,6 +8782,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://modelscope.cn/events/443",
+   "official_sources": [
+    "https://modelscope.cn/events/443"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -8524,6 +8903,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://gitcode.csdn.net/6afd47afe5f4ca4eff9250db.html",
+   "official_sources": [
+    "https://gitcode.csdn.net/6afd47afe5f4ca4eff9250db.html"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -8609,6 +8991,13 @@
      "tier": "B",
      "source": "8期×1500元/期（据奖励表明算）",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜华为云码道创作季·8 期周赛 12-14 止；本轮华为云大赛列表页主推位仍为上半年三赛，周赛未见改期/关闭公告，沿用台账。",
+     "tier": "A",
+     "source": "https://developer.huaweicloud.com/competition（列表页直读）＋ data/contests.json id=83",
+     "checked_at": "2026-12-03T11:00+08:00"
     }
    ],
    "corrections": [],
@@ -8647,6 +9036,9 @@
    "organizer_type": "bigtech",
    "kind": "bounty",
    "url": "https://www.hiascend.com/activities/task-center/details/cae74cb900484862a2b43b24c0f7d9d3",
+   "official_sources": [
+    "https://www.hiascend.com/activities/task-center/details/cae74cb900484862a2b43b24c0f7d9d3"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -8754,6 +9146,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://docs.qq.com/form/page/DUktrRENKakxsbHBm",
+   "official_sources": [
+    "https://docs.qq.com/form/page/DUktrRENKakxsbHBm"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -8845,6 +9240,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.aki.com.cn/szstory2026",
+   "official_sources": [
+    "https://www.aki.com.cn/szstory2026"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -8943,6 +9341,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://mp.weixin.qq.com/s/74-J9TYidCl47FV9Vj_RhQ",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s/74-J9TYidCl47FV9Vj_RhQ"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9041,7 +9442,10 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html",
-   "status": "verified",
+   "official_sources": [
+    "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html"
+   ],
+   "status": "pending",
    "grade": "S",
    "currency": "CNY",
    "cash_max": 1000000.0,
@@ -9129,9 +9533,41 @@
      "tier": "B",
      "source": "按 cash_max 纯现金定义推定",
      "checked_at": "2026-11-30"
+    },
+    {
+     "field": "deadline",
+     "value": "D级｜deadline_submission=2026-12-31 为聚合站标注、官方未公布 → 待核实（D 级），不得作为排期依据；官方仅承诺『提前不少于 30 日公告』。",
+     "tier": "D",
+     "source": "台账 id=89 deadline_note + 官方 10-24 公告",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "status",
+     "value": "D级｜重复副本（与 id=75 同一赛事）；status 由 verified 改 pending，不进决策表。台账 items 数不变，未删除条目以免破坏并发一致性。",
+     "tier": "D",
+     "source": "data/contests.json id=89 + 官方 10-24 公告",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "status",
+     "value": "D级｜与 id=75 同一赛事（B站 AI 创造公开赛 S2）重复副本；官方投稿截止仍未公布，聚合站 2026-12-31 非官方口径 → 维持 pending、不进决策表。",
+     "tier": "D",
+     "source": "data/contests.json id=89 + 官方 10-24 公告",
+     "checked_at": "2026-12-03T11:00+08:00"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "correction",
+     "old": "status=verified；deadline_submission=2026-12-31；payout_mechanism『现金（可提现/转账）』为按 cash_max 推定（B 级，非官方）。",
+     "new": "status=pending（D 级待核实）；2026-12-31 为聚合站 AIBetas 标注、官方未公布；与 id=75 为同一赛事（B站 AI 创造公开赛 S2）重复副本。",
+     "basis": "官方 10-24 公告明确投稿&数据截止未公布、承诺至少提前 30 自然日公告；按 R8/R10 与用户硬要求「无法核实的标待核实（D 级）并注明来源层级，且不得进入决策表（status 置 pending）」。主字段 deadline_submission 未覆盖，仅改 status 并追加留痕。",
+     "tier": "A",
+     "source": "https://finance.sina.com.cn/tob/2026-10-24/doc-iniwhxpq8092815.shtml ＋ 台账 id=89 既有字段",
+     "date": "2026-12-02",
+     "checked_at": "2026-12-02T16:27+08:00"
+    }
+   ],
    "deadline": "2026-10-24T00:00",
    "scores": {
     "cash": 0.857,
@@ -9167,6 +9603,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://lego.mgtv.com/act/3_9_9/20261029hunanAInone.html?act_name=20261029hunanAInone&source=share_20261029hunanAInone",
+   "official_sources": [
+    "https://lego.mgtv.com/act/3_9_9/20261029hunanAInone.html?act_name=20261029hunanAInone&source=share_20261029hunanAInone"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9265,6 +9704,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9356,6 +9798,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://mp.weixin.qq.com/s/CcAk7DUBFxjGGi-fWD_-0w",
+   "official_sources": [
+    "https://mp.weixin.qq.com/s/CcAk7DUBFxjGGi-fWD_-0w"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9454,6 +9899,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://customers.wdszwd.com/",
+   "official_sources": [
+    "https://customers.wdszwd.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9553,6 +10001,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://tobyai.js118114.com/event/taizhou/",
+   "official_sources": [
+    "https://tobyai.js118114.com/event/taizhou/"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -9672,6 +10123,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
+   "official_sources": [
+    "https://www.wfcmw.cn/334165/2026/11/45559397.html"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9784,6 +10238,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://nadoupro.iqiyi.com/hub/work/2313",
+   "official_sources": [
+    "https://nadoupro.iqiyi.com/hub/work/2313"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9882,6 +10339,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://survey.sheincorp.cn/s/BcbY8vYp00005A?outside-the-enterprise=1",
+   "official_sources": [
+    "https://survey.sheincorp.cn/s/BcbY8vYp00005A?outside-the-enterprise=1"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -9987,6 +10447,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://doc.weixin.qq.com/forms/AJEAIQdfAAoAJsAbgY0AAgCNkcvrjSLSf?page=1",
+   "official_sources": [
+    "https://doc.weixin.qq.com/forms/AJEAIQdfAAoAJsAbgY0AAgCNkcvrjSLSf?page=1"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10127,6 +10590,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://www.trae.cn/ai-creativity",
+   "official_sources": [
+    "https://www.trae.cn/ai-creativity"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -10328,6 +10794,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "http://t.cn/AXYaeQSu",
+   "official_sources": [
+    "http://t.cn/AXYaeQSu"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10433,6 +10902,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f",
+   "official_sources": [
+    "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -10552,6 +11024,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://brewing-codes-4-0.devpost.com/",
+   "official_sources": [
+    "https://brewing-codes-4-0.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10643,6 +11118,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://women-in-data-2026.devpost.com/",
+   "official_sources": [
+    "https://women-in-data-2026.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10734,6 +11212,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "official_sources": [
+    "https://developerweek-2027-hackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10825,6 +11306,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://spartahack-12.devpost.com/",
+   "official_sources": [
+    "https://spartahack-12.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -10916,6 +11400,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://bearhacks2027.devpost.com/",
+   "official_sources": [
+    "https://bearhacks2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11007,6 +11494,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://machineage.devpost.com/",
+   "official_sources": [
+    "https://machineage.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11098,6 +11588,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://keauhackthis-2027.devpost.com/",
+   "official_sources": [
+    "https://keauhackthis-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11189,6 +11682,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://checkpoint-1.devpost.com/",
+   "official_sources": [
+    "https://checkpoint-1.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11280,6 +11776,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://build4all.devpost.com/",
+   "official_sources": [
+    "https://build4all.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11371,6 +11870,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://sc-quantathon-v4.devpost.com/",
+   "official_sources": [
+    "https://sc-quantathon-v4.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11462,6 +11964,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://ntu-beyond-binary-2027.devpost.com/",
+   "official_sources": [
+    "https://ntu-beyond-binary-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11553,6 +12058,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://aws-agentic-msp.devpost.com/",
+   "official_sources": [
+    "https://aws-agentic-msp.devpost.com/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -11675,6 +12183,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://tbd-hackathon.devpost.com/",
+   "official_sources": [
+    "https://tbd-hackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11766,6 +12277,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://developerweek-new-york-2027.devpost.com/",
+   "official_sources": [
+    "https://developerweek-new-york-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11857,6 +12371,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://basisglobalhackathon.devpost.com/",
+   "official_sources": [
+    "https://basisglobalhackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -11948,6 +12465,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://csaic-hackaithon.devpost.com/",
+   "official_sources": [
+    "https://csaic-hackaithon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12039,6 +12559,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://pico-space-program.devpost.com/",
+   "official_sources": [
+    "https://pico-space-program.devpost.com/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -12161,6 +12684,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://eaglehacks2027.devpost.com/",
+   "official_sources": [
+    "https://eaglehacks2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12252,6 +12778,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://civic-hacks-2027-32027.devpost.com/",
+   "official_sources": [
+    "https://civic-hacks-2027-32027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12343,6 +12872,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://scc-healthcare-hackathon.devpost.com/",
+   "official_sources": [
+    "https://scc-healthcare-hackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12434,6 +12966,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://wics-geaux-hack-2027.devpost.com/",
+   "official_sources": [
+    "https://wics-geaux-hack-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12525,6 +13060,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+   "official_sources": [
+    "https://devnetwork-api-hackathon-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12616,6 +13154,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://frontier26.devpost.com/",
+   "official_sources": [
+    "https://frontier26.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12707,6 +13248,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://ovo-hack-48.devpost.com/",
+   "official_sources": [
+    "https://ovo-hack-48.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12798,6 +13342,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://knightlytics.devpost.com/",
+   "official_sources": [
+    "https://knightlytics.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12889,6 +13436,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackstead.devpost.com/",
+   "official_sources": [
+    "https://hackstead.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -12980,6 +13530,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://sunnyhacks-jan-2027.devpost.com/",
+   "official_sources": [
+    "https://sunnyhacks-jan-2027.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13071,6 +13624,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://promptwarsxsyntaxsquad.devpost.com/",
+   "official_sources": [
+    "https://promptwarsxsyntaxsquad.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13162,6 +13718,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackthefashion-global-26.devpost.com/",
+   "official_sources": [
+    "https://hackthefashion-global-26.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13253,6 +13812,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "official_sources": [
+    "https://zyrelyx-global-ai-hackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13344,6 +13906,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://burhacks.devpost.com/",
+   "official_sources": [
+    "https://burhacks.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13435,6 +14000,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://sapiens-hackathon.devpost.com/",
+   "official_sources": [
+    "https://sapiens-hackathon.devpost.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13526,6 +14094,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://12.ugahacks.com/",
+   "official_sources": [
+    "https://12.ugahacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13617,6 +14188,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://2027.uottahack.ca/",
+   "official_sources": [
+    "https://2027.uottahack.ca/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13708,6 +14282,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://connect.events.workday.com/aiaf",
+   "official_sources": [
+    "https://connect.events.workday.com/aiaf"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13799,6 +14376,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://cuhack.it/",
+   "official_sources": [
+    "https://cuhack.it/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13890,6 +14470,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://ellehacks.com/",
+   "official_sources": [
+    "https://ellehacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -13981,6 +14564,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackatbrown.org/",
+   "official_sources": [
+    "https://hackatbrown.org/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14072,6 +14658,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackbi.org/",
+   "official_sources": [
+    "https://hackbi.org/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14163,6 +14752,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackbu.org/",
+   "official_sources": [
+    "https://hackbu.org/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14254,6 +14846,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackcanada.org",
+   "official_sources": [
+    "https://hackcanada.org"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14345,6 +14940,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackkstate.tech/",
+   "official_sources": [
+    "https://hackkstate.tech/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14436,6 +15034,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackncstate.org/",
+   "official_sources": [
+    "https://hackncstate.org/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14527,6 +15128,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackville.io/",
+   "official_sources": [
+    "https://hackville.io/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14618,6 +15222,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://innovateherhacks.org/",
+   "official_sources": [
+    "https://innovateherhacks.org/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14709,6 +15316,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "http://makeuoft.ca/",
+   "official_sources": [
+    "http://makeuoft.ca/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14800,6 +15410,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://nwhacks.io/",
+   "official_sources": [
+    "https://nwhacks.io/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14891,6 +15504,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://sfhacks.io",
+   "official_sources": [
+    "https://sfhacks.io"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -14982,6 +15598,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://techacks.tech",
+   "official_sources": [
+    "https://techacks.tech"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15073,6 +15692,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://uofthacks.com/",
+   "official_sources": [
+    "https://uofthacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15164,6 +15786,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.beachhack.in/",
+   "official_sources": [
+    "https://www.beachhack.in/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15255,6 +15880,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.deltahacks.com/",
+   "official_sources": [
+    "https://www.deltahacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15346,6 +15974,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.hoyahacks.com/",
+   "official_sources": [
+    "https://www.hoyahacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15437,6 +16068,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.qwerhacks.com/",
+   "official_sources": [
+    "https://www.qwerhacks.com/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15528,6 +16162,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.shehacks.ca/",
+   "official_sources": [
+    "https://www.shehacks.ca/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15619,6 +16256,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hft2026.devfolio.co/",
+   "official_sources": [
+    "https://hft2026.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15710,6 +16350,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://goa-buildathon.devfolio.co/",
+   "official_sources": [
+    "https://goa-buildathon.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15801,6 +16444,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://clash-of-commits.devfolio.co/",
+   "official_sources": [
+    "https://clash-of-commits.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15892,6 +16538,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hack-nexus.devfolio.co/",
+   "official_sources": [
+    "https://hack-nexus.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -15983,6 +16632,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hacksprint-3.devfolio.co/",
+   "official_sources": [
+    "https://hacksprint-3.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16074,6 +16726,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://diversion2k27.devfolio.co/",
+   "official_sources": [
+    "https://diversion2k27.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16165,6 +16820,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://doubleslash5.devfolio.co/",
+   "official_sources": [
+    "https://doubleslash5.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16256,6 +16914,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://chiangmai.devfolio.co/",
+   "official_sources": [
+    "https://chiangmai.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16347,6 +17008,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://health-hackathon.devfolio.co/",
+   "official_sources": [
+    "https://health-hackathon.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16438,6 +17102,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://innerve-11.devfolio.co/",
+   "official_sources": [
+    "https://innerve-11.devfolio.co/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16529,6 +17196,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge",
+   "official_sources": [
+    "https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16620,6 +17290,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.energydatahackdays.ch/event",
+   "official_sources": [
+    "https://www.energydatahackdays.ch/event"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16711,6 +17384,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/8dqvsr1o",
+   "official_sources": [
+    "https://luma.com/8dqvsr1o"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16802,6 +17478,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/finch-yeg0",
+   "official_sources": [
+    "https://luma.com/finch-yeg0"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16893,6 +17572,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/b4qr61m0",
+   "official_sources": [
+    "https://luma.com/b4qr61m0"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -16984,6 +17666,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/MBsummit-safedep",
+   "official_sources": [
+    "https://luma.com/MBsummit-safedep"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17075,6 +17760,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/claude-xmxw",
+   "official_sources": [
+    "https://luma.com/claude-xmxw"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17166,6 +17854,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/builde-8rnz",
+   "official_sources": [
+    "https://luma.com/builde-8rnz"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17257,6 +17948,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.energydatahackdays.ch/",
+   "official_sources": [
+    "https://www.energydatahackdays.ch/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17348,6 +18042,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/01zryyce",
+   "official_sources": [
+    "https://luma.com/01zryyce"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17439,6 +18136,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/softr-mnkh",
+   "official_sources": [
+    "https://luma.com/softr-mnkh"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17530,6 +18230,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/6eyjp9ad",
+   "official_sources": [
+    "https://luma.com/6eyjp9ad"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17621,6 +18324,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://luma.com/sf-2pgv",
+   "official_sources": [
+    "https://luma.com/sf-2pgv"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -17712,6 +18418,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://developer.horizon.auto/competition/900938628121198592",
+   "official_sources": [
+    "https://developer.horizon.auto/competition/900938628121198592"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -17852,6 +18561,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e",
+   "official_sources": [
+    "https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -17964,6 +18676,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://openvela.com/#/contest",
+   "official_sources": [
+    "https://openvela.com/#/contest"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -18076,6 +18791,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://lumo.oppo.com/cn/",
+   "official_sources": [
+    "https://lumo.oppo.com/cn/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -18188,6 +18906,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://emerge.alipay.com/",
+   "official_sources": [
+    "https://emerge.alipay.com/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -18315,6 +19036,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://efpn4icfvhrsvx3g.mikecrm.com/kuJOmZC",
+   "official_sources": [
+    "https://efpn4icfvhrsvx3g.mikecrm.com/kuJOmZC"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -18465,7 +19189,10 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hackathon.ugnas.com/",
-   "status": "verified",
+   "official_sources": [
+    "https://hackathon.ugnas.com/"
+   ],
+   "status": "excluded",
    "grade": "A",
    "currency": "CNY",
    "cash_max": 34000.0,
@@ -18521,7 +19248,7 @@
    "certainty": null,
    "certainty_basis": "",
    "media_need": "none",
-   "notes": "线上全程（报名/开发/提交都在官网），现金 3.4 万独立成池，适合已有 Agent/Skill 工程底子的队伍把现成作品改造投递。四赛道：工作流自动化、家庭生活与记忆、内容创作、开放创新。关键约束：作品必须落到 AI NAS + Skills Hub，25 强要按官方分配的测试日做远程实机验证（设备官方出，不必自购）。周期跨到 2027-01，比同期国内赛事宽松。",
+   "notes": "2026-12-01 判定为 #4 重复记录，状态 excluded；主字段保留｜线上全程（报名/开发/提交都在官网），现金 3.4 万独立成池，适合已有 Agent/Skill 工程底子的队伍把现成作品改造投递。四赛道：工作流自动化、家庭生活与记忆、内容创作、开放创新。关键约束：作品必须落到 AI NAS + Skills Hub，25 强要按官方分配的测试日做远程实机验证（设备官方出，不必自购）。周期跨到 2027-01，比同期国内赛事宽松。",
    "facts": [
     {
      "field": "cash_max",
@@ -18559,7 +19286,17 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "duplicate",
+     "old": "独立记录，deadline_submission=2026-12-18",
+     "new": "与 #4 同一赛事；12-07 初稿、12-18 决赛提交，应合并到 #4",
+     "basis": "官网赛事时间线：11.09—12.07 报名与开发，12.18 决赛提交",
+     "tier": "A",
+     "source": "https://hackathon.ugnas.com/",
+     "date": "2026-12-01"
+    }
+   ],
    "deadline": "2026-12-07T00:00",
    "scores": {
     "cash": 0.647,
@@ -18595,6 +19332,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Dubai-Online-Buildathon",
+   "official_sources": [
+    "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Dubai-Online-Buildathon"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -18714,6 +19454,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://challenge.datacastle.cn/v3/cmptlist.html?id=488",
+   "official_sources": [
+    "https://challenge.datacastle.cn/v3/cmptlist.html?id=488"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -18826,6 +19569,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://www.butian.net/Reward/plan/1",
+   "official_sources": [
+    "https://www.butian.net/Reward/plan/1"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -18931,6 +19677,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://www.vulbox.com/flashFesting/hall",
+   "official_sources": [
+    "https://www.vulbox.com/flashFesting/hall"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -19029,6 +19778,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://www.lanqiao.cn/contests/newbie-40/challenges/",
+   "official_sources": [
+    "https://www.lanqiao.cn/contests/newbie-40/challenges/"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -19134,6 +19886,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://hack2skill.com/event/buildwithgemini/",
+   "official_sources": [
+    "https://hack2skill.com/event/buildwithgemini/"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "INR",
@@ -19246,6 +20001,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "http://t.cn/AXYaeQSu",
+   "official_sources": [
+    "http://t.cn/AXYaeQSu"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -19357,6 +20115,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://aifactory.space/ko/competitions/9320",
+   "official_sources": [
+    "https://aifactory.space/ko/competitions/9320"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "KRW",
@@ -19490,6 +20251,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://competition.gitcode.com/competition/2118537324714082306/intro",
+   "official_sources": [
+    "https://competition.gitcode.com/competition/2118537324714082306/intro"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -19602,6 +20366,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://competition.gitcode.com/competition?id=e883db828f3193e5f957d43b993591a0",
+   "official_sources": [
+    "https://competition.gitcode.com/competition?id=e883db828f3193e5f957d43b993591a0"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -19693,6 +20460,9 @@
    "organizer_type": "community",
    "kind": "bounty",
    "url": "https://atomgit.com/org/Ascend/discussions/6",
+   "official_sources": [
+    "https://atomgit.com/org/Ascend/discussions/6"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "CNY",
@@ -19805,6 +20575,9 @@
    "organizer_type": "community",
    "kind": "race",
    "url": "https://competition.gitcode.com/competition/2123350498095194114/intro",
+   "official_sources": [
+    "https://competition.gitcode.com/competition/2123350498095194114/intro"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -19896,6 +20669,9 @@
    "organizer_type": "community",
    "kind": "creator",
    "url": "https://www.infoq.cn/article/ZvNQL4PvYQFuiw7wCo3U",
+   "official_sources": [
+    "https://www.infoq.cn/article/ZvNQL4PvYQFuiw7wCo3U"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -20001,6 +20777,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://juejin.cn/post/7709335377601560591",
+   "official_sources": [
+    "https://juejin.cn/post/7709335377601560591"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -20099,6 +20878,9 @@
    "organizer_type": "community",
    "kind": "creator",
    "url": "https://www.zhihu.com",
+   "official_sources": [
+    "https://www.zhihu.com"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -20183,6 +20965,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://americanmadeprogram.org/",
+   "official_sources": [
+    "https://americanmadeprogram.org/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -20274,6 +21059,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4986393.html",
+   "official_sources": [
+    "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4986393.html"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -20379,6 +21167,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://enghunan.gov.cn/hneng/SP/sp2025/InnovationAndEntrepreneurship/InnovationAndEntrepreneurshipUpdates/202609/t20260930_34075266.html",
+   "official_sources": [
+    "https://enghunan.gov.cn/hneng/SP/sp2025/InnovationAndEntrepreneurship/InnovationAndEntrepreneurshipUpdates/202609/t20260930_34075266.html"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -20510,6 +21301,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.hicool.com/web/#/match2027",
+   "official_sources": [
+    "https://www.hicool.com/web/#/match2027"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -20622,6 +21416,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://reconnectchina.org/items/6af926470f3229f45af8f384/notice-of-the-science-and-technology-and-industry-promotion-bureau-of-beijing-economic-technological",
+   "official_sources": [
+    "https://reconnectchina.org/items/6af926470f3229f45af8f384/notice-of-the-science-and-technology-and-industry-promotion-bureau-of-beijing-economic-technological"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -20713,6 +21510,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.huodongxing.com/event/8887132379000",
+   "official_sources": [
+    "https://www.huodongxing.com/event/8887132379000"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -20829,6 +21629,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "http://challenge.chinatorch.gov.cn",
+   "official_sources": [
+    "http://challenge.chinatorch.gov.cn"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -20920,6 +21723,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://kjt.sc.gov.cn/kjt/gstz/2026/11/19/3ad2d99b105e41eba0a8da2ab638c17d.shtml",
+   "official_sources": [
+    "https://kjt.sc.gov.cn/kjt/gstz/2026/11/19/3ad2d99b105e41eba0a8da2ab638c17d.shtml"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -21025,6 +21831,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://www.jiading.gov.cn/publicity/gg/zwgg__publicity/fdzdgknr/gg/zwgg/202299",
+   "official_sources": [
+    "https://www.jiading.gov.cn/publicity/gg/zwgg__publicity/fdzdgknr/gg/zwgg/202299"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -21137,6 +21946,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://kejiju.ahsz.gov.cn/public/2655581/196582601.html",
+   "official_sources": [
+    "https://kejiju.ahsz.gov.cn/public/2655581/196582601.html"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -21228,6 +22040,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://opc.clinkex.com/about.html",
+   "official_sources": [
+    "https://opc.clinkex.com/about.html"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -21347,6 +22162,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://www.huaihua.gov.cn/huaihua/c101115/202609/b9a9afb42eb34edd97f2a98477e00ab7.shtml",
+   "official_sources": [
+    "https://www.huaihua.gov.cn/huaihua/c101115/202609/b9a9afb42eb34edd97f2a98477e00ab7.shtml"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -21481,6 +22299,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe",
+   "official_sources": [
+    "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -21603,6 +22424,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://zindi.world/competitions",
+   "official_sources": [
+    "https://zindi.world/competitions"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "USD",
@@ -21704,6 +22528,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://hackout-branchout.devpost.com/",
+   "official_sources": [
+    "https://hackout-branchout.devpost.com/"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "USD",
@@ -21812,6 +22639,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://www.herox.com/KidneyAI",
+   "official_sources": [
+    "https://www.herox.com/KidneyAI"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -21927,6 +22757,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://dorahacks.io/hackathon/2349",
+   "official_sources": [
+    "https://dorahacks.io/hackathon/2349"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "USD",
@@ -22028,6 +22861,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://cdec.org.cn/articleDetail/2552",
+   "official_sources": [
+    "https://cdec.org.cn/articleDetail/2552"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -22297,6 +23133,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://idcity.guizhouidc.com",
+   "official_sources": [
+    "https://idcity.guizhouidc.com"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "CNY",
@@ -22429,6 +23268,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://rst.hunan.gov.cn/rst/xxgk/zcfg/zxzc/202608/t20260805_34040428.html",
+   "official_sources": [
+    "https://rst.hunan.gov.cn/rst/xxgk/zcfg/zxzc/202608/t20260805_34040428.html"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -22548,6 +23390,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://zwfw.gansu.gov.cn/dunhuang/zczx/dhyw/art/2026/art_20c9c90900ff4f70aeb378c00c84b785.html",
+   "official_sources": [
+    "https://zwfw.gansu.gov.cn/dunhuang/zczx/dhyw/art/2026/art_20c9c90900ff4f70aeb378c00c84b785.html"
+   ],
    "status": "verified",
    "grade": "C",
    "currency": "CNY",
@@ -22667,6 +23512,9 @@
    "organizer_type": "gov",
    "kind": "grant",
    "url": "https://hrss.gd.gov.cn/zmhd/cjwtk/jycy/content/mpost_3980335.html",
+   "official_sources": [
+    "https://hrss.gd.gov.cn/zmhd/cjwtk/jycy/content/mpost_3980335.html"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -22786,6 +23634,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "https://cacc.ccf.org.cn/#/home",
+   "official_sources": [
+    "https://cacc.ccf.org.cn/#/home"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "CNY",
@@ -22905,6 +23756,9 @@
    "organizer_type": "gov",
    "kind": "race",
    "url": "http://hb.news.cn/20261112/a183fc676c014e74862dca58a91a6c89/c.html",
+   "official_sources": [
+    "http://hb.news.cn/20261112/a183fc676c014e74862dca58a91a6c89/c.html"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -23010,6 +23864,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://www.codabench.org/competitions/17954/",
+   "official_sources": [
+    "https://www.codabench.org/competitions/17954/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -23132,6 +23989,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://hack2skill.com/event/buildwithgemini/",
+   "official_sources": [
+    "https://hack2skill.com/event/buildwithgemini/"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "INR",
@@ -23261,6 +24121,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://hack2skill.com/event/build2036",
+   "official_sources": [
+    "https://hack2skill.com/event/build2036"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "INR",
@@ -23369,6 +24232,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://www.hackathon.com/event/ai-builders-challenge---north-america-6abbf8d772b8a910818d2070",
+   "official_sources": [
+    "https://www.hackathon.com/event/ai-builders-challenge---north-america-6abbf8d772b8a910818d2070"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -23491,6 +24357,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://my.oschina.net/agora/blog/19787094",
+   "official_sources": [
+    "https://my.oschina.net/agora/blog/19787094"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -23596,6 +24465,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://www.zjyc.edu.cn/info/1028/22847.htm",
+   "official_sources": [
+    "https://www.zjyc.edu.cn/info/1028/22847.htm"
+   ],
    "status": "discovered",
    "grade": "N",
    "currency": "CNY",
@@ -23718,6 +24590,9 @@
    "organizer_type": "overseas",
    "kind": "bounty",
    "url": "https://www.hackerone.com/",
+   "official_sources": [
+    "https://www.hackerone.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -23826,6 +24701,9 @@
    "organizer_type": "overseas",
    "kind": "bounty",
    "url": "https://www.bugcrowd.com/",
+   "official_sources": [
+    "https://www.bugcrowd.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -23934,6 +24812,9 @@
    "organizer_type": "overseas",
    "kind": "bounty",
    "url": "https://algora.io/",
+   "official_sources": [
+    "https://algora.io/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -24042,6 +24923,9 @@
    "organizer_type": "gov",
    "kind": "creator",
    "url": "https://www.1billionsummit.com/ai-award-2027",
+   "official_sources": [
+    "https://www.1billionsummit.com/ai-award-2027"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -24171,6 +25055,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://chromaawards.com/",
+   "official_sources": [
+    "https://chromaawards.com/"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -24293,6 +25180,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://reelflix.app/competition",
+   "official_sources": [
+    "https://reelflix.app/competition"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -24415,6 +25305,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://www.showrunnerstudio.com/gossip-goblin",
+   "official_sources": [
+    "https://www.showrunnerstudio.com/gossip-goblin"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -24537,6 +25430,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://www.heygen.com/blog/video-contest",
+   "official_sources": [
+    "https://www.heygen.com/blog/video-contest"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "USD",
@@ -24659,6 +25555,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://migoo.ai/campaign/agenthon",
+   "official_sources": [
+    "https://migoo.ai/campaign/agenthon"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -24781,6 +25680,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://artefact-ai-film-festival.com/",
+   "official_sources": [
+    "https://artefact-ai-film-festival.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "EUR",
@@ -24893,6 +25795,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://flick.art/festival",
+   "official_sources": [
+    "https://flick.art/festival"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -25015,6 +25920,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://curiousrefuge.com/ai-filmmaking-competitions",
+   "official_sources": [
+    "https://curiousrefuge.com/ai-filmmaking-competitions"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -25130,6 +26038,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://www.nexmuse.kr",
+   "official_sources": [
+    "https://www.nexmuse.kr"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "KRW",
@@ -25242,6 +26153,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://nextale.com/nextale-award",
+   "official_sources": [
+    "https://nextale.com/nextale-award"
+   ],
    "status": "verified",
    "grade": "B",
    "currency": "USD",
@@ -25357,6 +26271,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://cutprize.com/",
+   "official_sources": [
+    "https://cutprize.com/"
+   ],
    "status": "verified",
    "grade": "A",
    "currency": "USD",
@@ -25479,6 +26396,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://aifactory.space/ko/competitions/9323",
+   "official_sources": [
+    "https://aifactory.space/ko/competitions/9323"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "KRW",
@@ -25605,6 +26525,9 @@
    "organizer_type": "bigtech",
    "kind": "creator",
    "url": "https://vo.la/b0TPU9z",
+   "official_sources": [
+    "https://vo.la/b0TPU9z"
+   ],
    "status": "verified",
    "grade": "S",
    "currency": "KRW",
@@ -25724,6 +26647,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://blackhatmea.com/capture-the-flag",
+   "official_sources": [
+    "https://blackhatmea.com/capture-the-flag"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -25832,6 +26758,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
+   "official_sources": [
+    "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -25940,6 +26869,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://tuctf.com/",
+   "official_sources": [
+    "https://tuctf.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26048,6 +26980,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://x3c.tf/",
+   "official_sources": [
+    "https://x3c.tf/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26156,6 +27091,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://ctf.bi0s.in/",
+   "official_sources": [
+    "https://ctf.bi0s.in/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26264,6 +27202,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://nitectf.cryptonitemit.in/",
+   "official_sources": [
+    "https://nitectf.cryptonitemit.in/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26372,6 +27313,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://dmoj.ca/contest/leo20",
+   "official_sources": [
+    "https://dmoj.ca/contest/leo20"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26480,6 +27424,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://www.oteria-cyber-cup.fr/",
+   "official_sources": [
+    "https://www.oteria-cyber-cup.fr/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26588,6 +27535,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://shellmates.club/",
+   "official_sources": [
+    "https://shellmates.club/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26696,6 +27646,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://www.cyber-ninja-ctf.fr/",
+   "official_sources": [
+    "https://www.cyber-ninja-ctf.fr/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26804,6 +27757,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://backdoor.infoseciitr.in/",
+   "official_sources": [
+    "https://backdoor.infoseciitr.in/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -26912,6 +27868,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "http://ctf.idktheflag.sh/",
+   "official_sources": [
+    "http://ctf.idktheflag.sh/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27020,6 +27979,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://asisctf.com/",
+   "official_sources": [
+    "https://asisctf.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27128,6 +28090,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://pothloe.cc/",
+   "official_sources": [
+    "https://pothloe.cc/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27236,6 +28201,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://voidteamjo.com/",
+   "official_sources": [
+    "https://voidteamjo.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27344,6 +28312,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://gaian.space/ctf",
+   "official_sources": [
+    "https://gaian.space/ctf"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27452,6 +28423,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://ctf.uoftctf.org/",
+   "official_sources": [
+    "https://ctf.uoftctf.org/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27560,6 +28534,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://lac.tf/",
+   "official_sources": [
+    "https://lac.tf/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27668,6 +28645,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://ctf.jerseyctf.com/",
+   "official_sources": [
+    "https://ctf.jerseyctf.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27776,6 +28756,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://undutmaning.se/",
+   "official_sources": [
+    "https://undutmaning.se/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -27884,6 +28867,9 @@
    "organizer_type": "overseas",
    "kind": "race",
    "url": "https://stem-for-tomorrow.devpost.com/",
+   "official_sources": [
+    "https://stem-for-tomorrow.devpost.com/"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "USD",
@@ -27992,6 +28978,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://modelscope.cn/competitions/437",
+   "official_sources": [
+    "https://modelscope.cn/competitions/437"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -28090,6 +29079,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://hdyy.hieco.com.cn/s/EtjI67Bm9lvmJdu_KFR7Zm6mXITjWluk?card=1",
+   "official_sources": [
+    "https://hdyy.hieco.com.cn/s/EtjI67Bm9lvmJdu_KFR7Zm6mXITjWluk?card=1"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -28188,6 +29180,9 @@
    "organizer_type": "bigtech",
    "kind": "race",
    "url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=113007",
+   "official_sources": [
+    "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=113007"
+   ],
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
@@ -28277,10 +29272,194 @@
    "team_requirement": "未核实",
    "platform_required": "未核实",
    "threshold": "ModelScope 活动/比赛；资格以活动页为准"
+  },
+  {
+   "id": 401,
+   "key": "zhifu-xiangjiang-ai-agent-challenge-2026",
+   "name": "首届「智赋香江」AI 智能体应用大赛",
+   "organizer": "中国香港数码港 / 中国科学院香港创新研究院 / 网龙网络 / 浦发银行香港分行（联合主办）",
+   "organizer_type": "industry_gov",
+   "kind": "race",
+   "url": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions",
+   "official_sources": [
+    "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions",
+    "https://ir.nd.com.cn/sc/32510.html"
+   ],
+   "status": "pending",
+   "grade": "A",
+   "currency": "HKD",
+   "cash_max": 100000.0,
+   "cash_pool": 500000.0,
+   "noncash": "实习岗位、工作机会、商业落地、创业孵化、商业曝光（权益，不折算现金）",
+   "cash_structure": [
+    {
+     "tier": "特等奖",
+     "amount": 100000.0,
+     "slots": 1,
+     "prob": null
+    },
+    {
+     "tier": "一等奖",
+     "amount": 50000.0,
+     "slots": 5,
+     "prob": null
+    },
+    {
+     "tier": "二等奖",
+     "amount": 20000.0,
+     "slots": 5,
+     "prob": null
+    },
+    {
+     "tier": "三等奖",
+     "amount": 10000.0,
+     "slots": 5,
+     "prob": null
+    },
+    {
+     "tier": "优秀奖",
+     "amount": 5000.0,
+     "slots": null,
+     "prob": null
+    }
+   ],
+   "cash_structure_text": "港币现金／每队：特等奖 1 队 HKD 100,000；一等奖 5 队每队 HKD 50,000；二等奖 5 队每队 HKD 20,000；三等奖 5 队每队 HKD 10,000；优秀奖多个名额每队 HKD 5,000；每个赛道均设一/二/三等奖；另设技术创新、最具商业价值、最佳创意、最佳人气、最佳组织奖。媒体口径总奖池逾 HKD 50 万。",
+   "ev_model": "race",
+   "ev": 0,
+   "ev_basis": "奖项结构已取到 A 级，但参赛规模/落档概率均未核实 → prize_ev 记 0、标 EV 未核实，绝不用「最高奖金×确定性」兜底。",
+   "hours": 0,
+   "deadline_registration": "2027-01-03",
+   "deadline_submission": "2027-01-03",
+   "deadline": "2027-01-03",
+   "deadline_conflicts": [],
+   "deadline_note": "官方仅给单一报名/提交截止日 2027-01-03（未区分，且未给具体时刻，不推测）。赛程：宣传与报名 2026-10-20~2027-01-03；入围评审 01-03~01-29；复赛准备 01-29~02-22；复赛评审 02-22~02-28；决赛与颁奖 2027-03。",
+   "gates": [
+    {
+     "gate": "onsite_required",
+     "severity": "unknown",
+     "cost_hours": 0,
+     "resolve": "2027-03 决赛与颁奖是否必须现场（中国香港）未核实 → D 级待核实，命中用户硬排除「需线下到场」时一票出局"
+    },
+    {
+     "gate": "business_license",
+     "severity": "unknown",
+     "cost_hours": 0,
+     "resolve": "开放赛道商业组是否接受非企业身份的社会个人报名未核实 → D 级待核实"
+    }
+   ],
+   "track": "金融与商业 / 医疗与健康 / 教育与文化创意（16 场景）+ 开放赛道（学生组、商业组）",
+   "topic": "AI Agent 技术创新与场景化应用，鼓励可落地、有商业价值的智能体项目",
+   "eligibility": "A级｜欢迎内地、中国香港及海外的高校学生、科研机构和企业报名；个人或团队参赛，团队人数上限 5 人（不含指导老师）；开放赛道面向全社会开放，分学生组与商业组，学生组须提供在读证明。⚠️ D 级待核实：商业组是否接受非企业身份的社会个人报名，官方页未明确。",
+   "payout": "港币现金／每队，直接发放至获奖队伍；非现金权益为实习/就业/孵化/曝光（不折算）。发放时点与税前税后未核实。",
+   "evidence": "A",
+   "certainty": null,
+   "certainty_basis": "参赛规模、评审主观度、落档概率均未核实 → 不编造确定性，脚本按默认 40 展示，status=pending 已一票出局。",
+   "media_need": "video",
+   "notes": "2026-12-01 网龙官方投资者关系公告首次进入本雷达（赛事本身 10-20 已开放报名）。A 级数码港官方规则页字段级确认：报名 10-20~2027-01-03、奖项 HKD 结构、参赛人群、提交规则（线上填报名表→3 工作日收确认编号→截止前电邮提交 PPT+Demo 视频）。计划书 PPT 文字为中文或英文 → 不触发「需全英文提交」硬排除。⚠️ 三项 D 级待核实：①2027-03 决赛与颁奖是否需线下到场（若需则命中内部硬排除）②商业组是否接受非企业身份的个人 ③作品提交是否仅需 PPT+视频、是否需可运行 Agent 链接。按内部硬要求 status 置 pending、不进决策表。视频为扣分项（非硬排除）。币种 HKD，现金与非现金分列，不折算人民币。 ｜ 口径说明：本条 hours 填 0（投入未核实，C 级「40–120h」估算不采信）；brief.py 对 0 值按默认 8h 展示，该 8h 是脚本兜底值、非事实；status=pending 已一票出局，不影响排序。 ｜ 口径说明：本条 hours 填 0（投入未核实，C 级「40–120h」估算不采信）；brief.py 对 0 值按默认 8h 展示，该 8h 是脚本兜底值、非事实；status=pending 已一票出局，不影响排序。 ｜ 口径说明：本条 hours 填 0（投入未核实，C 级「40–120h」估算不采信）；brief.py 对 0 值按默认 8h 展示，该 8h 是脚本兜底值、非事实；status=pending 已一票出局，不影响排序。",
+   "facts": [
+    {
+     "field": "deadline",
+     "value": "A级｜报名与提交截止 2027-01-03（官方仅给单一日期，未区分报名/提交、未给时刻）；赛程：宣传报名 2026-10-20~2027-01-03、入围评审 01-03~01-29、复赛准备 01-29~02-22、复赛评审 02-22~02-28、决赛与颁奖 2027-03。",
+     "tier": "A",
+     "source": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜港币现金／每队：特等奖 HKD 100,000×1、一等奖 HKD 50,000×5、二等奖 HKD 20,000×5、三等奖 HKD 10,000×5、优秀奖 HKD 5,000×多队；每赛道均设一/二/三等奖；另设 5 项专项奖。媒体口径总奖池逾 HKD 50 万。非现金：实习岗位、工作机会、商业落地、创业孵化、商业曝光（不折算）。",
+     "tier": "A",
+     "source": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions ＋ https://ir.nd.com.cn/sc/32510.html",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜内地、中国香港及海外高校学生、科研机构、企业；个人或团队参赛（≤5 人）；开放赛道面向全社会、分学生组/商业组，学生组需在读证明。计划书 PPT 中文或英文均可（不触发全英文硬排除）；提交 DEMO VIDEO（可提供在线链接）。⚠️ 商业组是否接受非企业身份的社会个人、决赛是否需线下到场，均未核实（D 级）。",
+     "tier": "A",
+     "source": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "status",
+     "value": "D级｜待核实 → status=pending，不进决策表（用户硬要求）。三项 D 级缺口：2027-03 决赛是否需线下到场、商业组个人资格、提交材料完整清单。三类事实（deadline/prize/eligibility）已带 A 级来源登记，未编造活动/日期/奖金。",
+     "tier": "D",
+     "source": "https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions ＋ 用户画像硬排除口径",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "prize_ev",
+     "value": "EV 未核实：奖项结构已取到 A 级，但参赛规模与落档概率缺失 → prize_ev 记 0，不用「最高奖金×确定性」兜底。",
+     "tier": "D",
+     "source": "data/contests.json id=401 + 评分铁律 R4",
+     "checked_at": "2026-12-02T16:27+08:00"
+    },
+    {
+     "field": "deadline",
+     "value": "A级｜报名与宣传期 2026-10-20~2027-01-03（报名截止 2027-01-03）；赛程：入围评审及通知 2027-01-03~01-29、复赛准备、复赛评审 2027-02-22~02-28、决赛与颁奖 2027-03。参赛者简报会 2026-11-25 已过。报名＝线上官方表单（forms.cloud.microsoft），3 个工作日收确认编号，截止前电邮提交材料至 aiagent_contest@cyberport.hk。官方未单列「作品提交截止」，与台账「单一截止日（未区分报名/提交）」一致，主字段 deadline 未改。",
+     "tier": "A",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；https://www.prnasia.com/story/558719-1.shtml（网龙 12-01 官方公告，A 级） ＋ https://www.163.com/dy/article/LD2UKFKC05509EKV.html（同源通稿）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "prize",
+     "value": "A级｜港币现金：特等奖 HKD 100,000×1、一等奖 HKD 50,000×5、二等奖 HKD 20,000×5、三等奖 HKD 10,000×5、优秀奖 HKD 5,000×多名额；每个指定赛道均设一/二/三等奖；另设技术创新、最具商业价值、最佳创意、最佳人气、最佳组织奖；总奖池逾 HKD 50 万。非现金（分列不折算）：实习岗位、工作岗位、商业落地、创业孵化、商业曝光、赛后导师指导、优秀作品优先上架网龙 AI 平台。与台账 cash_max=HKD 100,000、currency=HKD 一致，主字段未改。",
+     "tier": "A",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；https://www.prnasia.com/story/558719-1.shtml（网龙 12-01 官方公告，A 级） ＋ https://www.163.com/dy/article/LD2UKFKC05509EKV.html（同源通稿）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "eligibility",
+     "value": "A级｜「个人或团队参赛」，团队上限 5 人（不含指导老师）；欢迎内地、香港及海外的高校学生、科研机构与企业报名；三大指定赛道（金融与商业／医疗与健康／教育与文化创意）『面向全社会开放，不分学生组或商业组』；开放赛道才分学生组/商业组，学生组须提供在读证明。计划书 PPT 文字中文或英文均可 → 不触发「需全英文提交」硬排除；Demo 影片可提供线上链接（视频为扣分项，非硬排除）。网龙负责教育与文化创意赛道命题，三大指定赛道共 16 个场景，其中「金融与商业」与内控/风控方法论邻接。⚠️ 仍未核实（D 级）：开放赛道『商业组』是否接受非企业身份的社会个人；2027-03 决赛与颁奖是否需线下到场。",
+     "tier": "A",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions（数码港官方规则页，A 级）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "submission_checklist",
+     "value": "A级｜提交清单落定：①参赛计划书（PPT，中文或英文），含项目基本信息／业界痛点与业务挑战／技术解决方案／预期成果与价值四部分；②演示 DEMO VIDEO（影片格式，可给在线链接）。鼓励（非必需）材料：可运行作品/Agent/工作流链接、过往项目经验、原创性与资源使用声明、技术佐证（代码仓库/Agent 配置/工作流导出/测试材料）。评审 100 分：技术创新与安全 30%、功能与用户体验 25%、应用场景适配度 25%、商业价值与社会影响 20%。无拉票排名条款。",
+     "tier": "A",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）",
+     "checked_at": "2026-12-03T11:00+08:00"
+    },
+    {
+     "field": "status",
+     "value": "D级｜三项 D 级待核实中，『提交材料完整清单』已由官方手册 A 级落定，『参赛资格/个人可报』已 A 级明确（三大指定赛道不分学生/商业组）；仅剩『2027-03 决赛与颁奖是否需线下到场』1 项仍 D 级（若需线下则命中用户硬排除）＋『商业组是否接受非企业身份个人』口径未明。按用户硬要求 → status 维持 pending、不进决策表；未预判硬排除。prize_ev 仍记 0（EV 未核实，不用「票面×确定性」兜底）。",
+     "tier": "D",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；data/contests.json id=401 台账",
+     "checked_at": "2026-12-03T11:00+08:00"
+    }
+   ],
+   "corrections": [
+    {
+     "field": "correction",
+     "old": "12-02 记录：id=401 列 pending，三项 D 级待核实＝①2027-03 决赛与颁奖是否需线下到场 ②商业组是否接受非企业身份的个人 ③提交材料完整清单；三项均未获官方手册确认，故不预判硬排除、直接列 pending。",
+     "new": "12-03 结论：官方参赛手册（浦发香港分行公告内嵌数码港手册全文 A 级 + 网龙 12-01 官方公告 A 级）落定其中 2 项——③提交清单＝参赛计划书 PPT（中/英）+ DEMO VIDEO（可在线链接），含四部分内容与 100 分评审四维；②资格＝『个人或团队参赛（≤5 人）』，三大指定赛道面向全社会开放、不分学生组/商业组（即个人可投指定赛道），计划书中文即可。仅剩①决赛是否需线下到场仍 D 级，另『开放赛道商业组个人身份』口径未明 → status 维持 pending、不进决策表。",
+     "basis": "A 级官方手册全文部分推翻『三项均未核实』旧结论，属事实层级升级而非主字段改口；按 R9 追加改口留痕，旧值保留，deadline/prize/eligibility/prize_ev/status 等主字段一律不覆盖，禁止静默改写。",
+     "tier": "A",
+     "source": "https://mp.weixin.qq.com/s?__biz=MzU0MDc0Mzk1NA==&mid=2247499161（浦发银行香港分行联合发起公告，内嵌数码港官方参赛手册全文，A 级）；https://www.prnasia.com/story/558719-1.shtml（网龙 12-01 官方公告，A 级） ＋ https://www.163.com/dy/article/LD2UKFKC05509EKV.html（同源通稿）；https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions（数码港官方规则页，A 级）",
+     "date": "2026-12-03",
+     "checked_at": "2026-12-03T11:00+08:00"
+    }
+   ],
+   "reuse": 45,
+   "strategic": 40,
+   "friction": 0,
+   "prize_ev": 0,
+   "prize_cash": 100000.0,
+   "prize_kind": "港币现金（HKD 100,000 特等奖等按奖项结构分列）／非现金：实习·就业·孵化·曝光",
+   "payout_mechanism": "港币现金／每队，直接发放至获奖队伍；发放时点与税前税后未核实",
+   "prize_detail": "HKD 现金：特等奖 100,000×1 / 一等奖 50,000×5 / 二等奖 20,000×5 / 三等奖 10,000×5 / 优秀奖 5,000×多队；总池逾 HKD 50 万。非现金权益不折算。",
+   "real_name_required": "未核实",
+   "team_requirement": "个人或团队，团队≤5 人（不含指导老师）",
+   "platform_required": "未核实（官方未指定开发平台）",
+   "threshold": "学生组须提供在读证明；商业组资格未核实",
+   "scores": {},
+   "score_confidence": "low",
+   "formula_version": "brief.py-v3",
+   "score_known": false
   }
  ],
  "version": 5,
- "updated_at": "2026-12-01 11:13 GMT+8",
+ "updated_at": "2026-12-03 11:00 GMT+8",
  "schema_version": 5,
  "schema_note": "v5 合并台账：四类形态 + 纯现金档位 + 三种 EV 模型 + 门槛折算 + 事实/改口 + 证据等级",
  "bridge_note": "2026-11-26 起补齐 v3 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），原 v5 字段全部保留、主字段(deadline/prize/status/cash_max/ev)一律未覆盖；30 项按 name 与 _历史版本/v3-20261120/data/contests.json 100% 对齐无损回补，17 项 v5 新增按 ev→prize_ev、cash_max→prize_cash、gates→hard_flags 规则派生，prize_ev 缺失记 0（EV未核实，不参与期望值榜），绝不回退为「最高奖金×确定性」。备份：data/contests.bak-20261126.json。",
@@ -28289,5 +29468,8 @@
  "sweep_note_20261129_b": "2026-11-29 14:12 RANK 会话 SWEEP：新发现 4 项赛事均命中硬排除，按 -学生 -校园 与 R5 在简报「已出局与待核实」留痕、未新增 items（沿用并发会话 14:08 处置，避免台账再膨胀）：①贵安新区智能体应用大赛（人民网贵州 11-20，总池 ¥11.6 万 / 89 亿算力 Token / 零收费，11-18~29 线上报名，11-30 初赛，12-10 贵阳决赛线下路演答辩；创新赛道限省内高校在校师生、创业赛道限省内注册企业、牵头单位须省内主体）→ 地区排除 + 学生向 + 需线下到场；②北大首届「AI+化学」Agent&Skills 挑战赛（11-27~12-20 报名，2027-02-22 交作品，2027-03 现场答辩，最高 ¥3,000/队，限北大在校本科生/研究生）→ 学生向 + 需线下到场；③河北科技大学首届 AI 智能体与技能开发应用大赛（11-29 前报名，校内师生，线下决赛答辩）→ 学生向 + 需线下到场；④网易智企 ClawHive 全国 Skill 技能大赛·长沙站（11-23~12-18 线上开发初审，现金池 ¥2.1 万＝冠军 ¥4,500×1 / 亚军 ¥2,500×3 / 季军 ¥1,500×6，另有约 ¥5 万平台权益池为非现金不折算；12-18 长沙决赛现场 TOP10 路演，须现场真实运行任务链路、禁 PPT/录屏）→ 需线下到场 + 游戏行业赛道。",
  "verify_note_20261130": "2026-11-30 11:10 增量 VERIFY：本轮只追加 facts 与 corrections，未覆盖任何既有 fact；status 改动 1 项（id22 pending→verified）、deadline_submission 补齐 1 项（id22）。id6/id21 的 closed 状态由今早 08:24 会话写入，本轮补 R9 改口留痕。新赛事线索 4 项全部命中硬排除，按 -学生 -校园 在简报留痕、不入库。备份：data/contests.bak-20261130-1110.json。",
  "sweep_note_20261201": "2026-12-01 11:13 GMT+8 增量 SWEEP（只找三类变化：新赛事 / 状态变更 / pending 落定）：【结论】无新可参与赛事、无延期-关闭-改规则状态变更、pending 项 id=75 未落定 → 今日无实质变化。【A 级复核无变更】①绿联 hackathon.ugnas.com 官网全文直读：赛程 11.09-12.07/12.08-12/12.13-17/12-18/2027-01-09、¥34,000 现金结构、个人或团队可报，无变更；②龙蜥：openanolis.cn 官方大会页 + 官方公众号 A 级确认二期征集10-30~12-13/评审 12-14-15/公布 12-29，补齐 11-30 遗留的二次确认待办（见 id=5 correction）；③skillhub.cn/contest 仍第 3 期「宝藏母校」Skill 大赛（8.12-9.9 截止、校园向、6 万 Credits+SVIP 无现金），第 4 期未启动；④WorkBuddy 官网无 12 月新活动入口；⑤腾讯云开发者社区 WorkBuddy 频道无新现金征集。【pending 落定核查】id=75 B站 S2 仍无官方投稿截止，维持 pending（详见其 facts）。【同名易混，不作为状态变更】央广网 11-30《2026CCF 科技创业大赛行业赛总决赛 11-27 张家港举办》指的是 CCF TEC 行业赛（AI+智能制造赛道），与台账历史 id=23「CCF TEC-AGI」非同一赛事；深圳光明网 11-26「2026 CCF 大数据与计算智能大赛（BDCI）成都颁奖」为第三个赛。三者不混记、不编造台账项。【华为云小红书 Skill 赛】11-25 华为云社区参赛者一手实操博客（bbs.huaweicloud.cn/blogs/543023：11-06 提交、11-24 起抽奖子活动、11-26 抽奖结束、大赛整体报名到 11-29）为 B 级佐证，与 11-30 已判 closed 一致，无新证据推翻；id=21 已被 11-30 下午 S3 流程清理出台账，不再重复登记。【新线索均硬排除/非赛事/纯非现金，未入库】（检索负词 -学生 -校园）：①2026 全国大学生 AI 应用实践大赛·腾讯 WorkBuddy 创作挑战赛＝限在校生 + 29 元报名费（双红线）；②西安邮电大学 WorkBuddy 实战训练营（12-01 线下校园活动、非赛事）；③WorkBuddy 开发者沙龙·珠海（12-06 线下、非赛事、无奖金）；④腾讯光子/造化首届体素游戏创作大赛＝存量 id=19，已 excluded（作品主体为游戏 + 视频 Demo）；⑤腾讯混元 Hy4 flash「小钱办大事」挑战（至 12-20，奖池千亿 Token 前十分 200 亿/100 亿）＝纯资源非现金、需社媒发回答晒作品，按 R2 不折算、不进主榜；⑥腾讯游戏创作大赛 / 高校黑客松＝学生向 + 游戏方向 + Credits 非现金。【环境事实】11-30 14:03 S3 全量扫描把台账 80→249 项（id 1-400、唯一 249），190 项缺 brief.py 契约字段，本脚本按 11-26 既定 BRIDGE/GATE_MAP 派生补齐，主字段一律未覆盖；老 id 6/21/23/29/30 已被该流程清理出台账。",
- "bridge_note_20261201": "2026-12-01：11-30 下午 S3 全量扫描合入的 190 项按 11-26/11-29 既定 BRIDGE/GATE_MAP 规则派生补齐 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），v5 主字段全部保留、主字段(deadline/prize/status/cash_max/ev/gates/evidence)一律未覆盖；prize_ev 取台账按结构估的 ev，未核实记 0（EV 未核实），绝不退化成「最高奖金×确定性」。补齐后 45 项全英文 + 学生向 + 需到场等硬排除项正确出局。备份：data/contests.bak-20261201-1113.json。"
+ "bridge_note_20261201": "2026-12-01：11-30 下午 S3 全量扫描合入的 190 项按 11-26/11-29 既定 BRIDGE/GATE_MAP 规则派生补齐 brief.py 评分契约字段（reuse/strategic/friction/prize_ev/prize_cash/prize_kind/hard_flags/veto/payout_mechanism 等），v5 主字段全部保留、主字段(deadline/prize/status/cash_max/ev/gates/evidence)一律未覆盖；prize_ev 取台账按结构估的 ev，未核实记 0（EV 未核实），绝不退化成「最高奖金×确定性」。补齐后 45 项全英文 + 学生向 + 需到场等硬排除项正确出局。备份：data/contests.bak-20261201-1113.json。",
+ "verify_note_20261202": "【2026-12-02 16:27 GMT+8 VERIFY/SWEEP 留痕】\n(1) 华为开发者大赛·小红书 Skill 创新赛（老 id=21，11-30 S3 全量扫描已清理出台账，故无法追加 item 级 correction，在此按 R9 留痕）：今日 WebSearch 抓到官方 https://developer.huaweicloud.com/competition/information/1300000350/html1 A 级索引全文快照，明确『已结束 / 大赛截止时间 2026-11-29 / ￥500,000 / 70414 人报名 / 4597 团队数 / 赛事已结束』，并含『提交 Skill 抽咖啡券 11-24 14:00~11-29、咖啡券兑换有效期至 12-05、积分有效期至 12-26』；实时 WebFetch 同页仍只返回『加载中』。旧值：11-27 判定『11-29 快照为缓存/校赛误读、窗口已关闭、主字段 deadline 仍 11-16』；新证据：官方 introduction 页写明『赛程时间可能根据实际情况调整、延长』，html1 官方自述截止 11-29 且已结束 → 『11-29 为误读』这一推断被推翻（属赛程延长，非缓存），但结论层面一致（窗口已关闭，无需再抢、无需用户登录裁决）。按 R9 旧值保留、不覆盖、不改主字段；因条目已不在台账，改口记录落于此顶层 note。\n(2) skillhub.cn/contest 今日 A 级直读全文成功（此前多为『加载中』/沿用旧记录）：第 3 期『宝藏母校 Skill 大赛』Q&A 明确『本次大赛不设现金奖金』，奖品为 WorkBuddy 6 万 Credits + 腾讯视频 SVIP 年卡 + 证书，面向全国高校大学生和教职工（校园向，硬排除）；第 4 期连续第 30 次未启动。\n(3) CCF TEC-AGI 官方 brief 页 A 级直读赛程：报名 10-13~11-10（已止）、形式审查/分批评审/公示 11-11~12-03、各专项赛路演 11-28~12-13、总决赛路演颁奖 12-18~19；8 赛道安徽 7 市线下 → 维持 excluded（台账已清理）。\n(4) 腾讯云开发者社区 WorkBuddy 频道（column/1014）实时页仅返回标签云（WorkBuddy 2 篇、OpenClaw 玩虾大赛 2 篇），未见 11/12 月新现金征集；workbuddy.cn 官网为产品介绍页，无 12 月赛事活动入口（与 12-01 记录一致）。\n(5) 负词 -学生 -校园 过滤、不入库：全国大学生 AI 应用实践赛·腾讯 WorkBuddy 创作挑战赛（报名至 12-27、29 元报名费、学生向 → 学生+付费双红线）、平顶山学院 WorkBuddy 办公实操挑战赛获奖名单（12-02，校园赛）、WorkBuddy 教育公益版（教师积分，非赛事非现金）、DeepSeek V4.1 Flash 免费两周 12-01~14（产品活动，非赛事非现金）、2026 腾讯游戏创作大赛 11-27 已闭幕（学生向+Credits 非现金）、书生国智科探挑战赛暨飞翔杯 AI Agent/Skills 开发大赛（11-29 已 A 级确认为 2026-07 旧赛程、结束 4 个月，本轮 webws.com 为旧闻重发，同名不混记）、Edvinci AI Hackathon（印度，全英文 + demo video + 公开 GitHub → 全英文硬排除）、Infer-a-thon with Superlinked（印度，全英文硬排除）、地瓜机器人上海现场 12-05~07（需线下到场硬排除）、HackerSquad/ODSC×Nebius/Agentversity（11 月中旬已截止）。\n(6) 三类变化汇总：新赛事 1（id=401 智赋香江，pending 不入库决策表）；状态变更 2（id=14 PAYATHON 报名 12-01 已过、id=89 B站 S2 重复副本 verified→pending）；pending 落定 0（id=75 B站 S2 官方仍未公布投稿截止）。\n(7) 台账：items 249→250；新增 facts 14 条、corrections 2 条；主字段 deadline/prize/status 除 id=89 外一律未改；prize_ev 缺失一律记 0（未用 cash×certainty 兜底）；备份 data/contests.bak-20261202-1627.json。",
+ "sweep_note_20261203": "【2026-12-03 11:00 GMT+8 SWEEP 留痕｜只找增量】三类变化核查：①新赛事 0：Skill/Agent 创作类定向检索（-学生 -校园）命中的全部为校园赛/线下活动/内部赛/产品福利，按硬排除或负词过滤，不入库（全国大学生 AI 应用实践赛·腾讯 WorkBuddy 创作挑战赛＝学生+29 元双红线，本轮补充赛程为分场制、国赛第三场 11-30~12-27 仍开放报名，但身份红线不变，不入库）；北大「AI+化学」Agent&Skills 挑战赛（限北大在校生+微课视频+2027-03 现场答辩）、重庆工商大学天翼 AI 杯、西安欧亚学院超算杯（SKILL ¥3,000/智能体 ¥5,000 但限校内+现场演示）、重庆青年职业技术学院智能体赛（教师/学生组+线下答辩）、激智科技内部黑客松（限员工+12-03 江北厂现场路演）、平顶山学院 WorkBuddy 办公实操赛获奖名单（12-02 校园赛）、西安邮电大学 WorkBuddy 训练营（12-01 线下校园非赛事）、汕头大学智能体大赛培训、宁波青年午校实操课（12-04 线下课程非赛事）；WorkBuddy 产品侧为积分/限免福利非赛事非现金：Hy4 flash 限免延至 12-31、DeepSeek V4.1 Flash 免费 12-01~12-14（国际版）、每日签到 100 积分、QClaw 12-24 停运老用户迁移 1000 积分、Buddy One 关联 100 积分 → 一律不入库、不折算现金。②状态变更 0：绿联 hackathon.ugnas.com、龙蜥 skillhub.openanolis.cn、skillhub.cn/contest（仍第 3 期「大赛信息加载中…」，第 4 期连续第 31 次未启动）、腾讯云开发者社区 1014 频道（最新仍 10-10 麦当劳大赛 / 10-08 征文，无 11 月下旬~12 月新发布）、华为云大赛列表页（主推位仍上半年三赛）、WorkBuddy 官网（无 12 月赛事入口）、CCF TEC-AGI（安徽七市专项赛/总决赛，报名 11-10 已止，维持 excluded）全部 A 级复核无延期/关闭/改规则。③pending 落定：id=401 智赋香江部分落定（3 项 D 级中 2 项升 A 级，见 item facts + correction），因『决赛是否需线下到场』仍 D 级 → 维持 pending、不进决策表；id=75/89 B站 S2 官方仍未公布投稿截止，未落定。华为云帮助中心 Skill 创新大赛页（support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html，A 级）显示报名赠积分 11-11~11-29、每日签到 11-11~12-05、积分有效期 12-26，佐证该赛窗口 11-29 已结束，与 12-02 结论一致，无改口。",
+ "verify_note_20261203": "【2026-12-03 11:00 GMT+8 VERIFY 留痕】①本轮只做增量事实登记与 R9 改口留痕：新增 facts 共 17 条（id 401×5 / 4×3 / 5×2 / 75×1 / 89×1 / 83×1 + 见下），三类字段 deadline/prize/eligibility 均带 field/value/tier/source/checked_at；correction 1 条（id=401 事实层级升级，旧值保留、写明依据，未覆盖任何既有 fact，主字段 deadline/prize/prize_ev/status 一律未改）。②id=401 状态维持 pending 的理由：官方手册仍未说明 2027-03 决赛与颁奖是否需线下到场（用户硬排除项）＋开放赛道商业组个人身份口径未明 → 按用户硬要求标「待核实（D 级）」并注明来源层级、不进决策表；prize_ev 记 0，不用「最高奖金×确定性」兜底；HKD 现金与实习/孵化/曝光等非现金分列，未折算人民币。③现金与非现金严格分列；无编造活动/日期/奖金。④备份 data/contests.bak-20261203-1100.json（250 项，与 12-02 16:27 定稿一致）。⑤items 数维持 250，未被本轮改动；开工前已核验 updated_at 与 items 数，确认无 S3/S6 并发写入。"
 }

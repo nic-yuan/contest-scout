@@ -99,18 +99,18 @@ python scripts/run_all.py --mode full --allow-write
 
 ```bash
 cd dist/contest-scout
-git remote add origin https://github.com/<your-name>/contest-scout.git
+git remote add origin https://github.com/nic-yuan/contest-scout.git
 git push -u origin main
 ```
 
-GitHub Pages：Settings → Pages → Source 选 `main` / `/site`。
+GitHub Pages：Settings → Pages → Source 选 `main` / `/docs`。
 
 ## 部署聚合站
 
 `site/` 是纯静态站：
 
 1. 推到 GitHub
-2. Settings → Pages → Source 选 `main` / `/site`
+2. Settings → Pages → Source 选 `main` / `/docs`
 3. 或本地直接打开 `site/index.html`
 
 ## 定时任务（Windows）
@@ -245,6 +245,8 @@ def main():
         shutil.copytree(os.path.join(ROOT, "site"), os.path.join(DIST, "site"),
                         ignore=shutil.ignore_patterns("_*.png", "_*.cjs", "_probe.html",
                                                       "_mobile*", "*.tmp"))
+        shutil.copytree(os.path.join(DIST, "site"), os.path.join(DIST, "docs"))
+        io.open(os.path.join(DIST, "docs", ".nojekyll"), "w").write("")
     # README/LICENSE/CI
     io.open(os.path.join(DIST, "README.md"), "w", encoding="utf-8", newline="\n").write(README)
     io.open(os.path.join(DIST, "LICENSE"), "w", encoding="utf-8", newline="\n").write(

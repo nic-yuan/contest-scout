@@ -1,0 +1,60 @@
+{
+  "version": 6,
+  "profile_id": "opc-9h",
+  "identity": {
+    "entity_type": "opc",
+    "registered_capital": 100000,
+    "invoice": true,
+    "location": "杭州余杭",
+    "timezone": "Asia/Shanghai"
+  },
+  "constraints": {
+    "geo_scope": [
+      "national",
+      "global"
+    ],
+    "remote_only": true,
+    "max_onsite_hours": 0,
+    "language": "zh",
+    "exclude_red_lines": [
+      "student_only",
+      "english_only",
+      "on_camera_required",
+      "media_as_subject",
+      "entry_fee",
+      "voting_ranked",
+      "qualification_required"
+    ],
+    "min_cash": 0,
+    "max_hours_per_deal": 40,
+    "deadline_window_days": null
+  },
+  "capacity": {
+    "hours_per_week": 9,
+    "today_hours_left": 2,
+    "budget": 29,
+    "team_size": 1
+  },
+  "goals": {
+    "primary": [
+      "cash"
+    ],
+    "secondary": [
+      "portfolio",
+      "credibility"
+    ]
+  },
+  "weights": {
+    "cash": 0.35,
+    "structure": 0.15,
+    "geo": 0.05,
+    "access": 0.15,
+    "effort": 0.15,
+    "time": 0.05,
+    "evidence": 0.05,
+    "competition": 0.05,
+    "strategic": 0.0,
+    "ev": 0.0
+  },
+  "notes": "自用画像：9h/周、2h/天、纯现金优先、确定性优先；不做线下/英文/学生/出镜/媒体主体/付费/拉票/资质"
+}

@@ -118,3 +118,18 @@ python scripts/run_all.py --date 2026-11-30 --profile assets/profiles/personal/m
 - 已脱敏：不含个人画像/日志/raw/staging；含 README/LICENSE/CI/data/profiles
 - 发布包内 65 测试通过（1 skip）
 - 待聚合站 `site/` 生成后并入并重建
+
+## S6.5 完成（2026-11-30）
+
+- 发布包：`dist/contest-scout`（git 仓库，branch main，干净工作区）
+- 内容：249 条台账、4 示例画像、脚本/文档/测试、静态站 `site/`、MIT LICENSE、GitHub Actions
+- 脱敏：不含个人画像 `mine.json`、raw/staging/logs/snapshots
+- 验收：包内 65 测试通过；包内 `run_all.py --mode daily` 通过；site 38/38 交互测试
+- 推送：`git remote add origin ... && git push -u origin main`
+
+## 发布上线（2026-11-30）
+
+- GitHub：`https://github.com/nic-yuan/contest-scout`（public，main）
+- Pages：`https://nic-yuan.github.io/contest-scout/`（来源 main /docs）
+- 站点已 200 验证；标题/249 条统计正常
+- 本机 Git Credential Manager 已有 GitHub 凭据；未读取/输出任何密钥

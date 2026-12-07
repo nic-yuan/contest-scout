@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v1.1.2 · 2026-12-07
+
+- SSOT：工作区为唯一事实源，`scripts/sync_release.py` 生成发布仓库；本地/仓库统一 250 条
+- 精确时刻：过期按 HH:MM 判断；perennial 忽略陈旧 deadline
+- 统一日报引擎 `daily_brief.py`：s5_match 唯一引擎、≤60 行、no-change 模式、D 级不进表
+- 示例画像 `opc-9h.json`（9h/周、2h/天，自用）
+- 清理发布仓库一次性脚本
 ## v1.1.0 · 2026-12-01
 
 Phase 1：数据新鲜 + 留存 UI。

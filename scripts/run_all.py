@@ -55,7 +55,8 @@ def main():
     log.write("runbook mode=%s date=%s start=%s\n" % (a.mode, a.date, stamp))
 
     if a.mode == "daily":
-        steps = [("S5 匹配", ["scripts/s5_match.py"])]
+        steps = [("S5 匹配", ["scripts/s5_match.py"]),
+                 ("今日简报(统一)", ["scripts/daily_brief.py", "--date", a.date])]
         steps += [("日报 %s" % os.path.basename(p), ["scripts/s6_daily.py", "--profile", p, "--date", a.date])
                   for p in PROFILES if os.path.exists(os.path.join(ROOT, p)) or "mine" not in p]
         steps += [("工作台", ["scripts/s6_dashboard.py"])]

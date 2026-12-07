@@ -108,7 +108,10 @@ def main():
     p = json.load(io.open(prof_path, encoding="utf-8"))
     rows = s5_match.rank(items, p)
     by_id = {x.get("id"): x for x in items}
-    good = [r for r in rows if r["tier"] in ("重点攻", "可看")]
+    bad_status = {"pending", "discovered", "excluded", "closed"}
+    good = [r for r in rows if r["tier"] in ("重点攻", "可看")
+            and by_id.get(r["id"], {}).get("status") not in bad_status
+            and by_id.get(r["id"], {}).get("evidence") != "D"]
     # 今天能开始：重点攻，按 fit + 临近截止加权
     start = []
     for r in good:

@@ -58,7 +58,10 @@ def main():
         r["_days"] = (exact.date() - now.date()).days if exact else None
         enriched.append(r)
     active = [r for r in enriched if r["tier"] != "别碰" and not r.get("_expired")]
-    cash = [r for r in active if r["_cash"]]
+    bad_status = {"pending", "discovered", "excluded", "closed"}
+    cash = [r for r in active if r["_cash"]
+            and r["_item"].get("status") not in bad_status
+            and r["_item"].get("evidence") != "D"]
     cash.sort(key=lambda r: (r["_days"] if r["_days"] is not None else 999, -(r["fit"] or 0)))
     # 状态快照对比
     state = {"ids": sorted([x.get("id") for x in items if x.get("id") is not None]),

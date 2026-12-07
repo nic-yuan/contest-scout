@@ -503,14 +503,21 @@ body.modal-open{overflow:hidden}
   .comparebar{bottom:8px;left:8px;right:8px;padding:8px}
 }
 @media(max-width:420px){
-  .filters{grid-template-columns:1fr}
-  .field,.field.narrow,.field.grow,#resetBtn{grid-column:1/-1}
+  .filters{grid-template-columns:1fr 1fr}
+  .field,.field.narrow{grid-column:span 1}
+  .field.grow,#resetBtn{grid-column:1/-1}
   .hero h1{font-size:27px}
   .hero-inner{padding-top:30px}
   .mini-side{font-size:10.5px}
   .mini-side b{font-size:12px}
 }
 
+.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.custom-grid label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+.custom-grid input{height:36px;border:1px solid var(--line-strong);border-radius:8px;padding:0 9px;font:inherit;font-size:13px}
+.custom-checks{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:13px;color:var(--ink-2)}
+.custom-checks label{display:inline-flex;gap:5px;align-items:center}
+@media(max-width:480px){.custom-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -545,6 +552,7 @@ body.modal-open{overflow:hidden}
         <div class="hero-actions">
           <a class="btn primary" href="#/contests">浏览全部赛事</a>
           <a class="btn" href="#/profiles">按画像匹配</a>
+          <button type="button" class="btn" id="customBtn">自定义条件</button>
         </div>
         <div class="stats">
           <div class="stat"><strong data-meta="total">249</strong><span>条赛事</span><small>其中 <b data-meta="cashItems">106</b> 条标注了现金</small></div>
@@ -630,6 +638,7 @@ body.modal-open{overflow:hidden}
               <option value="university-student-cn">大学生创业者</option>
               <option value="enterprise-only-cn">企业（只做企业赛）</option>
               <option value="opc-cn-cash">典型 OPC</option>
+              <option value="custom">我的条件</option>
             </select>
           </div>
           <div class="field">
@@ -844,6 +853,31 @@ body.modal-open{overflow:hidden}
     </div>
   </section>
 
+<div class="modal" id="customModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="customTitle">
+    <div class="modal-head">
+      <div><p class="modal-kicker">我的条件</p><h2 id="customTitle">自定义画像</h2></div>
+      <button type="button" class="icon-btn" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="fine">只存在本地；用来过滤不适合你的赛事，不改变原始数据。</p>
+      <div class="custom-grid">
+        <label>每周可用工时<input id="cHours" type="number" min="1" max="80" value="9"></label>
+        <label>今天剩余工时<input id="cToday" type="number" min="0" max="24" value="2"></label>
+        <label>最低现金（元）<input id="cCash" type="number" min="0" step="500" value="0"></label>
+        <label>单赛最长工时<input id="cMaxHours" type="number" min="1" max="300" value="40"></label>
+      </div>
+      <div class="custom-checks">
+        <label><input type="checkbox" id="cNoStudent" checked> 排除学生限定</label>
+        <label><input type="checkbox" id="cNoEnglish" checked> 排除英文提交</label>
+        <label><input type="checkbox" id="cNoOnsite" checked> 排除必须线下</label>
+        <label><input type="checkbox" id="cNoVideo" checked> 排除视频/出镜</label>
+      </div>
+      <div class="modal-foot"><button type="button" class="btn primary" id="customApply">保存并应用</button></div>
+    </div>
+  </div>
+</div>
+
 </main>
 
 <footer class="footer">
@@ -938,6 +972,10 @@ var PROFILE_INFO = {
   "opc-cn-cash":{
     desc:"OPC 一人公司，现金优先，杭州出发，可接受少量现场，不接受学生限定 / 英文 / 露脸。",
     chips:["身份：一人公司","语言：仅中文","最低现金：≥ ¥5,000","产能：每周 30h / 单赛 ≤60h","现场：≤24h"]
+  },
+  "custom":{
+    desc:"你的本地条件：工时、现金门槛与红线只在浏览器生效。",
+    chips:[]
   }
 };
 var SORT_LABEL = { name:"名称", tier:"档位", fit:"fit", cash_cny:"现金", deadline:"截止", hours:"工时", evidence:"证据", kind:"形态" };
@@ -979,18 +1017,43 @@ function moneyHTML(x){
   }
   return '<b title="' + esc(exact) + '">' + compactCny(x.cash_cny) + "</b>" + orig;
 }
+function profilesAll(){
+  return DATA.profiles.concat([{ id:"custom", label:"我的条件" }]);
+}
 function profileName(pid){
-  for (var i = 0; i < DATA.profiles.length; i++) {
-    if (DATA.profiles[i].id === pid) return DATA.profiles[i].label;
+  var ps = profilesAll();
+  for (var i = 0; i < ps.length; i++) {
+    if (ps[i].id === pid) return ps[i].label;
   }
   return pid;
 }
+function customTier(x){
+  var base = (x.tier && x.tier.mine) || "别碰";
+  if (deadlineInfo(x).state === "past") return "别碰";
+  var c = state.custom || DEFAULT_CUSTOM;
+  var text = String(x.eligibility || "") + " " + String(x.notes || "");
+  if (Number(c.minCash || 0) > 0 && Number(x.cash_cny || 0) < Number(c.minCash)) return "别碰";
+  if (c.noStudent && /学生|在校|大学生/.test(text)) return "别碰";
+  if (c.noEnglish && /英文|英语|English|全英文/.test(text)) return "别碰";
+  if (c.noOnsite && /线下|现场|到场|决赛[^。]{0,8}现场/.test(text)) return "别碰";
+  if (c.noVideo && /视频|短片|影像|出镜|露脸/.test(text)) return "别碰";
+  if (base === "别碰") return base;
+  if (Number(c.maxHours || 0) > 0 && Number(x.hours || 0) > Number(c.maxHours)) return "可看";
+  return base;
+}
 function tierOf(x, p){
+  if (p === "custom") return customTier(x);
   var t = (x.tier && x.tier[p]) || "别碰";
   if (t !== "别碰" && deadlineInfo(x).state === "past") return "别碰";
   return t;
 }
 function fitOf(x, p){
+  if (p === "custom") {
+    var f = x.fit ? x.fit.mine : null;
+    if (typeof f !== "number") return null;
+    if (Number(state.custom.todayHours || 0) > 0 && Number(x.hours || 0) > Number(state.custom.hoursPerWeek || 0) * 4) return f * 0.7;
+    return f;
+  }
   var v = x.fit ? x.fit[p] : null;
   return typeof v === "number" ? v : null;
 }
@@ -1038,6 +1101,22 @@ var state = {
   decisions:{},
   favOnly:false
 };
+var CUSTOM_KEY = "cs-custom-v1";
+var DEFAULT_CUSTOM = { hoursPerWeek:9, todayHours:2, minCash:0, maxHours:40, noStudent:true, noEnglish:true, noOnsite:true, noVideo:true };
+state.custom = (function(){
+  try { var d = JSON.parse(localStorage.getItem(CUSTOM_KEY) || "{}") || {}; return Object.assign({}, DEFAULT_CUSTOM, d); }
+  catch(e) { return Object.assign({}, DEFAULT_CUSTOM); }
+})();
+function customChips(){
+  var c = state.custom || DEFAULT_CUSTOM;
+  return ["每周 " + c.hoursPerWeek + "h / 今天 " + c.todayHours + "h",
+          "最低现金：≥ ¥" + Number(c.minCash || 0).toLocaleString("zh-CN"),
+          "单赛 ≤" + c.maxHours + "h",
+          c.noStudent ? "排除学生" : "可学生",
+          c.noEnglish ? "排除英文" : "可英文",
+          c.noOnsite ? "排除线下" : "可线下",
+          c.noVideo ? "排除视频/出镜" : "可视频"];
+}
 var countsCache = {};
 function profileCounts(pid){
   if (!countsCache[pid]) {
@@ -1224,11 +1303,29 @@ function openDetail(id){
     "</div>";
   $("#detailCmp").addEventListener("click", function(){ toggleCompare(x.id); });
   showModal($("#detailModal"));
+  try { if (window.__csAfterDetail) window.__csAfterDetail(id); } catch(e) {}
 }
 
 /* ============================================================
    全部赛事：筛选、排序、渲染
    ============================================================ */
+function saveFilters(){
+  try { localStorage.setItem("cs-filters-v1", JSON.stringify(state.filters)); } catch(e){}
+}
+function restoreFilters(){
+  try {
+    var f = JSON.parse(localStorage.getItem("cs-filters-v1") || "null");
+    if (!f || typeof f !== "object") return;
+    state.filters = Object.assign({ q:"", tier:"", evidence:"", kind:"", deadline:"", minCash:null, maxHours:null }, f);
+    if ($("#q")) $("#q").value = state.filters.q || "";
+    if ($("#fTier")) $("#fTier").value = state.filters.tier || "";
+    if ($("#fEvidence")) $("#fEvidence").value = state.filters.evidence || "";
+    if ($("#fKind")) $("#fKind").value = state.filters.kind || "";
+    if ($("#fDeadline")) $("#fDeadline").value = state.filters.deadline || "";
+    if ($("#fMinCash")) $("#fMinCash").value = state.filters.minCash === null ? "" : state.filters.minCash;
+    if ($("#fMaxHours")) $("#fMaxHours").value = state.filters.maxHours === null ? "" : state.filters.maxHours;
+  } catch(e) {}
+}
 function filtersFromUI(){
   state.filters.q = $("#q").value;
   state.filters.tier = $("#fTier").value;
@@ -1239,6 +1336,7 @@ function filtersFromUI(){
   var max = $("#fMaxHours").value;
   state.filters.minCash = min === "" ? null : Number(min);
   state.filters.maxHours = max === "" ? null : Number(max);
+  saveFilters();
 }
 function matchesFilters(x){
   var f = state.filters, p = state.profile;
@@ -1357,7 +1455,7 @@ function renderTable(){
   syncCompare();
 }
 function setProfile(pid){
-  if (!DATA.profiles.some(function(x){ return x.id === pid; })) return;
+  if (!profilesAll().some(function(x){ return x.id === pid; })) return;
   state.profile = pid;
   var sel = $("#fProfile");
   if (sel) sel.value = pid;
@@ -1396,7 +1494,8 @@ function cardHTML(x, p){
 }
 function renderProfiles(){
   var p = state.profile;
-  $("#profileTabs").innerHTML = DATA.profiles.map(function(pr){
+  var ps = profilesAll();
+  $("#profileTabs").innerHTML = ps.map(function(pr){
     var c = profileCounts(pr.id);
     var invest = (c["重点攻"] || 0) + (c["可看"] || 0);
     var active = pr.id === p;
@@ -1408,11 +1507,13 @@ function renderProfiles(){
 
   var info = PROFILE_INFO[p] || { desc:"", chips:[] };
   var c = profileCounts(p);
+  var chips = p === "custom" ? customChips() : info.chips;
   $("#profileSummary").innerHTML =
     '<div class="ps-main">' +
-      '<div class="ps-title"><h2>' + esc(profileName(p)) + '</h2><span class="badge">示例画像</span></div>' +
+      '<div class="ps-title"><h2>' + esc(profileName(p)) + '</h2><span class="badge">' + (p === "custom" ? "本地条件" : "示例画像") + '</span>' +
+      (p === "custom" ? '<button type="button" class="btn small" id="customEdit">编辑条件</button>' : "") + '</div>' +
       "<p>" + esc(info.desc) + "</p>" +
-      '<div class="chips">' + info.chips.map(function(ch){ return '<span class="chip">' + esc(ch) + "</span>"; }).join("") + "</div>" +
+      '<div class="chips">' + chips.map(function(ch){ return '<span class="chip">' + esc(ch) + "</span>"; }).join("") + "</div>" +
     "</div>" +
     '<div class="tier-tiles">' +
       '<div class="tile go"><b>' + (c["重点攻"] || 0) + "</b><span>重点攻</span></div>" +
@@ -1621,8 +1722,45 @@ function route(){
   window.scrollTo(0, 0);
 }
 
+function openCustom(){
+  var c = state.custom || DEFAULT_CUSTOM;
+  $("#cHours").value = c.hoursPerWeek;
+  $("#cToday").value = c.todayHours;
+  $("#cCash").value = c.minCash;
+  $("#cMaxHours").value = c.maxHours;
+  $("#cNoStudent").checked = !!c.noStudent;
+  $("#cNoEnglish").checked = !!c.noEnglish;
+  $("#cNoOnsite").checked = !!c.noOnsite;
+  $("#cNoVideo").checked = !!c.noVideo;
+  showModal($("#customModal"));
+}
+function applyCustom(){
+  state.custom = {
+    hoursPerWeek: Math.max(1, Number($("#cHours").value || 9)),
+    todayHours: Math.max(0, Number($("#cToday").value || 0)),
+    minCash: Math.max(0, Number($("#cCash").value || 0)),
+    maxHours: Math.max(1, Number($("#cMaxHours").value || 40)),
+    noStudent: $("#cNoStudent").checked,
+    noEnglish: $("#cNoEnglish").checked,
+    noOnsite: $("#cNoOnsite").checked,
+    noVideo: $("#cNoVideo").checked
+  };
+  try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(state.custom)); } catch(e) {}
+  closeModals();
+  try { if (window.__cs && window.__cs.setProfile) window.__cs.setProfile("custom"); else setProfile("custom"); }
+  catch(e) { setProfile("custom"); }
+  toast("已应用自定义条件");
+  if (state.route === "contests") renderTable();
+  if (state.route === "profiles") renderProfiles();
+  renderHome();
+}
 function bindEvents(){
   window.addEventListener("hashchange", route);
+  $("#customBtn").addEventListener("click", openCustom);
+  $("#customApply").addEventListener("click", applyCustom);
+  $("#viewProfiles").addEventListener("click", function(e){
+    if (e.target && e.target.id === "customEdit") openCustom();
+  });
 
   /* 首页 */
   $("#homeTop").addEventListener("click", function(e){
@@ -1657,6 +1795,7 @@ function bindEvents(){
     $("#fMinCash").value = "";
     $("#fMaxHours").value = "";
     state.filters = { q:"", tier:"", evidence:"", kind:"", deadline:"", minCash:null, maxHours:null };
+    saveFilters();
     renderTable();
     toast("筛选已重置");
   });
@@ -1740,7 +1879,24 @@ function bindEvents(){
    ============================================================ */
 renderMeta();
 bindEvents();
+restoreFilters();
 route();
+
+window.__cs = {
+  state: state,
+  setProfile: setProfile,
+  toggleCompare: toggleCompare,
+  syncCompare: syncCompare,
+  openDetail: openDetail,
+  renderTable: renderTable,
+  renderProfiles: renderProfiles,
+  renderHome: renderHome,
+  toast: toast,
+  deadlineInfo: deadlineInfo,
+  fitOf: fitOf,
+  tierOf: tierOf,
+  profilesAll: profilesAll
+};
 
 })();
 </script>
@@ -1846,6 +2002,7 @@ route();
     foot.insertAdjacentHTML("afterbegin", html);
   }
   CS.openDetail = function(id){ origDetail(id); setTimeout(function(){ enhance(id); }, 0); };
+  window.__csAfterDetail = function(id){ enhance(id); };
   var bar = document.getElementById("prefsBar");
   if (bar) {
     var lab = document.createElement("label");

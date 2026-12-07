@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-07",
   "sources": [
     {
       "id": "tianchi",
@@ -12,7 +12,7 @@
       "url": "https://tianchi.aliyun.com",
       "cadence_days": 7,
       "last_checked": "2026-12-07",
-      "found_last": 1,
+      "found_last": 9,
       "note": "scanned｜天池 v3 API 抓取"
     },
     {
@@ -206,7 +206,7 @@
       "type": "bigtech",
       "url": "https://modelscope.cn",
       "cadence_days": 7,
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "found_last": 10,
       "note": "scanned｜ModelScope API 抓取（partial）"
     },
@@ -232,7 +232,7 @@
       "type": "bigtech",
       "url": "https://www.cvmart.net",
       "cadence_days": 7,
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "found_last": 0,
       "note": "blocked｜极市打榜列表为 SPA（/api/competition/list 返回 HTML 壳）；需浏览器或登录态，标 blocked，改人工/搜索"
     },
@@ -505,8 +505,8 @@
       "type": "overseas",
       "url": "https://devpost.com",
       "cadence_days": 7,
-      "last_checked": "2026-11-30",
-      "found_last": 62,
+      "last_checked": "2026-12-07",
+      "found_last": 50,
       "note": "scanned｜Devpost API 抓取"
     },
     {
@@ -1207,8 +1207,8 @@
       "type": "bigtech",
       "url": "https://www.openatom.org",
       "cadence_days": 14,
-      "last_checked": "2026-12-01",
-      "found_last": 1,
+      "last_checked": "2026-12-07",
+      "found_last": 158,
       "note": "scanned｜开放原子 API 分页抓取"
     },
     {
@@ -1298,8 +1298,8 @@
       "type": "community",
       "url": "https://www.datafountain.cn",
       "cadence_days": 3,
-      "last_checked": "2026-12-01",
-      "found_last": 1,
+      "last_checked": "2026-12-07",
+      "found_last": 10,
       "note": "scanned｜DataFountain API 抓取"
     },
     {
@@ -1467,8 +1467,8 @@
       "type": "gov",
       "url": "https://kczg.org.cn",
       "cadence_days": 3,
-      "last_checked": "2026-11-30",
-      "found_last": 120,
+      "last_checked": "2026-12-07",
+      "found_last": 50,
       "note": "scanned｜科创中国 HTML 列表抓取"
     },
     {
@@ -2857,8 +2857,8 @@
       "type": "overseas",
       "url": "https://ctftime.org",
       "cadence_days": 3,
-      "last_checked": "2026-11-30",
-      "found_last": 20,
+      "last_checked": "2026-12-07",
+      "found_last": 24,
       "note": "scanned｜CTFtime API 抓取"
     },
     {

@@ -74,7 +74,7 @@
       "cadence_days": 14,
       "weight": 0.9,
       "expected_yield": "high",
-      "last_yield": 159,
+      "last_yield": 158,
       "enabled": true,
       "notes": "ok（走接口）：列表页 SPA，但 /api/competition/list 与 /api/competition/detail 可匿名读，共 160 条赛项。signup=进行中且未过期的只有 4 个「开源贡献赛」（Agentic OS / open-eBackup / IvorySQL / CPQCTorchkit），各标 ¥10 万、赛期至 2027-09-30，已全部收为条目。其余 2026 赛季赛项多数已结束：操作系统专项赛 ¥140万（2026-07-28 截止、限研究生）、智能 Agent 创新大赛与 Higress ¥20万（2025 赛季）、AI+科研及具身智能 ¥20万（2025-12-10 截止）。"
     },
@@ -93,7 +93,7 @@
       "cadence_days": 3,
       "weight": 0.85,
       "expected_yield": "high",
-      "last_yield": 120,
+      "last_yield": 50,
       "enabled": true,
       "notes": "ok_open"
     },
@@ -112,7 +112,7 @@
       "cadence_days": 7,
       "weight": 0.807,
       "expected_yield": "high",
-      "last_yield": 1,
+      "last_yield": 50,
       "enabled": true,
       "notes": "ok: API 共 62 个 open，其中纯现金 10 个；剔除台账已有与资格不符后取 7 条"
     },
@@ -131,7 +131,7 @@
       "cadence_days": 7,
       "weight": 0.807,
       "expected_yield": "high",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "顶会 workshop challenge"
     },
@@ -188,7 +188,7 @@
       "cadence_days": 7,
       "weight": 0.807,
       "expected_yield": "high",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "可访问；API 取到 9 场开放赛（含 ITU/AMD/IEEE 等），按现金额与资格筛出 4 场"
     },
@@ -264,7 +264,7 @@
       "cadence_days": 7,
       "weight": 0.57,
       "expected_yield": "high",
-      "last_yield": 3,
+      "last_yield": 9,
       "enabled": true,
       "notes": "前端渲染/无公开 JSON；blocked，改搜索"
     },
@@ -283,7 +283,7 @@
       "cadence_days": 7,
       "weight": 0.565,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok: 列表可见 18 个卡片，全部为 Completed（最新为 ARC White-Box 2026），active 过滤无结果，无当前开放现金赛"
     },
@@ -302,7 +302,7 @@
       "cadence_days": 7,
       "weight": 0.565,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -340,7 +340,7 @@
       "cadence_days": 3,
       "weight": 0.504,
       "expected_yield": "mid",
-      "last_yield": 20,
+      "last_yield": 24,
       "enabled": true,
       "notes": "Hello-CTFtime 主源；upcoming/running/archive RSS"
     },
@@ -511,7 +511,7 @@
       "cadence_days": 7,
       "weight": 0.452,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "美国能源部挑战；地区限制"
     },
@@ -587,7 +587,7 @@
       "cadence_days": 7,
       "weight": 0.452,
       "expected_yield": "mid",
-      "last_yield": 2,
+      "last_yield": 0,
       "enabled": true,
       "notes": "CSDN 征文/活动"
     },
@@ -644,7 +644,7 @@
       "cadence_days": 7,
       "weight": 0.452,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "地平线开发者挑战赛"
     },
@@ -891,7 +891,7 @@
       "cadence_days": 7,
       "weight": 0.452,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "大额挑战赛；英文红线"
     },
@@ -986,7 +986,7 @@
       "cadence_days": 14,
       "weight": 0.428,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok：Discourse 站，.json 接口可匿名读。在招现金赛仅 Codegeist 2026（宣布于 2026-10-28）：$120,000 总奖池，三赛道（Software teams / Business teams / Specialized industries），另设 4 个 $1,500 专项奖（Best Rovo Agent、Best MCP App、Best Teamwork Graph Integration、Best Marketplace Published App），截止 2026-12-22 12:00 PT，可单人参赛、免费开发者站点。该赛已在台账 overseas.json，按去重规则不计入本次条目。"
     },
@@ -1024,7 +1024,7 @@
       "cadence_days": 14,
       "weight": 0.428,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "cn-contest-radar 在用：通知列表 738 条"
     },
@@ -1043,7 +1043,7 @@
       "cadence_days": 3,
       "weight": 0.42,
       "expected_yield": "mid",
-      "last_yield": 3,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -1139,7 +1139,7 @@
       "cadence_days": 7,
       "weight": 0.399,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "hackathons-ics 聚合源；有奖金"
     },
@@ -1158,7 +1158,7 @@
       "cadence_days": 3,
       "weight": 0.357,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok_pivoted_no_bounty"
     },
@@ -1177,7 +1177,7 @@
       "cadence_days": 3,
       "weight": 0.357,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -1196,7 +1196,7 @@
       "cadence_days": 3,
       "weight": 0.357,
       "expected_yield": "mid",
-      "last_yield": 3,
+      "last_yield": 0,
       "enabled": true,
       "notes": "blocked_spa"
     },
@@ -1215,7 +1215,7 @@
       "cadence_days": 3,
       "weight": 0.357,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "blocked_spa"
     },
@@ -1234,7 +1234,7 @@
       "cadence_days": 7,
       "weight": 0.339,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok: 列表可见 18 个卡片，全部为 Completed（最新为 ARC White-Box 2026），active 过滤无结果，无当前开放现金赛"
     },
@@ -1310,7 +1310,7 @@
       "cadence_days": 7,
       "weight": 0.339,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "blocked_spa"
     },
@@ -1329,7 +1329,7 @@
       "cadence_days": 7,
       "weight": 0.339,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": ""
     },
@@ -1462,7 +1462,7 @@
       "cadence_days": 14,
       "weight": 0.321,
       "expected_yield": "mid",
-      "last_yield": 2,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -1842,7 +1842,7 @@
       "cadence_days": 7,
       "weight": 0.258,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "学术基准赛/挑战"
     },
@@ -1880,7 +1880,7 @@
       "cadence_days": 7,
       "weight": 0.258,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "得物技术活动"
     },
@@ -1994,7 +1994,7 @@
       "cadence_days": 7,
       "weight": 0.258,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "InfoQ 写作/活动"
     },
@@ -2336,7 +2336,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -2355,7 +2355,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "可访问；2026“AI+”方向揭榜挂帅申报 2026-09-23 18:00 已截止，新兴领域融合第二批揭榜挂帅已进入拟立项公示，无新开放现金赛"
     },
@@ -2431,7 +2431,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok：通知栏无在报赛事；体育科技创新需求揭榜2026-10-31截止；创新挑战赛站点 challenge.chinatorch.gov.cn 返回403"
     },
@@ -2450,7 +2450,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -2469,7 +2469,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "可访问；首页与通知公告近20条均为重点领域研发计划申报、高企公示、基金立项公示，无开放的个人可参与揭榜挂帅/现金赛"
     },
@@ -3129,7 +3129,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
     },
@@ -3529,7 +3529,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "科技厅门户；科技计划/揭榜挂帅/创新创业大赛发布口"
     },
@@ -4008,7 +4008,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -4103,7 +4103,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok：通知栏无在报赛事；体育科技创新需求揭榜2026-10-31截止；创新挑战赛站点 challenge.chinatorch.gov.cn 返回403"
     },
@@ -4236,7 +4236,7 @@
       "cadence_days": 14,
       "weight": 0.245,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "可访问；2026 科技攻关揭榜挂帅第二批报名 2026-08-26 已截止，第一批（2026-06-25 发布）亦结束；近期开放的是需法人单位的重点专项申报"
     },
@@ -4331,7 +4331,7 @@
       "cadence_days": 7,
       "weight": 0.239,
       "expected_yield": "mid",
-      "last_yield": 9,
+      "last_yield": 0,
       "enabled": true,
       "notes": "AI 赛事雷达在用：AIGC 视频/创作赛日历"
     },
@@ -4350,7 +4350,7 @@
       "cadence_days": 7,
       "weight": 0.239,
       "expected_yield": "mid",
-      "last_yield": 3,
+      "last_yield": 0,
       "enabled": true,
       "notes": "SPA「加载中…」，静态抓取取不到列表；需登录/JS（blocked）"
     },
@@ -4369,7 +4369,7 @@
       "cadence_days": 7,
       "weight": 0.239,
       "expected_yield": "mid",
-      "last_yield": 2,
+      "last_yield": 0,
       "enabled": true,
       "notes": "hackathons-ics 聚合源"
     },
@@ -4711,7 +4711,7 @@
       "cadence_days": 7,
       "weight": 0.213,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "知乎创作活动"
     },
@@ -4901,7 +4901,7 @@
       "cadence_days": 14,
       "weight": 0.184,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "opened"
     },
@@ -4920,7 +4920,7 @@
       "cadence_days": 7,
       "weight": 0.18,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "宣称 867 场 + api/cards.json；域名/可用性待核实"
     },
@@ -4958,7 +4958,7 @@
       "cadence_days": 30,
       "weight": 0.173,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "blocked_js：站点为 federation SPA 壳，robots.txt / sitemap.xml 均回同一 HTML。站内可检索到的征稿类活动为「乐划锁屏插画大赏」等主题/插画设计赛事（作品主体为图像，触红线）；2026 OPPO 开发者大会已于 9 月 17 日在珠海举行。未见在招的纯现金开发者赛。"
     },
@@ -5015,7 +5015,7 @@
       "cadence_days": 30,
       "weight": 0.173,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "partial：dev.mi.com 无赛事频道（sitemap 404，站内为应用商店审核/文档/金米奖）。小米赛事在 openvela.com/#/contest：2026 首届 openvela AI 硬件全球开发者大赛，报名 6-08 起、作品提交 2026-09-20 截止、决赛答辩 11-07~08 已在北京小米科技园举行，官方奖项只列一/二/三等奖与专项奖名称及非现金权益，未公布现金金额。当前无在招纯现金赛。"
     },
@@ -5262,7 +5262,7 @@
       "cadence_days": 7,
       "weight": 0.061,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "partial"
     },
@@ -5281,7 +5281,7 @@
       "cadence_days": 7,
       "weight": 0.061,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "opened"
     },
@@ -5357,7 +5357,7 @@
       "cadence_days": 14,
       "weight": 0.058,
       "expected_yield": "low",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok；AI创造公开赛S2开放，官方截止未公布（滚动）；活动页JS渲染"
     },
@@ -5452,7 +5452,7 @@
       "cadence_days": 7,
       "weight": 0.048,
       "expected_yield": "dead",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": false,
       "notes": "可访问；/activities 返回 404；站内仅见已结束的昇腾 Model-Agent 大赛仓库（赛期 2026-04-30~05-30、第二季 14.4万奖金亦已结束）｜dead：停用待观察"
     },

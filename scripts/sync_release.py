@@ -53,7 +53,7 @@ def main():
     led["items"] = [sanitize_item(x) for x in led["items"]]
     json.dump(led, io.open(os.path.join(DIST, "data", "contests.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
-    for fn in ("sources.json", "coverage.json", "scope.json"):
+    for fn in ("sources.json", "coverage.json", "scope.json", "source-playbook.json"):
         copy(os.path.join(ROOT, "data", fn), os.path.join(DIST, "data", fn))
     # 2) 脚本/测试
     copy(os.path.join(ROOT, "scripts"), os.path.join(DIST, "scripts"),

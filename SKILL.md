@@ -157,6 +157,7 @@ python scripts/dashboard.py data/contests.json --today 2026-11-20 --out outputs/
 | `references/adoption-backlog.md` | 37 条机制：已吸收/已排期/不采用 |
 | `references/backlog-s5.md` | S1–S4 缺口 backlog（按优先级/阶段） |
 | `references/s5-acceptance.md` | S5 验收：画像/匹配/盲测校准 |
+| `references/bigtech-lowbarrier-playbook.md` | 大厂低门槛现金赛源族/检索式/字段 |
 | `references/roadmap-v1.2-2026-12.md` | 2026-12 优化方向与 4 周排期 |
 | `references/phase1-plan.md` | Phase 1 规划 + Git 版本管理/回滚 |
 | `references/dsh-distribution-ui.md` | DSH 工作台插件/分发渠道/UI 强化方案 |
@@ -190,6 +191,7 @@ python scripts/dashboard.py data/contests.json --today 2026-11-20 --out outputs/
 ## 统一日报（v1.1.2 起）
 
 ```bash
+python scripts/playbook_plan.py --date 2026-12-07
 python scripts/daily_brief.py --date 2026-12-07 --profile assets/profiles/examples/opc-9h.json
 ```
 

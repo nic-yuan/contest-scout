@@ -63,6 +63,7 @@ def main():
         steps += [("工作台", ["scripts/s6_dashboard.py"])]
     else:
         steps = [
+            ("低门槛源计划", ["scripts/playbook_plan.py", "--date", a.date]),
             ("采集", ["scripts/collect.py", "--date", a.date, "--all"]),
             ("S2 组装", ["scripts/s2_assemble.py", "--date", a.date]),
             ("S2 修复", ["scripts/s2_fix.py", "--date", a.date]),

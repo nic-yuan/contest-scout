@@ -3812,6 +3812,71 @@
       "last_checked": "2026-12-07",
       "found_last": 0,
       "note": "scanned｜官方页核实"
+    },
+    {
+      "id": "bytedance-jimeng",
+      "name": "即梦 AI 活动",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://jimeng.jianying.com/",
+      "cadence_days": 7,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "manual｜需要人工扫官方活动页"
+    },
+    {
+      "id": "bytedance-doubao",
+      "name": "豆包 AI 活动",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://www.doubao.com/",
+      "cadence_days": 14,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "manual｜需要人工扫官方活动页"
+    },
+    {
+      "id": "baidu-yiyan",
+      "name": "百度文心/文小言活动",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://yiyan.baidu.com/",
+      "cadence_days": 14,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "manual｜需要人工扫官方活动页"
+    },
+    {
+      "id": "kuaishou-kling",
+      "name": "快手可灵 AI 活动",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://klingai.kuaishou.com/",
+      "cadence_days": 14,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "manual｜需要人工扫官方活动页"
+    },
+    {
+      "id": "xiaohongshu-activity",
+      "name": "小红书创作活动/话题",
+      "kinds": [
+        "creator"
+      ],
+      "type": "community",
+      "url": "https://www.xiaohongshu.com/",
+      "cadence_days": 7,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "manual｜需要人工扫官方活动页"
     }
   ]
 }

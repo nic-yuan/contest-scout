@@ -39756,7 +39756,16 @@
    },
    "score_confidence": 0.917,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "award_mode": "hybrid",
+   "barrier_level": "easy",
+   "entry_free": true,
+   "onsite_required": false,
+   "participation_award": {
+    "amount": 1000,
+    "slots": 100,
+    "condition": "前100名符合要求的作品，先到先得"
+   }
   },
   {
    "id": 500,
@@ -39839,7 +39848,16 @@
    },
    "score_confidence": 0.917,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 7,
+   "award_mode": "participation",
+   "barrier_level": "easy",
+   "entry_free": true,
+   "onsite_required": false,
+   "participation_award": {
+    "amount": 500,
+    "slots": null,
+    "condition": "小红书投稿，点赞≥20/互动≥50，按有效投稿瓜分"
+   }
   }
  ],
  "version": 5,

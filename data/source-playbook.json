@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-07",
+  "families": [
+    {
+      "id": "bigtech-lowbarrier",
+      "label": "大厂低门槛现金赛",
+      "sources": [
+        "tencent-craft",
+        "tencent-x5",
+        "tencent-gameinstitute",
+        "tencent-cloud",
+        "tencent-hackathon",
+        "trae-ai",
+        "qianwen-ai",
+        "bytedance-jimeng",
+        "bytedance-doubao",
+        "baidu-yiyan",
+        "kuaishou-kling",
+        "xiaohongshu-activity"
+      ],
+      "queries": [
+        "site:awards.craft.qq.com 2026 大赛",
+        "site:gameinstitute.qq.com 2026 大赛 现金",
+        "site:x5.qq.com 现金 创作 瓜分",
+        "site:trae.cn 大赛 现金",
+        "site:jimeng.jianying.com 活动 现金",
+        "site:qianwen.com 大赛 现金",
+        "\"前100名\" \"参与奖\" 腾讯 2026",
+        "\"投稿瓜分\" 现金 2026",
+        "\"先到先得\" \"参与奖\" 大厂 2026"
+      ],
+      "negative": [
+        "-学生",
+        "-校园",
+        "-招聘",
+        "-笔试"
+      ]
+    }
+  ]
+}

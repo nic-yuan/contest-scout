@@ -5591,6 +5591,101 @@
       "last_yield": 0,
       "enabled": true,
       "notes": "TRAE AI 全国大学生创造力大赛：20万；学生导向，12-25 截止；个人用户资格待核"
+    },
+    {
+      "id": "bytedance-jimeng",
+      "name": "即梦 AI 活动",
+      "url": "https://jimeng.jianying.com/",
+      "type": "bigtech",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "A",
+      "access_method": "manual",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 7,
+      "weight": 0.45,
+      "expected_yield": "mid",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "大厂 AIGC 创作活动/征集；手动扫"
+    },
+    {
+      "id": "bytedance-doubao",
+      "name": "豆包 AI 活动",
+      "url": "https://www.doubao.com/",
+      "type": "bigtech",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "B",
+      "access_method": "manual",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 14,
+      "weight": 0.35,
+      "expected_yield": "low",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "大厂 AI 产品活动；手动扫"
+    },
+    {
+      "id": "baidu-yiyan",
+      "name": "百度文心/文小言活动",
+      "url": "https://yiyan.baidu.com/",
+      "type": "bigtech",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "B",
+      "access_method": "manual",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 14,
+      "weight": 0.35,
+      "expected_yield": "low",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "百度 AI 创作活动；手动扫"
+    },
+    {
+      "id": "kuaishou-kling",
+      "name": "快手可灵 AI 活动",
+      "url": "https://klingai.kuaishou.com/",
+      "type": "bigtech",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "B",
+      "access_method": "manual",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 14,
+      "weight": 0.35,
+      "expected_yield": "low",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "可灵 AI 创作征集；手动扫"
+    },
+    {
+      "id": "xiaohongshu-activity",
+      "name": "小红书创作活动/话题",
+      "url": "https://www.xiaohongshu.com/",
+      "type": "community",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "B",
+      "access_method": "manual",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 7,
+      "weight": 0.3,
+      "expected_yield": "low",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "品牌/大厂小红书 campaign；手动扫"
     }
   ]
 }

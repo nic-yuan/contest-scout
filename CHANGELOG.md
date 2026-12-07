@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.2.3 · 2026-12-07
+
+- 新增大厂低门槛现金赛源族：Playbook + source-playbook.json + 10 个官方/活动源
+- 固定检索式（参与奖/前100名/投稿瓜分）与负词
+- 新增赛事结构化字段：award_mode / participation_award / barrier_level
+- 发布流程同步 source-playbook；数据 346、源 295/覆盖 292
 ## v1.2.2 · 2026-12-07
 
 - 补 5 个大厂活动源：腾讯游点灵、QQ炫舞、腾讯游戏创作大赛、千问 AI、TRAE

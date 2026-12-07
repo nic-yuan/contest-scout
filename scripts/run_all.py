@@ -64,7 +64,7 @@ def main():
         steps = [
             ("采集", ["scripts/collect.py", "--date", a.date, "--all"]),
             ("S2 组装", ["scripts/s2_assemble.py", "--date", a.date]),
-            ("S2 修复", ["scripts/s2_fix.py"]),
+            ("S2 修复", ["scripts/s2_fix.py", "--date", a.date]),
             ("S3 归并", ["scripts/s3_merge_v2.py"]),
             ("S3 补齐", ["scripts/s3_enrich.py"]),
             ("S3 归一", ["scripts/s3_normalize.py"]),

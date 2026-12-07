@@ -207,6 +207,15 @@ def dedupe():
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", default="2026-11-30")
+    a = ap.parse_args()
+    global RAW, OUT_STATUS, OUT_DEFER, REPORT
+    RAW = os.path.join(ROOT, "data", "raw", a.date)
+    OUT_STATUS = os.path.join(RAW, "_status.json")
+    OUT_DEFER = os.path.join(RAW, "_deferred.json")
+    REPORT = os.path.join(ROOT, "outputs", "s2-fix-report-%s.md" % a.date)
     st = fix_status()
     cash = fix_cash()
     dd = dedupe()

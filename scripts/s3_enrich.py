@@ -13,6 +13,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+DATE = os.environ.get("CS_DATE", "2026-11-30")
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import dates  # noqa: E402
@@ -115,7 +116,7 @@ def main():
             it["payout"] = "现金（可提现/转账；税前与发放节奏待核）"
             it.setdefault("facts", []).append(
                 {"field": "payout", "value": it["payout"], "tier": it.get("evidence") or "C",
-                 "source": "按 cash_max 纯现金定义推定", "checked_at": "2026-11-30"})
+                 "source": "按 cash_max 纯现金定义推定", "checked_at": DATE})
             stats["payout"] += 1
         # 工时
         if empty(it.get("hours")):
@@ -123,7 +124,7 @@ def main():
             it["hours"] = h
             it.setdefault("facts", []).append(
                 {"field": "hours", "value": str(h), "tier": "C",
-                 "source": "规则估算（交付物类型）", "checked_at": "2026-11-30"})
+                 "source": "规则估算（交付物类型）", "checked_at": DATE})
             stats["hours"] += 1
         # 截止：明确字段 → 关键词上下文 → facts 指定字段
         sub = valid_date(it.get("deadline")) or fact_date(
@@ -153,7 +154,7 @@ def main():
             queue.append({"id": it.get("id"), "name": it.get("name"), "grade": it.get("grade"),
                           "url": it.get("url"), "missing": miss})
     json.dump(led, io.open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    json.dump({"date": "2026-11-30", "queue": queue},
+    json.dump({"date": DATE, "queue": queue},
               io.open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     tot = sum((len(schema.REQUIRED_FIELDS) - len(schema.missing_fields(it)))
               / len(schema.REQUIRED_FIELDS) for it in items)

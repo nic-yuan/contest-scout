@@ -94,7 +94,7 @@ def score(it):
     hours = it.get("hours")
     gate_cost = sum(float(g.get("cost_hours") or 0) for g in it.get("gates") or [] if isinstance(g, dict))
     s["effort"] = round(1 - min(1, (float(hours or 0) + gate_cost) / 80.0), 3) if hours else None
-    today = dates.parse_dt("2026-11-30")
+    today = dates.parse_dt(os.environ.get("CS_DATE", "2026-11-30"))
     ds = [dates.parse_dt(it.get(k)) for k in ("deadline_submission", "deadline_registration")]
     ds = [x for x in ds if x]
     if it.get("perennial"):

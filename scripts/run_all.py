@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--allow-write", action="store_true", help="full 模式下允许合并正式台账")
     a = ap.parse_args()
+    os.environ["CS_DATE"] = a.date
     os.makedirs(LOG_DIR, exist_ok=True)
     os.makedirs(os.path.join(ROOT, "outputs"), exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")

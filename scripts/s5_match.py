@@ -55,7 +55,7 @@ def detect(it):
     flags["region_foreign"] = any(k in t for k in ("仅限印度", "印度境内", "仅限美国", "US only",
                                                     "仅限港澳台", "仅限海外"))
     reg = dates.parse_dt(it.get("deadline_registration") or it.get("deadline"))
-    flags["expired_reg"] = bool(reg and reg < dates.parse_dt("2026-11-30"))
+    flags["expired_reg"] = bool(reg and reg < dates.parse_dt(os.environ.get("CS_DATE", "2026-11-30")))
     m = re.search(r"(?:报名费|保证金|参赛费)[^0-9]{0,6}([0-9,]+)", t)
     flags["fee"] = float(m.group(1).replace(",", "")) if m else (0.0 if not any(
         k in t for k in ("报名费", "保证金", "参赛费")) else 1.0)

@@ -18,6 +18,7 @@ import schema  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 RAW = os.path.join(ROOT, "data", "raw", "2026-11-30")
+DATE = "2026-11-30"
 STAGING = os.path.join(ROOT, "data", "staging", "s2-ledger.json")
 SOURCES = os.path.join(ROOT, "data", "sources.json")
 OUT_STATUS = os.path.join(RAW, "_status.json")
@@ -123,7 +124,7 @@ def fix_status():
         agg[sid] = {"source_id": sid, "status": "deferred_not_scanned",
                     "found": 0, "file": "_synthetic"}
         defer["not_scanned"].append(sid)
-    data = {"date": "2026-11-30", "records_total": sc_total,
+    data = {"date": DATE, "records_total": sc_total,
             "unique_sources": len(agg), "missing_added": len(missing), "records": records}
     json.dump(data, io.open(OUT_STATUS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     json.dump(defer, io.open(OUT_DEFER, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -211,11 +212,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default="2026-11-30")
     a = ap.parse_args()
-    global RAW, OUT_STATUS, OUT_DEFER, REPORT
+    global RAW, OUT_STATUS, OUT_DEFER, REPORT, DATE
     RAW = os.path.join(ROOT, "data", "raw", a.date)
     OUT_STATUS = os.path.join(RAW, "_status.json")
     OUT_DEFER = os.path.join(RAW, "_deferred.json")
     REPORT = os.path.join(ROOT, "outputs", "s2-fix-report-%s.md" % a.date)
+    DATE = a.date
     st = fix_status()
     cash = fix_cash()
     dd = dedupe()
@@ -230,7 +232,7 @@ def main():
              "- 合并前 %d → 合并后 %d（重复组 %d，移除 %d）"
              % (dd["before"], dd["after"], dd["groups"], dd["removed"]), "",
              "产出：`data/staging/s2-fixed.json`（C 级归零）、`data/staging/s2-deduped.json`（去重）、"
-             "`data/raw/2026-11-30/_status.json`、`_deferred.json`"]
+             "`data/raw/%s/_status.json`" % DATE + "、`_deferred.json`"]
     text = "\n".join(lines) + "\n"
     io.open(REPORT, "w", encoding="utf-8", newline="\n").write(text)
     print(text)

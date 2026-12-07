@@ -14,7 +14,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "1000积分+30元京东e卡（参与奖）",
@@ -149,10 +149,10 @@
     "access": 1.0,
     "effort": 0.975,
     "time": 1.0,
-    "evidence": 0.917,
+    "evidence": 1.0,
     "competition": null
    },
-   "score_confidence": 0.917,
+   "score_confidence": 1.0,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -500,7 +500,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.85,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.917,
     "competition": null
    },
@@ -523,7 +523,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "礼包+官方推广+Agentic OS预装候选",
@@ -765,11 +765,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.963,
-    "time": 0.95,
-    "evidence": 0.833,
+    "time": 0.892,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -785,7 +785,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "研发激励金(未披露)+6个优秀席位+人民网专题报道",
@@ -843,10 +843,10 @@
     "access": 1.0,
     "effort": 0.85,
     "time": 1.0,
-    "evidence": 0.467,
+    "evidence": 0.525,
     "competition": null
    },
-   "score_confidence": 0.467,
+   "score_confidence": 0.525,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -1100,7 +1100,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.463,
-    "time": 1.0,
+    "time": 0.992,
     "evidence": 0.642,
     "competition": null
    },
@@ -1198,7 +1198,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.625,
-    "time": 0.675,
+    "time": 0.617,
     "evidence": 0.583,
     "competition": null
    },
@@ -1227,27 +1227,9 @@
    "noncash": "¥20万（一等¥10万）",
    "cash_structure": [
     {
-     "tier": "一等奖",
-     "amount": 100000,
-     "slots": 1,
-     "prob": null
-    },
-    {
-     "tier": "二等奖",
-     "amount": 20000,
-     "slots": 2,
-     "prob": null
-    },
-    {
-     "tier": "三等奖",
-     "amount": 10000,
-     "slots": 5,
-     "prob": null
-    },
-    {
-     "tier": "入围奖",
-     "amount": 1000,
-     "slots": 10,
+     "tier": "最高奖（单档）",
+     "amount": 200000.0,
+     "slots": null,
      "prob": null
     }
    ],
@@ -1299,17 +1281,17 @@
    "threshold": "未核实",
    "scores": {
     "cash": 0.757,
-    "structure": 0.749,
+    "structure": null,
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.688,
-    "time": 0.933,
+    "time": 0.875,
     "evidence": 0.7,
     "competition": null
    },
    "score_confidence": 0.7,
    "formula_version": "s4-v1",
-   "score_known": 7
+   "score_known": 6
   },
   {
    "id": 20,
@@ -1323,7 +1305,7 @@
    "status": "watching",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "自主定价（买断/订阅），内测期服务费1%",
@@ -1381,10 +1363,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": null,
-    "evidence": 0.5,
+    "evidence": 0.583,
     "competition": null
    },
-   "score_confidence": 0.5,
+   "score_confidence": 0.583,
    "formula_version": "s4-v1",
    "score_known": 4
   },
@@ -1709,7 +1691,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.625,
-    "time": 1.0,
+    "time": 0.958,
     "evidence": 0.7,
     "competition": null
    },
@@ -1818,7 +1800,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.625,
-    "time": 0.925,
+    "time": 0.867,
     "evidence": 0.7,
     "competition": null
    },
@@ -2070,7 +2052,7 @@
     "geo": 0.7,
     "access": 1.0,
     "effort": 0.6,
-    "time": 1.0,
+    "time": 0.967,
     "evidence": 0.7,
     "competition": null
    },
@@ -2731,7 +2713,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -2818,10 +2800,10 @@
     "access": 0.9,
     "effort": 0.85,
     "time": 0.7,
-    "evidence": 0.75,
+    "evidence": 0.833,
     "competition": null
    },
-   "score_confidence": 0.75,
+   "score_confidence": 0.833,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -2839,7 +2821,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "官方原文用「礼品价值」表述，现金/京东卡/实物待向主办方确认",
    "noncash": "",
@@ -2926,10 +2908,10 @@
     "access": 1.0,
     "effort": 0.9,
     "time": 1.0,
-    "evidence": 0.917,
+    "evidence": 1.0,
     "competition": null
    },
-   "score_confidence": 0.917,
+   "score_confidence": 1.0,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -3504,11 +3486,11 @@
    "official_sources": [
     "https://www.volcengine.com"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -3592,7 +3574,16 @@
      "checked_at": "2026-11-20"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-31T00:00",
    "prize_ev": 0.0,
    "prize_cash": 0.0,
@@ -3613,10 +3604,10 @@
     "access": 0.32,
     "effort": 0.3,
     "time": 0.7,
-    "evidence": 0.367,
+    "evidence": 0.4,
     "competition": null
    },
-   "score_confidence": 0.367,
+   "score_confidence": 0.4,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -3762,7 +3753,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.075,
-    "time": 0.992,
+    "time": 0.933,
     "evidence": 0.7,
     "competition": null
    },
@@ -4889,7 +4880,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.25,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 1.0,
     "competition": null
    },
@@ -5261,7 +5252,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.725,
-    "time": 1.0,
+    "time": 0.992,
     "evidence": 0.7,
     "competition": null
    },
@@ -5280,11 +5271,11 @@
    "official_sources": [
     "https://modelscope.cn/events/342"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "平台只写「200w」，可能含算力/资源包；未确认现金总额",
    "noncash": "",
    "cash_structure": [
@@ -5356,7 +5347,16 @@
      "checked_at": "2026-11-28"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-31T00:00",
    "prize_ev": 0.0,
    "prize_cash": 0.0,
@@ -5376,11 +5376,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.05,
-    "time": 0.8,
-    "evidence": 0.367,
+    "time": 0.742,
+    "evidence": 0.4,
     "competition": null
    },
-   "score_confidence": 0.367,
+   "score_confidence": 0.4,
    "formula_version": "s4-v1",
    "score_known": 5
   },
@@ -5497,7 +5497,7 @@
     "geo": 0.4,
     "access": 0.66,
     "effort": 0.075,
-    "time": 1.0,
+    "time": 0.958,
     "evidence": 0.367,
     "competition": null
    },
@@ -5832,7 +5832,7 @@
     "geo": 0.5,
     "access": 0.32,
     "effort": 0.35,
-    "time": 0.7,
+    "time": 0.642,
     "evidence": 1.0,
     "competition": null
    },
@@ -5981,7 +5981,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0,
-    "time": 0.925,
+    "time": 0.867,
     "evidence": 1.0,
     "competition": null
    },
@@ -6123,7 +6123,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.312,
-    "time": 0.692,
+    "time": 0.633,
     "evidence": 1.0,
     "competition": null
    },
@@ -6271,7 +6271,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.25,
-    "time": 0.983,
+    "time": 0.925,
     "evidence": 1.0,
     "competition": null
    },
@@ -6425,7 +6425,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.65,
-    "time": 1.0,
+    "time": 0.992,
     "evidence": 1.0,
     "competition": null
    },
@@ -6561,7 +6561,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.738,
-    "time": 0.992,
+    "time": 0.933,
     "evidence": 1.0,
     "competition": null
    },
@@ -6708,7 +6708,7 @@
     "geo": 0.5,
     "access": 0.32,
     "effort": 0.562,
-    "time": 0.992,
+    "time": 0.933,
     "evidence": 1.0,
     "competition": null
    },
@@ -6864,7 +6864,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.25,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 1.0,
     "competition": null
    },
@@ -7006,7 +7006,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.363,
-    "time": 0.633,
+    "time": 0.575,
     "evidence": 1.0,
     "competition": null
    },
@@ -7308,7 +7308,7 @@
     "geo": 0.5,
     "access": 0.56,
     "effort": 0.25,
-    "time": 0.75,
+    "time": 0.692,
     "evidence": 1.0,
     "competition": null
    },
@@ -7443,7 +7443,7 @@
     "geo": 0.5,
     "access": 0.32,
     "effort": 0.275,
-    "time": 0.425,
+    "time": 0.367,
     "evidence": 1.0,
     "competition": null
    },
@@ -7586,7 +7586,7 @@
     "geo": 0.5,
     "access": 0.56,
     "effort": 0.287,
-    "time": 0.95,
+    "time": 0.892,
     "evidence": 1.0,
     "competition": null
    },
@@ -7852,7 +7852,7 @@
     "geo": 0.5,
     "access": 0.56,
     "effort": 0,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 0.7,
     "competition": null
    },
@@ -8068,6 +8068,14 @@
      "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
      "tier": "A",
      "date": "2026-12-07"
+    },
+    {
+     "field": "cash_max",
+     "old": 150000.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
     }
    ],
    "deadline": "2027-01-23T00:00",
@@ -8089,7 +8097,7 @@
     "geo": 0.5,
     "access": 0.56,
     "effort": 0,
-    "time": 0.608,
+    "time": 0.55,
     "evidence": 0.4,
     "competition": null
    },
@@ -8884,7 +8892,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.512,
-    "time": 0.833,
+    "time": 0.775,
     "evidence": 1.0,
     "competition": null
    },
@@ -9017,7 +9025,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.85,
-    "time": 0.942,
+    "time": 0.883,
     "evidence": 0.7,
     "competition": null
    },
@@ -9051,7 +9059,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 150000.0,
    "cash_equiv": "",
    "noncash": "",
@@ -9124,11 +9132,11 @@
     "geo": 0.5,
     "access": 0.56,
     "effort": 0.3,
-    "time": 0.975,
-    "evidence": 0.642,
+    "time": 0.917,
+    "evidence": 0.7,
     "competition": null
    },
-   "score_confidence": 0.642,
+   "score_confidence": 0.7,
    "formula_version": "s4-v1",
    "score_known": 6,
    "gate_flags": [
@@ -9158,11 +9166,11 @@
    "official_sources": [
     "https://docs.qq.com/form/page/DUktrRENKakxsbHBm"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -9213,7 +9221,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-31T00:00",
    "scores": {
     "cash": null,
@@ -9221,11 +9238,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 0.8,
-    "evidence": 0.333,
+    "time": 0.742,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -9322,7 +9339,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 1.0,
+    "time": 0.95,
     "evidence": 0.367,
     "competition": null
    },
@@ -9423,7 +9440,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 0.367,
     "competition": null
    },
@@ -9716,11 +9733,11 @@
    "official_sources": [
     "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -9771,7 +9788,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-31T00:00",
    "scores": {
     "cash": null,
@@ -9779,11 +9805,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.8,
-    "evidence": 0.333,
+    "time": 0.742,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -9981,7 +10007,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.975,
+    "time": 0.917,
     "evidence": 0.367,
     "competition": null
    },
@@ -10104,7 +10130,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.688,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 0.642,
     "competition": null
    },
@@ -10135,11 +10161,11 @@
    "official_sources": [
     "https://www.wfcmw.cn/334165/2026/11/45559397.html"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -10211,7 +10237,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-31T00:00",
    "scores": {
     "cash": null,
@@ -10219,11 +10254,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 0.8,
-    "evidence": 0.333,
+    "time": 0.742,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -10428,6 +10463,14 @@
      "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
      "tier": "A",
      "date": "2026-12-07"
+    },
+    {
+     "field": "cash_max",
+     "old": 15000.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
     }
    ],
    "deadline": "2026-12-09T00:00",
@@ -10437,7 +10480,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.983,
+    "time": 0.925,
     "evidence": 0.4,
     "competition": null
    },
@@ -10471,18 +10514,11 @@
    "status": "discovered",
    "grade": "B",
    "currency": "CNY",
-   "cash_max": 10000.0,
+   "cash_max": null,
    "cash_pool": 42000.0,
    "cash_equiv": "",
    "noncash": "",
-   "cash_structure": [
-    {
-     "tier": "最高奖（单档）",
-     "amount": 10000.0,
-     "slots": null,
-     "prob": null
-    }
-   ],
+   "cash_structure": [],
    "cash_structure_text": "腾讯设计Ardot官方活动页：UI设计与营销设计两赛道分别评选，每赛道一等奖1名¥10000、二等奖1名¥5000、三等奖2名各¥3000，两赛道合计现金¥42000；另设100000 AI积分（非现金，不折算）。优秀作品最多50名获1000 AI积分。",
    "ev_model": "missing",
    "ev": null,
@@ -10599,18 +10635,18 @@
    ],
    "deadline": "2026-12-20T23:59",
    "scores": {
-    "cash": 0.571,
+    "cash": null,
     "structure": 0.578,
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.55,
-    "time": 0.892,
-    "evidence": 0.917,
+    "time": 0.833,
+    "evidence": 0.833,
     "competition": null
    },
-   "score_confidence": 0.917,
+   "score_confidence": 0.833,
    "formula_version": "s4-v1",
-   "score_known": 7,
+   "score_known": 6,
    "prize_ev": 0.0,
    "prize_cash": 0.0,
    "prize_kind": "",
@@ -10808,7 +10844,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.85,
+    "time": 0.792,
     "evidence": 1.0,
     "competition": null
    },
@@ -10916,6 +10952,14 @@
      "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
      "tier": "A",
      "date": "2026-12-07"
+    },
+    {
+     "field": "cash_max",
+     "old": 100000.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
     }
    ],
    "deadline": "2027-01-10T00:00",
@@ -10925,7 +10969,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 0.717,
+    "time": 0.658,
     "evidence": 0.4,
     "competition": null
    },
@@ -11047,7 +11091,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.625,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 0.642,
     "competition": null
    },
@@ -11078,11 +11122,11 @@
    "official_sources": [
     "https://brewing-codes-4-0.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11133,7 +11177,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2028-03-12T00:00",
    "scores": {
     "cash": null,
@@ -11142,10 +11195,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11172,11 +11225,11 @@
    "official_sources": [
     "https://women-in-data-2026.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11227,7 +11280,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-15T00:00",
    "scores": {
     "cash": null,
@@ -11235,11 +11297,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.933,
-    "evidence": 0.333,
+    "time": 0.875,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11266,11 +11328,11 @@
    "official_sources": [
     "https://developerweek-2027-hackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11321,7 +11383,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-25T00:00",
    "scores": {
     "cash": null,
@@ -11329,11 +11400,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.592,
-    "evidence": 0.333,
+    "time": 0.533,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11360,11 +11431,11 @@
    "official_sources": [
     "https://spartahack-12.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11415,7 +11486,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-06T00:00",
    "scores": {
     "cash": null,
@@ -11423,11 +11503,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.492,
-    "evidence": 0.333,
+    "time": 0.433,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11454,11 +11534,11 @@
    "official_sources": [
     "https://bearhacks2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11509,7 +11589,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-04-23T00:00",
    "scores": {
     "cash": null,
@@ -11518,10 +11607,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11548,11 +11637,11 @@
    "official_sources": [
     "https://machineage.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11603,7 +11692,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-01T00:00",
    "scores": {
     "cash": null,
@@ -11611,11 +11709,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.792,
-    "evidence": 0.333,
+    "time": 0.733,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11642,11 +11740,11 @@
    "official_sources": [
     "https://keauhackthis-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11697,7 +11795,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-04-02T00:00",
    "scores": {
     "cash": null,
@@ -11705,11 +11812,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.033,
-    "evidence": 0.333,
+    "time": 0,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11736,11 +11843,11 @@
    "official_sources": [
     "https://checkpoint-1.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11791,7 +11898,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-08T00:00",
    "scores": {
     "cash": null,
@@ -11799,11 +11915,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.733,
-    "evidence": 0.333,
+    "time": 0.675,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11830,11 +11946,11 @@
    "official_sources": [
     "https://build4all.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11885,7 +12001,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-05T00:00",
    "scores": {
     "cash": null,
@@ -11893,11 +12018,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.958,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -11924,11 +12049,11 @@
    "official_sources": [
     "https://sc-quantathon-v4.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -11979,7 +12104,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-10-23T00:00",
    "scores": {
     "cash": null,
@@ -11988,10 +12122,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12018,11 +12152,11 @@
    "official_sources": [
     "https://ntu-beyond-binary-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12073,7 +12207,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-09T00:00",
    "scores": {
     "cash": null,
@@ -12081,11 +12224,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.467,
-    "evidence": 0.333,
+    "time": 0.408,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12203,7 +12346,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.967,
+    "time": 0.908,
     "evidence": 0.7,
     "competition": null
    },
@@ -12237,11 +12380,11 @@
    "official_sources": [
     "https://tbd-hackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12292,7 +12435,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-06T00:00",
    "scores": {
     "cash": null,
@@ -12300,11 +12452,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.492,
-    "evidence": 0.333,
+    "time": 0.433,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12331,11 +12483,11 @@
    "official_sources": [
     "https://developerweek-new-york-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12386,7 +12538,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-05-31T00:00",
    "scores": {
     "cash": null,
@@ -12395,10 +12556,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12425,11 +12586,11 @@
    "official_sources": [
     "https://basisglobalhackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12480,7 +12641,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-06T00:00",
    "scores": {
     "cash": null,
@@ -12488,11 +12658,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.492,
-    "evidence": 0.333,
+    "time": 0.433,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12519,11 +12689,11 @@
    "official_sources": [
     "https://csaic-hackaithon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12574,7 +12744,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-08T00:00",
    "scores": {
     "cash": null,
@@ -12582,11 +12761,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.733,
-    "evidence": 0.333,
+    "time": 0.675,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12704,7 +12883,7 @@
     "geo": 1.0,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.533,
+    "time": 0.475,
     "evidence": 0.7,
     "competition": null
    },
@@ -12738,11 +12917,11 @@
    "official_sources": [
     "https://eaglehacks2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12793,7 +12972,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-03-12T00:00",
    "scores": {
     "cash": null,
@@ -12801,11 +12989,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.208,
-    "evidence": 0.333,
+    "time": 0.15,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12832,11 +13020,11 @@
    "official_sources": [
     "https://civic-hacks-2027-32027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12887,7 +13075,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-20T00:00",
    "scores": {
     "cash": null,
@@ -12895,11 +13092,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.375,
-    "evidence": 0.333,
+    "time": 0.317,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -12926,11 +13123,11 @@
    "official_sources": [
     "https://scc-healthcare-hackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -12981,7 +13178,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-01T00:00",
    "scores": {
     "cash": null,
@@ -12989,11 +13195,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.792,
-    "evidence": 0.333,
+    "time": 0.733,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13020,11 +13226,11 @@
    "official_sources": [
     "https://wics-geaux-hack-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13075,7 +13281,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-03-21T00:00",
    "scores": {
     "cash": null,
@@ -13083,11 +13298,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.133,
-    "evidence": 0.333,
+    "time": 0.075,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13114,11 +13329,11 @@
    "official_sources": [
     "https://devnetwork-api-hackathon-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13169,7 +13384,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-09-03T00:00",
    "scores": {
     "cash": null,
@@ -13178,10 +13402,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13208,11 +13432,11 @@
    "official_sources": [
     "https://frontier26.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13263,7 +13487,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-04T00:00",
    "scores": {
     "cash": null,
@@ -13271,11 +13504,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.967,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13302,11 +13535,11 @@
    "official_sources": [
     "https://ovo-hack-48.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13357,7 +13590,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-18T00:00",
    "scores": {
     "cash": null,
@@ -13365,11 +13607,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.908,
-    "evidence": 0.333,
+    "time": 0.85,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13396,11 +13638,11 @@
    "official_sources": [
     "https://knightlytics.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13451,7 +13693,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-04-09T00:00",
    "scores": {
     "cash": null,
@@ -13460,10 +13711,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13490,11 +13741,11 @@
    "official_sources": [
     "https://hackstead.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13545,7 +13796,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-06T00:00",
    "scores": {
     "cash": null,
@@ -13553,11 +13813,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.95,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13584,11 +13844,11 @@
    "official_sources": [
     "https://sunnyhacks-jan-2027.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13639,7 +13899,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-25T00:00",
    "scores": {
     "cash": null,
@@ -13647,11 +13916,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.592,
-    "evidence": 0.333,
+    "time": 0.533,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13678,11 +13947,11 @@
    "official_sources": [
     "https://promptwarsxsyntaxsquad.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13733,7 +14002,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-09T00:00",
    "scores": {
     "cash": null,
@@ -13741,11 +14019,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.983,
-    "evidence": 0.333,
+    "time": 0.925,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13772,11 +14050,11 @@
    "official_sources": [
     "https://hackthefashion-global-26.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13827,7 +14105,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-08T00:00",
    "scores": {
     "cash": null,
@@ -13835,11 +14122,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.992,
-    "evidence": 0.333,
+    "time": 0.933,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13866,11 +14153,11 @@
    "official_sources": [
     "https://zyrelyx-global-ai-hackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -13921,7 +14208,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-01T00:00",
    "scores": {
     "cash": null,
@@ -13929,11 +14225,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.992,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -13960,11 +14256,11 @@
    "official_sources": [
     "https://burhacks.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14015,7 +14311,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-05T00:00",
    "scores": {
     "cash": null,
@@ -14023,11 +14328,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.5,
-    "evidence": 0.333,
+    "time": 0.442,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14054,11 +14359,11 @@
    "official_sources": [
     "https://sapiens-hackathon.devpost.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14109,7 +14414,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-05T00:00",
    "scores": {
     "cash": null,
@@ -14117,11 +14431,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.958,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14148,11 +14462,11 @@
    "official_sources": [
     "https://12.ugahacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14203,7 +14517,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-05T00:00",
    "scores": {
     "cash": null,
@@ -14211,11 +14534,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.5,
-    "evidence": 0.333,
+    "time": 0.442,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14242,11 +14565,11 @@
    "official_sources": [
     "https://2027.uottahack.ca/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14297,7 +14620,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-15T00:00",
    "scores": {
     "cash": null,
@@ -14305,11 +14637,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.675,
-    "evidence": 0.333,
+    "time": 0.617,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14336,11 +14668,11 @@
    "official_sources": [
     "https://connect.events.workday.com/aiaf"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14391,7 +14723,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-11-30T00:00",
    "scores": {
     "cash": null,
@@ -14400,10 +14741,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 1.0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14430,11 +14771,11 @@
    "official_sources": [
     "https://cuhack.it/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14485,7 +14826,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-20T00:00",
    "scores": {
     "cash": null,
@@ -14493,11 +14843,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.375,
-    "evidence": 0.333,
+    "time": 0.317,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14524,11 +14874,11 @@
    "official_sources": [
     "https://ellehacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14579,7 +14929,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-29T00:00",
    "scores": {
     "cash": null,
@@ -14587,11 +14946,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.558,
-    "evidence": 0.333,
+    "time": 0.5,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14618,11 +14977,11 @@
    "official_sources": [
     "https://hackatbrown.org/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14673,7 +15032,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-05T00:00",
    "scores": {
     "cash": null,
@@ -14681,11 +15049,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.5,
-    "evidence": 0.333,
+    "time": 0.442,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14712,11 +15080,11 @@
    "official_sources": [
     "https://hackbi.org/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14767,7 +15135,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-16T00:00",
    "scores": {
     "cash": null,
@@ -14775,11 +15152,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.667,
-    "evidence": 0.333,
+    "time": 0.608,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14806,11 +15183,11 @@
    "official_sources": [
     "https://hackbu.org/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14861,7 +15238,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-30T00:00",
    "scores": {
     "cash": null,
@@ -14869,11 +15255,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.55,
-    "evidence": 0.333,
+    "time": 0.492,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14900,11 +15286,11 @@
    "official_sources": [
     "https://hackcanada.org"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -14955,7 +15341,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-08T00:00",
    "scores": {
     "cash": null,
@@ -14963,11 +15358,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.733,
-    "evidence": 0.333,
+    "time": 0.675,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -14994,11 +15389,11 @@
    "official_sources": [
     "https://hackkstate.tech/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15049,7 +15444,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-04T00:00",
    "scores": {
     "cash": null,
@@ -15057,11 +15461,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.967,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15088,11 +15492,11 @@
    "official_sources": [
     "https://hackncstate.org/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15143,7 +15547,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-06T00:00",
    "scores": {
     "cash": null,
@@ -15151,11 +15564,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.492,
-    "evidence": 0.333,
+    "time": 0.433,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15182,11 +15595,11 @@
    "official_sources": [
     "https://hackville.io/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15237,7 +15650,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-23T00:00",
    "scores": {
     "cash": null,
@@ -15245,11 +15667,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.608,
-    "evidence": 0.333,
+    "time": 0.55,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15276,11 +15698,11 @@
    "official_sources": [
     "https://innovateherhacks.org/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15331,7 +15753,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-13T00:00",
    "scores": {
     "cash": null,
@@ -15339,11 +15770,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.433,
-    "evidence": 0.333,
+    "time": 0.375,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15370,11 +15801,11 @@
    "official_sources": [
     "http://makeuoft.ca/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15425,7 +15856,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-13T00:00",
    "scores": {
     "cash": null,
@@ -15433,11 +15873,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.433,
-    "evidence": 0.333,
+    "time": 0.375,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15464,11 +15904,11 @@
    "official_sources": [
     "https://nwhacks.io/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15519,7 +15959,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-16T00:00",
    "scores": {
     "cash": null,
@@ -15527,11 +15976,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.667,
-    "evidence": 0.333,
+    "time": 0.608,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15558,11 +16007,11 @@
    "official_sources": [
     "https://sfhacks.io"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15613,7 +16062,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-19T00:00",
    "scores": {
     "cash": null,
@@ -15621,11 +16079,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.383,
-    "evidence": 0.333,
+    "time": 0.325,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15652,11 +16110,11 @@
    "official_sources": [
     "https://techacks.tech"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15707,7 +16165,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-15T00:00",
    "scores": {
     "cash": null,
@@ -15715,11 +16182,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.675,
-    "evidence": 0.333,
+    "time": 0.617,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15746,11 +16213,11 @@
    "official_sources": [
     "https://uofthacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15801,7 +16268,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-15T00:00",
    "scores": {
     "cash": null,
@@ -15809,11 +16285,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.675,
-    "evidence": 0.333,
+    "time": 0.617,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15840,11 +16316,11 @@
    "official_sources": [
     "https://www.beachhack.in/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15895,7 +16371,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-05T00:00",
    "scores": {
     "cash": null,
@@ -15903,11 +16388,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.5,
-    "evidence": 0.333,
+    "time": 0.442,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -15934,11 +16419,11 @@
    "official_sources": [
     "https://www.deltahacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -15989,7 +16474,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-09T00:00",
    "scores": {
     "cash": null,
@@ -15997,11 +16491,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.725,
-    "evidence": 0.333,
+    "time": 0.667,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16028,11 +16522,11 @@
    "official_sources": [
     "https://www.hoyahacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16083,7 +16577,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-22T00:00",
    "scores": {
     "cash": null,
@@ -16091,11 +16594,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.617,
-    "evidence": 0.333,
+    "time": 0.558,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16122,11 +16625,11 @@
    "official_sources": [
     "https://www.qwerhacks.com/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16177,7 +16680,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-16T00:00",
    "scores": {
     "cash": null,
@@ -16185,11 +16697,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.667,
-    "evidence": 0.333,
+    "time": 0.608,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16216,11 +16728,11 @@
    "official_sources": [
     "https://www.shehacks.ca/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16271,7 +16783,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-08T00:00",
    "scores": {
     "cash": null,
@@ -16279,11 +16800,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.733,
-    "evidence": 0.333,
+    "time": 0.675,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16310,11 +16831,11 @@
    "official_sources": [
     "https://hft2026.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16365,7 +16886,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-02T00:00",
    "scores": {
     "cash": null,
@@ -16373,11 +16903,11 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.783,
-    "evidence": 0.333,
+    "time": 0.725,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16404,11 +16934,11 @@
    "official_sources": [
     "https://goa-buildathon.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16459,7 +16989,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-16T00:00",
    "scores": {
     "cash": null,
@@ -16467,11 +17006,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.667,
-    "evidence": 0.333,
+    "time": 0.608,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16498,11 +17037,11 @@
    "official_sources": [
     "https://clash-of-commits.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16553,7 +17092,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-04T00:00",
    "scores": {
     "cash": null,
@@ -16561,11 +17109,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.967,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16592,11 +17140,11 @@
    "official_sources": [
     "https://hack-nexus.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16647,7 +17195,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-30T00:00",
    "scores": {
     "cash": null,
@@ -16655,11 +17212,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.55,
-    "evidence": 0.333,
+    "time": 0.492,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16686,11 +17243,11 @@
    "official_sources": [
     "https://hacksprint-3.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16741,7 +17298,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-29T00:00",
    "scores": {
     "cash": null,
@@ -16749,11 +17315,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.558,
-    "evidence": 0.333,
+    "time": 0.5,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16780,11 +17346,11 @@
    "official_sources": [
     "https://diversion2k27.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16835,7 +17401,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-03-06T00:00",
    "scores": {
     "cash": null,
@@ -16843,11 +17418,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.258,
-    "evidence": 0.333,
+    "time": 0.2,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16874,11 +17449,11 @@
    "official_sources": [
     "https://doubleslash5.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -16929,7 +17504,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-02-27T00:00",
    "scores": {
     "cash": null,
@@ -16937,11 +17521,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.317,
-    "evidence": 0.333,
+    "time": 0.258,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -16968,11 +17552,11 @@
    "official_sources": [
     "https://chiangmai.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17023,7 +17607,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-26T00:00",
    "scores": {
     "cash": null,
@@ -17031,11 +17624,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.842,
-    "evidence": 0.333,
+    "time": 0.783,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17062,11 +17655,11 @@
    "official_sources": [
     "https://health-hackathon.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17117,7 +17710,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-28T00:00",
    "scores": {
     "cash": null,
@@ -17125,11 +17727,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.567,
-    "evidence": 0.333,
+    "time": 0.508,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17156,11 +17758,11 @@
    "official_sources": [
     "https://innerve-11.devfolio.co/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17211,7 +17813,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-01-29T00:00",
    "scores": {
     "cash": null,
@@ -17219,11 +17830,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.558,
-    "evidence": 0.333,
+    "time": 0.5,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17250,11 +17861,11 @@
    "official_sources": [
     "https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17305,7 +17916,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-09-01T00:00",
    "scores": {
     "cash": null,
@@ -17314,10 +17934,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17344,11 +17964,11 @@
    "official_sources": [
     "https://www.energydatahackdays.ch/event"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17399,7 +18019,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-05-20T00:00",
    "scores": {
     "cash": null,
@@ -17408,10 +18037,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17438,11 +18067,11 @@
    "official_sources": [
     "https://luma.com/8dqvsr1o"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17493,7 +18122,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-18T00:00",
    "scores": {
     "cash": null,
@@ -17501,11 +18139,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.908,
-    "evidence": 0.333,
+    "time": 0.85,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17532,11 +18170,11 @@
    "official_sources": [
     "https://luma.com/finch-yeg0"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17587,7 +18225,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-18T00:00",
    "scores": {
     "cash": null,
@@ -17595,11 +18242,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.908,
-    "evidence": 0.333,
+    "time": 0.85,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17626,11 +18273,11 @@
    "official_sources": [
     "https://luma.com/b4qr61m0"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17681,7 +18328,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-18T00:00",
    "scores": {
     "cash": null,
@@ -17689,11 +18345,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.908,
-    "evidence": 0.333,
+    "time": 0.85,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17720,11 +18376,11 @@
    "official_sources": [
     "https://luma.com/MBsummit-safedep"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17775,7 +18431,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-12T00:00",
    "scores": {
     "cash": null,
@@ -17783,11 +18448,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.958,
-    "evidence": 0.333,
+    "time": 0.9,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17814,11 +18479,11 @@
    "official_sources": [
     "https://luma.com/claude-xmxw"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17869,7 +18534,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-11T00:00",
    "scores": {
     "cash": null,
@@ -17877,11 +18551,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.967,
-    "evidence": 0.333,
+    "time": 0.908,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -17908,11 +18582,11 @@
    "official_sources": [
     "https://luma.com/builde-8rnz"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -17963,7 +18637,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-02T00:00",
    "scores": {
     "cash": null,
@@ -17971,11 +18654,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.983,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18002,11 +18685,11 @@
    "official_sources": [
     "https://www.energydatahackdays.ch/"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -18057,7 +18740,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2027-05-20T00:00",
    "scores": {
     "cash": null,
@@ -18066,10 +18758,10 @@
     "access": 1.0,
     "effort": 0.75,
     "time": 0,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18096,11 +18788,11 @@
    "official_sources": [
     "https://luma.com/01zryyce"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -18151,7 +18843,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-05T00:00",
    "scores": {
     "cash": null,
@@ -18159,11 +18860,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.958,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18190,11 +18891,11 @@
    "official_sources": [
     "https://luma.com/softr-mnkh"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -18245,7 +18946,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-01T00:00",
    "scores": {
     "cash": null,
@@ -18253,11 +18963,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.992,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18284,11 +18994,11 @@
    "official_sources": [
     "https://luma.com/6eyjp9ad"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -18339,7 +19049,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-02T00:00",
    "scores": {
     "cash": null,
@@ -18347,11 +19066,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.333,
+    "time": 0.983,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18378,11 +19097,11 @@
    "official_sources": [
     "https://luma.com/sf-2pgv"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -18433,7 +19152,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-11T00:00",
    "scores": {
     "cash": null,
@@ -18441,11 +19169,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.967,
-    "evidence": 0.333,
+    "time": 0.908,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -18584,7 +19312,7 @@
     "geo": 0.7,
     "access": 1.0,
     "effort": 0.3,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 1.0,
     "competition": null
    },
@@ -18929,7 +19657,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.9,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 1.0,
     "competition": null
    },
@@ -19067,7 +19795,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.625,
-    "time": 1.0,
+    "time": 0.95,
     "evidence": 0.7,
     "competition": null
    },
@@ -19221,7 +19949,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.4,
-    "time": 1.0,
+    "time": 0.992,
     "evidence": 0.7,
     "competition": null
    },
@@ -19364,7 +20092,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.25,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.7,
     "competition": null
    },
@@ -19486,7 +20214,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.4,
-    "time": 1.0,
+    "time": 0.95,
     "evidence": 0.7,
     "competition": null
    },
@@ -19517,11 +20245,11 @@
    "official_sources": [
     "https://challenge.datacastle.cn/v3/cmptlist.html?id=488"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [
@@ -19593,7 +20321,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-14T00:00",
    "scores": {
     "cash": null,
@@ -19601,11 +20338,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0,
-    "time": 0.942,
-    "evidence": 0.333,
+    "time": 0.883,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -19743,7 +20480,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -19811,10 +20548,10 @@
     "access": 1.0,
     "effort": 0.963,
     "time": 0.7,
-    "evidence": 0.467,
+    "evidence": 0.525,
     "competition": null
    },
-   "score_confidence": 0.467,
+   "score_confidence": 0.525,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -20033,7 +20770,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.25,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 1.0,
     "competition": null
    },
@@ -20147,7 +20884,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.25,
-    "time": 0.717,
+    "time": 0.658,
     "evidence": 0.642,
     "competition": null
    },
@@ -20283,7 +21020,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.55,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.917,
     "competition": null
    },
@@ -20398,7 +21135,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.25,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.642,
     "competition": null
    },
@@ -20429,11 +21166,11 @@
    "official_sources": [
     "https://competition.gitcode.com/competition?id=e883db828f3193e5f957d43b993591a0"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -20484,7 +21221,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-15T00:00",
    "scores": {
     "cash": null,
@@ -20492,11 +21238,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0,
-    "time": 0.933,
-    "evidence": 0.3,
+    "time": 0.875,
+    "evidence": 0.333,
     "competition": null
    },
-   "score_confidence": 0.3,
+   "score_confidence": 0.333,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -20638,11 +21384,11 @@
    "official_sources": [
     "https://competition.gitcode.com/competition/2123350498095194114/intro"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -20693,7 +21439,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-05T00:00",
    "scores": {
     "cash": null,
@@ -20701,11 +21456,11 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.25,
-    "time": 1.0,
-    "evidence": 0.3,
+    "time": 0.958,
+    "evidence": 0.333,
     "competition": null
    },
-   "score_confidence": 0.3,
+   "score_confidence": 0.333,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -20910,7 +21665,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 1.0,
+    "time": 0.95,
     "evidence": 0.367,
     "competition": null
    },
@@ -20941,11 +21696,11 @@
    "official_sources": [
     "https://www.zhihu.com"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -20989,7 +21744,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "",
    "scores": {
     "cash": null,
@@ -20998,10 +21762,10 @@
     "access": 1.0,
     "effort": 0.5,
     "time": 0.7,
-    "evidence": 0.3,
+    "evidence": 0.333,
     "competition": null
    },
-   "score_confidence": 0.3,
+   "score_confidence": 0.333,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21031,7 +21795,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -21091,11 +21855,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.25,
-    "time": 1.0,
-    "evidence": 0.525,
+    "time": 0.975,
+    "evidence": 0.583,
     "competition": null
    },
-   "score_confidence": 0.525,
+   "score_confidence": 0.583,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21125,7 +21889,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -21199,11 +21963,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.25,
-    "time": 0.825,
-    "evidence": 0.833,
+    "time": 0.767,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21333,7 +22097,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.5,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 0.7,
     "competition": null
    },
@@ -21479,11 +22243,11 @@
    "official_sources": [
     "https://reconnectchina.org/items/6af926470f3229f45af8f384/notice-of-the-science-and-technology-and-industry-promotion-bureau-of-beijing-economic-technological"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -21534,7 +22298,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-11T00:00",
    "scores": {
     "cash": null,
@@ -21543,10 +22316,10 @@
     "access": 1.0,
     "effort": 0.625,
     "time": 0.7,
-    "evidence": 0.333,
+    "evidence": 0.367,
     "competition": null
    },
-   "score_confidence": 0.333,
+   "score_confidence": 0.367,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21661,6 +22434,14 @@
      "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
      "tier": "A",
      "date": "2026-12-07"
+    },
+    {
+     "field": "cash_max",
+     "old": 1000000.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
     }
    ],
    "deadline": "",
@@ -21704,7 +22485,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -21765,10 +22546,10 @@
     "access": 1.0,
     "effort": 0.375,
     "time": 0.7,
-    "evidence": 0.525,
+    "evidence": 0.583,
     "competition": null
    },
-   "score_confidence": 0.525,
+   "score_confidence": 0.583,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21798,7 +22579,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -21872,11 +22653,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.625,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.983,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -21987,7 +22768,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.625,
-    "time": 0.908,
+    "time": 0.85,
     "evidence": 1.0,
     "competition": null
    },
@@ -22021,7 +22802,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -22081,11 +22862,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.625,
-    "time": 0.95,
-    "evidence": 0.833,
+    "time": 0.892,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -22337,7 +23118,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 0.7,
     "competition": null
    },
@@ -22462,7 +23243,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.95,
+    "time": 0.892,
     "evidence": 1.0,
     "competition": null
    },
@@ -22496,11 +23277,11 @@
    "official_sources": [
     "https://zindi.world/competitions"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "USD",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -22558,7 +23339,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-13T00:00",
    "scores": {
     "cash": null,
@@ -22566,11 +23356,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.95,
-    "evidence": 0.3,
+    "time": 0.892,
+    "evidence": 0.333,
     "competition": null
    },
-   "score_confidence": 0.3,
+   "score_confidence": 0.333,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -22677,7 +23467,7 @@
     "geo": 1.0,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.533,
+    "time": 0.475,
     "evidence": 0.7,
     "competition": null
    },
@@ -22829,11 +23619,11 @@
    "official_sources": [
     "https://dorahacks.io/hackathon/2349"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "USD",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -22891,7 +23681,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-11-30T09:59",
    "scores": {
     "cash": null,
@@ -22900,10 +23699,10 @@
     "access": 0.66,
     "effort": 0.75,
     "time": 1.0,
-    "evidence": 0.3,
+    "evidence": 0.333,
     "competition": null
    },
-   "score_confidence": 0.3,
+   "score_confidence": 0.333,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -23174,7 +23973,7 @@
     "geo": 1.0,
     "access": 1.0,
     "effort": 0.5,
-    "time": 0.608,
+    "time": 0.55,
     "evidence": 1.0,
     "competition": null
    },
@@ -23309,7 +24108,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.85,
-    "time": 0.975,
+    "time": 0.917,
     "evidence": 1.0,
     "competition": null
    },
@@ -23553,7 +24352,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.8,
-    "time": 0.717,
+    "time": 0.658,
     "evidence": 0.7,
     "competition": null
    },
@@ -23797,7 +24596,7 @@
     "geo": 0.4,
     "access": 1.0,
     "effort": 0.25,
-    "time": 0.8,
+    "time": 0.742,
     "evidence": 1.0,
     "competition": null
    },
@@ -23831,7 +24630,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -23906,10 +24705,10 @@
     "access": 1.0,
     "effort": 0.625,
     "time": 1.0,
-    "evidence": 0.583,
+    "evidence": 0.642,
     "competition": null
    },
-   "score_confidence": 0.583,
+   "score_confidence": 0.642,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -23939,7 +24738,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24028,10 +24827,10 @@
     "access": 0.66,
     "effort": 0.25,
     "time": 1.0,
-    "evidence": 0.583,
+    "evidence": 0.642,
     "competition": null
    },
-   "score_confidence": 0.583,
+   "score_confidence": 0.642,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -24159,7 +24958,7 @@
     "geo": 1.0,
     "access": 0.66,
     "effort": 0.5,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 1.0,
     "competition": null
    },
@@ -24196,7 +24995,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "INR",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24271,10 +25070,10 @@
     "access": 0.66,
     "effort": 0.5,
     "time": 1.0,
-    "evidence": 0.583,
+    "evidence": 0.642,
     "competition": null
    },
-   "score_confidence": 0.583,
+   "score_confidence": 0.642,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -24395,7 +25194,7 @@
     "geo": 1.0,
     "access": 0.66,
     "effort": 0.688,
-    "time": 1.0,
+    "time": 0.983,
     "evidence": 0.7,
     "competition": null
    },
@@ -24432,7 +25231,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24507,10 +25306,10 @@
     "access": 1.0,
     "effort": 0,
     "time": 0.7,
-    "evidence": 0.642,
+    "evidence": 0.7,
     "competition": null
    },
-   "score_confidence": 0.642,
+   "score_confidence": 0.7,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -24537,11 +25336,11 @@
    "official_sources": [
     "https://www.zjyc.edu.cn/info/1028/22847.htm"
    ],
-   "status": "discovered",
+   "status": "pending",
    "grade": "N",
    "currency": "CNY",
    "cash_max": null,
-   "cash_pool": 0.0,
+   "cash_pool": null,
    "cash_equiv": "",
    "noncash": "",
    "cash_structure": [],
@@ -24620,7 +25419,16 @@
      "checked_at": "2026-11-30"
     }
    ],
-   "corrections": [],
+   "corrections": [
+    {
+     "field": "cash_max",
+     "old": 0.0,
+     "new": null,
+     "basis": "发布门禁：C 级证据不得设置 cash_max；回官网核实后升级",
+     "tier": "A",
+     "date": "2026-12-07"
+    }
+   ],
    "deadline": "2026-12-27T00:00",
    "scores": {
     "cash": null,
@@ -24628,11 +25436,11 @@
     "geo": 0.4,
     "access": 0.66,
     "effort": 0.625,
-    "time": 0.833,
-    "evidence": 0.367,
+    "time": 0.775,
+    "evidence": 0.4,
     "competition": null
    },
-   "score_confidence": 0.367,
+   "score_confidence": 0.4,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -24665,7 +25473,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24740,10 +25548,10 @@
     "access": 0.66,
     "effort": 0.75,
     "time": 0.7,
-    "evidence": 0.467,
+    "evidence": 0.525,
     "competition": null
    },
-   "score_confidence": 0.467,
+   "score_confidence": 0.525,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -24776,7 +25584,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24851,10 +25659,10 @@
     "access": 0.66,
     "effort": 0.75,
     "time": 0.7,
-    "evidence": 0.467,
+    "evidence": 0.525,
     "competition": null
    },
-   "score_confidence": 0.467,
+   "score_confidence": 0.525,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -24887,7 +25695,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -24962,10 +25770,10 @@
     "access": 0.66,
     "effort": 0.812,
     "time": 0.7,
-    "evidence": 0.467,
+    "evidence": 0.525,
     "competition": null
    },
-   "score_confidence": 0.467,
+   "score_confidence": 0.525,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -25093,7 +25901,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 1.0,
+    "time": 0.95,
     "evidence": 0.7,
     "competition": null
    },
@@ -25218,7 +26026,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 0.733,
+    "time": 0.675,
     "evidence": 0.7,
     "competition": null
    },
@@ -25343,7 +26151,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 0.792,
+    "time": 0.733,
     "evidence": 0.7,
     "competition": null
    },
@@ -25468,7 +26276,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 0.925,
+    "time": 0.867,
     "evidence": 0.7,
     "competition": null
    },
@@ -25593,7 +26401,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 1.0,
+    "time": 0.983,
     "evidence": 0.7,
     "competition": null
    },
@@ -25718,7 +26526,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.7,
     "competition": null
    },
@@ -25836,7 +26644,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.95,
-    "time": 1.0,
+    "time": 0.975,
     "evidence": 0.7,
     "competition": null
    },
@@ -25958,7 +26766,7 @@
     "geo": 1.0,
     "access": 0.66,
     "effort": 0.95,
-    "time": 0.667,
+    "time": 0.608,
     "evidence": 0.7,
     "competition": null
    },
@@ -26076,7 +26884,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 1.0,
+    "time": 0.942,
     "evidence": 0.7,
     "competition": null
    },
@@ -26194,7 +27002,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.95,
-    "time": 0.825,
+    "time": 0.767,
     "evidence": 0.7,
     "competition": null
    },
@@ -26309,7 +27117,7 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.95,
-    "time": 0.933,
+    "time": 0.875,
     "evidence": 0.7,
     "competition": null
    },
@@ -26566,7 +27374,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.75,
-    "time": 0.967,
+    "time": 0.908,
     "evidence": 0.7,
     "competition": null
    },
@@ -26688,7 +27496,7 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.95,
-    "time": 0.95,
+    "time": 0.892,
     "evidence": 0.7,
     "competition": null
    },
@@ -26722,7 +27530,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -26796,11 +27604,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.975,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -26833,7 +27641,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -26907,11 +27715,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.95,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -26944,7 +27752,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27018,11 +27826,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.95,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27055,7 +27863,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27129,11 +27937,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.95,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27166,7 +27974,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27240,11 +28048,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 1.0,
-    "evidence": 0.833,
+    "time": 0.95,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27277,7 +28085,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27351,11 +28159,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.95,
-    "evidence": 0.833,
+    "time": 0.892,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27388,7 +28196,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27462,11 +28270,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.95,
-    "evidence": 0.833,
+    "time": 0.892,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27499,7 +28307,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27573,11 +28381,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.958,
-    "evidence": 0.833,
+    "time": 0.9,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27610,7 +28418,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27684,11 +28492,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.9,
-    "evidence": 0.833,
+    "time": 0.842,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27721,7 +28529,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27795,11 +28603,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.892,
-    "evidence": 0.833,
+    "time": 0.833,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27832,7 +28640,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -27906,11 +28714,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.892,
-    "evidence": 0.833,
+    "time": 0.833,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -27943,7 +28751,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28017,11 +28825,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.825,
-    "evidence": 0.833,
+    "time": 0.767,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28054,7 +28862,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28128,11 +28936,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.825,
-    "evidence": 0.833,
+    "time": 0.767,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28165,7 +28973,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28239,11 +29047,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.817,
-    "evidence": 0.833,
+    "time": 0.758,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28284,7 +29092,7 @@
    "cash_structure_text": "CTFtime prizes：Sponsors:::::\r\n\r\nInfrastructure: Google Cloud • AlexHost • ntop • Simafri • SmartNet Group • Cloudzy • ColombiaHosting • Kilawatt Cloud • MicroDC.ai • PipeOps • Unihost • VMHeaven\r\n\r\nDiamond: Microsoft • INE • Replit • The XSS Rat • Mile2 • n8n • Agentboxd • Dahono • Netra Runtime • XYZ Registry • Sigreturn Labs • Hack The Box • OffSec • PortSwigger\r\n\r\nGold: Antisyphon Training • SEKTOR7 Institute • Exegol • Netlas • Vulners • CTI Academy • ThinkCyber Group • O-Range Cybersecurity • Crypto Forensic Technology • Xploit Academy • RxCloud CyberLab • GiveMyCertificate • White Knight Labs • Arsenal Recon • Wingware • HackTheKnowledge • Campfire Security • Hopper Disassembler • VisioForge • PlayCISO • CTFROOM • Whitespots • CertLabz • Maximo AI • BlackPerl DFIR • CertiGhost Academy • Ilaria • InfoSec4TC • Amnezia VPN • Caido • CINPAA • GASQ • GetBlock • Hanzo AI • ILFAL • Mindtech Alliance • OpenDefenders Technologies • Ping Identity • Top Billing • CertiProf • CyberSecure Academy / HackMeFirst • CYRIN • CySec Academy • EC-Council • EEVSEC CyberRange • EXIN • HackFury • Hackinetix Academy • Hex-Rays • inference.sh • Marblism • MeasureUp • Retell AI • Sixpon Akademi • SWL Global Cyber Security Academy • The Rezon • TheXero • WhoisXML API • Grafana Labs\r\n\r\nSilver: Altered Security • HackerDNA • CyberHELP Asia • CyberHX • Aklera • BlueTeam Academy • Scrimba • Paraben • 010 Editor • Qualflare • Vorant • Jsmon Security • XHack AI • IteraCompute • OpenOSINT • ROCK KOREA • NakodaX • BlockReq • TrustStack Academy • Redproof • Erkab Skills • MyCyberWay • VoxiHost • CoralBricks • Veltrix IT Solutions • Netanix Lab • CertiGRC • Uptimely • GuardianX • KS DB Merge Tools • Academia de Ciberseguridad México • Advanced Installer • Banana Pi • Belkasoft • Blockchain Council • Browserbase • DFRobot • EasyEDA / JLCPCB • Evolution5 • LetsBot • Penetrify • Software Verify • TraceBash • True Masters • Hackviser • Pioneers • Rapid Risk Radar • CyberMindSpace • Cyberwave.network • CYBRIXEN • DBeaver • Defcraft LLC • Dursikshya • Entrim • EVRIZ • HackHalt • HCL Studio • INCRIS • Krafo Systems • Lampyre / SNTT • PDFluent • ReyanLabs • Sec-Llama • SYLink Technologie • Toolartisan • Trinity Technology • TrusterLabs • Wiro AI • Dodo Payments\r\n\r\nMedia Partner: Team Cymru\r\n\r\nCommunity & Technical Partners: Airintha • DS Tech Namibia • Kebra • SecurityBoat • CyberDune • CraftedSignal • MCS Cyber Academy • Praksha • Covert Security • PCYBOX • Rechazo AI • Flaem / VulCode • Cyber Security Agency of Singapore • Cyber Threat Intelligence LATAM • Instituto Superior de Inteligencia • ITSA Rwanda • Nazli Tech School • NCSE Network • UNbreakable Romania • Zulfah Academy • XSec Solutions",
    "ev_model": "missing",
    "ev": null,
-   "ev_basis": "未登记现金结构",
+   "ev_basis": "无可用现金结构/概率",
    "unit_price": null,
    "units": null,
    "accept_prob": null,
@@ -28380,7 +29188,20 @@
      "date": "2026-12-07"
     }
    ],
-   "deadline": "2026-12-31T12:00"
+   "deadline": "2026-12-31T12:00",
+   "scores": {
+    "cash": null,
+    "structure": null,
+    "geo": 0.5,
+    "access": 0.66,
+    "effort": 0.75,
+    "time": 0.742,
+    "evidence": 0.917,
+    "competition": null
+   },
+   "score_confidence": 0.917,
+   "formula_version": "s4-v1",
+   "score_known": 5
   },
   {
    "id": 268,
@@ -28396,7 +29217,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28470,11 +29291,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.775,
-    "evidence": 0.833,
+    "time": 0.717,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28507,7 +29328,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28581,11 +29402,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.708,
-    "evidence": 0.833,
+    "time": 0.65,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28618,7 +29439,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28692,11 +29513,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.358,
-    "evidence": 0.833,
+    "time": 0.3,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28729,7 +29550,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28803,11 +29624,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.192,
-    "evidence": 0.833,
+    "time": 0.133,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28840,7 +29661,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -28914,11 +29735,11 @@
     "geo": 0.5,
     "access": 0.66,
     "effort": 0.75,
-    "time": 0.142,
-    "evidence": 0.833,
+    "time": 0.083,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -28951,7 +29772,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "USD",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -29026,10 +29847,10 @@
     "access": 0.66,
     "effort": 0.75,
     "time": 1.0,
-    "evidence": 0.833,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "gate_flags": [
@@ -29062,7 +29883,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -29129,11 +29950,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.65,
-    "time": 0.967,
-    "evidence": 0.833,
+    "time": 0.908,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -29163,7 +29984,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -29230,11 +30051,11 @@
     "geo": 0.5,
     "access": 1.0,
     "effort": 0.65,
-    "time": 0.933,
-    "evidence": 0.833,
+    "time": 0.875,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -29264,7 +30085,7 @@
    "status": "verified",
    "grade": "N",
    "currency": "CNY",
-   "cash_max": null,
+   "cash_max": 0.0,
    "cash_pool": 0.0,
    "cash_equiv": "",
    "noncash": "",
@@ -29332,10 +30153,10 @@
     "access": 1.0,
     "effort": 0.65,
     "time": 1.0,
-    "evidence": 0.833,
+    "evidence": 0.917,
     "competition": null
    },
-   "score_confidence": 0.833,
+   "score_confidence": 0.917,
    "formula_version": "s4-v1",
    "score_known": 5,
    "prize_ev": 0.0,
@@ -38847,6 +39668,178 @@
    "score_confidence": 1.0,
    "formula_version": "s4-v1",
    "score_known": 6
+  },
+  {
+   "id": 499,
+   "name": "2026游点灵全国AI游戏创作大赛（腾讯）",
+   "organizer": "深圳市南山区人民政府 / 腾讯公司",
+   "kind": "race",
+   "grade": "A",
+   "evidence": "A",
+   "status": "verified",
+   "cash_max": 50000,
+   "currency": "CNY",
+   "cash_pool": 1000000,
+   "cash_structure": [
+    {
+     "tier": "主题金奖",
+     "amount": 50000,
+     "slots": 10,
+     "prob": null
+    },
+    {
+     "tier": "主题银奖",
+     "amount": 20000,
+     "slots": 10,
+     "prob": null
+    },
+    {
+     "tier": "主题铜奖",
+     "amount": 10000,
+     "slots": 10,
+     "prob": null
+    },
+    {
+     "tier": "全民参与奖",
+     "amount": 1000,
+     "slots": 100,
+     "prob": null
+    }
+   ],
+   "winner_slots": 190,
+   "participants": null,
+   "hours": 8,
+   "deadline_registration": "2026-12-08T17:00",
+   "deadline_submission": "2026-12-08T17:00",
+   "deadline": "2026-12-08T17:00",
+   "deadline_note": "报名/激活码发放截至 12-08 17:00；作品提交可到 12-08 24:00",
+   "perennial": false,
+   "url": "https://awards.craft.qq.com/",
+   "url_status": "official_detail",
+   "eligibility": "不限；个人/团队均可；用游点灵创作，至少 10 分钟有效玩法；作品未在其他赛事获奖或公开发表",
+   "notes": "腾讯+南山区政府；总奖池100万；十大主题奖80万（金5万/银2万/铜1万×10）+全民参与奖10万（100个×1000，先到先得）+传播奖10万；报名后分批发激活码；12-08 17:00 截止。",
+   "facts": [
+    {
+     "field": "deadline",
+     "value": "2026-12-08 17:00 报名/激活码截止；12-08 24:00 作品提交",
+     "tier": "A",
+     "source": "https://awards.craft.qq.com/",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "prize",
+     "value": "总奖池100万；主题金奖5万×10；全民参与奖100个×1000；传播奖10万",
+     "tier": "A",
+     "source": "https://awards.craft.qq.com/",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "eligibility",
+     "value": "不限；个人/团队；10分钟有效玩法；原创未公开获奖",
+     "tier": "A",
+     "source": "https://awards.craft.qq.com/",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "missing": [],
+   "ev": null,
+   "ev_model": "missing",
+   "scores": {
+    "cash": 0.671,
+    "structure": 1.0,
+    "geo": 0.5,
+    "access": 1.0,
+    "effort": 0.9,
+    "time": 0.933,
+    "evidence": 0.917,
+    "competition": null
+   },
+   "score_confidence": 0.917,
+   "formula_version": "s4-v1",
+   "score_known": 7
+  },
+  {
+   "id": 500,
+   "name": "炫舞节2026 · 小红书10万现金创作大赛（QQ炫舞/腾讯）",
+   "organizer": "腾讯 QQ炫舞",
+   "kind": "creator",
+   "grade": "C",
+   "evidence": "A",
+   "status": "verified",
+   "cash_max": 500,
+   "currency": "CNY",
+   "cash_pool": 100000,
+   "cash_structure": [
+    {
+     "tier": "小红书点赞瓜分",
+     "amount": 500,
+     "slots": null,
+     "prob": null
+    },
+    {
+     "tier": "小红书互动瓜分",
+     "amount": 500,
+     "slots": null,
+     "prob": null
+    },
+    {
+     "tier": "抖音投稿瓜分",
+     "amount": 500,
+     "slots": null,
+     "prob": null
+    }
+   ],
+   "winner_slots": null,
+   "participants": null,
+   "hours": 3,
+   "deadline_registration": "2026-12-20",
+   "deadline_submission": "2026-12-20",
+   "deadline": "2026-12-20",
+   "deadline_note": "小红书专区 11-03—12-20；抖音第二期 11-12—12-15",
+   "perennial": false,
+   "url": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+   "url_status": "official_detail",
+   "eligibility": "小红书/抖音创作者；发布笔记带指定话题；小红书单条点赞≥20 或互动≥50；视频≥6秒，图文≥2张",
+   "notes": "大厂低门槛现金：小红书赛道总池10万，投稿即可参与瓜分；点赞/互动达标按有效投稿均分，单期最高约500元；抖音赛道另10万（第二期到12-15）。",
+   "facts": [
+    {
+     "field": "deadline",
+     "value": "小红书 2026-11-03—12-20；抖音第二期 11-12—12-15",
+     "tier": "A",
+     "source": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "prize",
+     "value": "小红书10万现金（点赞/互动瓜分）；抖音10万；单期最高约500",
+     "tier": "A",
+     "source": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+     "checked_at": "2026-12-07"
+    },
+    {
+     "field": "eligibility",
+     "value": "小红书/抖音创作者；话题+点赞≥20/互动≥50；视频≥6秒或图文≥2张",
+     "tier": "A",
+     "source": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "missing": [],
+   "ev": null,
+   "ev_model": "missing",
+   "scores": {
+    "cash": 0.386,
+    "structure": 0.5,
+    "geo": 0.5,
+    "access": 1.0,
+    "effort": 0.963,
+    "time": 0.833,
+    "evidence": 0.917,
+    "competition": null
+   },
+   "score_confidence": 0.917,
+   "formula_version": "s4-v1",
+   "score_known": 7
   }
  ],
  "version": 5,

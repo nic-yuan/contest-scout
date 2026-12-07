@@ -5493,6 +5493,104 @@
       "last_yield": 0,
       "enabled": false,
       "notes": "ok: 已更名为 Starfield Labs（starfieldlabs.ai），首页明确 No hackathon is open right now，0 条｜dead：停用待观察"
+    },
+    {
+      "id": "tencent-craft",
+      "name": "腾讯游点灵（AI 游戏创作大赛）",
+      "url": "https://awards.craft.qq.com/",
+      "type": "bigtech",
+      "kinds": [
+        "race",
+        "creator"
+      ],
+      "tier": "A",
+      "access_method": "html",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 7,
+      "weight": 0.65,
+      "expected_yield": "high",
+      "last_yield": 1,
+      "enabled": true,
+      "notes": "2026游点灵全国AI游戏创作大赛：1M奖池、190名额、前100名参与奖；12-08 17:00 截止"
+    },
+    {
+      "id": "tencent-x5",
+      "name": "QQ炫舞官方活动（小红书/抖音现金创作）",
+      "url": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+      "type": "bigtech",
+      "kinds": [
+        "creator"
+      ],
+      "tier": "A",
+      "access_method": "html",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 7,
+      "weight": 0.55,
+      "expected_yield": "mid",
+      "last_yield": 1,
+      "enabled": true,
+      "notes": "炫舞节2026：小红书10万现金创作，投稿/点赞瓜分；11-03—12-20"
+    },
+    {
+      "id": "tencent-gameinstitute",
+      "name": "腾讯游戏创作大赛（官方）",
+      "url": "https://gameinstitute.qq.com/awards2026",
+      "type": "bigtech",
+      "kinds": [
+        "race"
+      ],
+      "tier": "A",
+      "access_method": "html",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 14,
+      "weight": 0.55,
+      "expected_yield": "mid",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "2026腾讯游戏创作大赛：401.1万现金；主赛区征集 4.18—9.15（已结束）；下届关注"
+    },
+    {
+      "id": "qianwen-ai",
+      "name": "千问 AI 创造大赛（官方/活动）",
+      "url": "https://www.qianwen.com/",
+      "type": "bigtech",
+      "kinds": [
+        "creator",
+        "race"
+      ],
+      "tier": "B",
+      "access_method": "html",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 7,
+      "weight": 0.45,
+      "expected_yield": "mid",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "千问 AI 创造大赛 AIGC/小应用；12-15 截止；18.5万/155名额（待官网复核）"
+    },
+    {
+      "id": "trae-ai",
+      "name": "TRAE AI 全国大学生创造力大赛（字节/豆包）",
+      "url": "https://www.trae.cn/ai-creativity",
+      "type": "bigtech",
+      "kinds": [
+        "race",
+        "creator"
+      ],
+      "tier": "A",
+      "access_method": "html",
+      "endpoint": "",
+      "parser": "",
+      "cadence_days": 14,
+      "weight": 0.4,
+      "expected_yield": "low",
+      "last_yield": 0,
+      "enabled": true,
+      "notes": "TRAE AI 全国大学生创造力大赛：20万；学生导向，12-25 截止；个人用户资格待核"
     }
   ]
 }

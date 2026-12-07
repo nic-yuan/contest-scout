@@ -3744,6 +3744,74 @@
       "last_checked": null,
       "found_last": 0,
       "note": "aigc-opportunity-radar 源；作品主体为影像，打 media 标签"
+    },
+    {
+      "id": "tencent-craft",
+      "name": "腾讯游点灵（AI 游戏创作大赛）",
+      "kinds": [
+        "race",
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://awards.craft.qq.com/",
+      "cadence_days": 7,
+      "last_checked": "2026-12-07",
+      "found_last": 1,
+      "note": "scanned｜官方页核实"
+    },
+    {
+      "id": "tencent-x5",
+      "name": "QQ炫舞官方活动（小红书/抖音现金创作）",
+      "kinds": [
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://x5.qq.com/webplat/info/news_version3/146/35241/35242/35256/m20407/202611/992891.shtml",
+      "cadence_days": 7,
+      "last_checked": "2026-12-07",
+      "found_last": 1,
+      "note": "scanned｜官方页核实"
+    },
+    {
+      "id": "tencent-gameinstitute",
+      "name": "腾讯游戏创作大赛（官方）",
+      "kinds": [
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://gameinstitute.qq.com/awards2026",
+      "cadence_days": 14,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "scanned｜官方页核实"
+    },
+    {
+      "id": "qianwen-ai",
+      "name": "千问 AI 创造大赛（官方/活动）",
+      "kinds": [
+        "creator",
+        "race"
+      ],
+      "type": "bigtech",
+      "url": "https://www.qianwen.com/",
+      "cadence_days": 7,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "scanned｜官方页核实"
+    },
+    {
+      "id": "trae-ai",
+      "name": "TRAE AI 全国大学生创造力大赛（字节/豆包）",
+      "kinds": [
+        "race",
+        "creator"
+      ],
+      "type": "bigtech",
+      "url": "https://www.trae.cn/ai-creativity",
+      "cadence_days": 14,
+      "last_checked": "2026-12-07",
+      "found_last": 0,
+      "note": "scanned｜官方页核实"
     }
   ]
 }

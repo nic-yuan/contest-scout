@@ -9,7 +9,7 @@ license: 个人自用；可自由修改
 ## 只解决三个问题
 
 1. **范围不清** → ① 范围卡 `data/scope.json`：地区/线上、资格、四种形态、时间窗、现金口径、工时预算、来源层。范围卡决定"扫什么、收什么"，不决定"哪个值得做"。
-2. **怕漏** → ② 覆盖台账 `data/coverage.json`（94 源，按形态分账）+ 检索式生成器：首次 `--plan full`，之后 `--plan incremental` 只列超期源；某类整类未扫时报告强制警告。
+2. **怕漏** → ② 覆盖台账 `data/coverage.json`（282 源，按形态分账；数字由脚本生成）+ 检索式生成器：首次 `--plan full`，之后 `--plan incremental` 只列超期源；某类整类未扫时报告强制警告。
 3. **分级不对** → ③ 偏好筛选：纯现金进主榜；档位 S/A/B/C/N 定级；期望现金按三种模型算；门槛折算成本；再给一张「今天能开始」短名单。
 
 ---
@@ -29,7 +29,7 @@ license: 个人自用；可自由修改
 | R9 | **改口留痕**：推翻旧值用 `--correct` 追加记录，不覆盖、不静默改。 | 反复改口 |
 | R10 | **聚合站只是线索层**：`competehub`/`赛氪`/`创赛网`/`V2EX汇总` 等为 C 级，必须回官方页才可升级为 A/B。 | 把聚合站的错译、过期日期当事实 |
 | R11 | **不替用户下结论**：不写「建议放弃」，只给门槛、成本、风险；是否放弃由用户决定。 | 越权 |
-| R12 | **正文一屏（约 80 行）**，明细折叠；每条排前面的必须给一句排序理由。 | 简报没人读 |
+| R12 | **正文一屏（≤60 行）**，明细折叠；每条排前面的必须给一句排序理由。 | 简报没人读 |
 
 ---
 
@@ -187,8 +187,19 @@ python scripts/dashboard.py data/contests.json --today 2026-11-20 --out outputs/
 | `scripts/intake_card.py` | 画像与范围卡校验/展示/过期 |
 | `tests/` | `python -m unittest discover -s tests -v` |
 
+## 统一日报（v1.1.2 起）
+
+```bash
+python scripts/daily_brief.py --date 2026-12-07 --profile assets/profiles/examples/opc-9h.json
+```
+
+- 唯一排序引擎：`scripts/s5_match.py`
+- 唯一日报：`scripts/daily_brief.py`（≤60 行、no-change、精确时刻、D 级不进表）
+- `scripts/brief.py` / `radar.py` / `dashboard.py` 标记 legacy，不再作为默认入口
+- 工作区是唯一数据源；`dist/contest-scout` 由 `python scripts/sync_release.py` 生成
+
 ## 版本与回滚
 
-- 当前唯一在用版本：`C:\Skill\contest-scout`（v5.3）。
+- 当前唯一在用版本：`C:\Skill\contest-scout`（skill v5.4 / 产品 v1.1.2）。
 - 历史版本统一在 `C:\Skill\_历史版本\`：`v3-20261120\`、`v4-20261120\`、`cash-races-v1\`、`数据快照\`、`旧报告\`、`zip\`。
-- 回滚：把 `_历史版本\v3-20261120\` 或 `v4-20261120\` 的内容拷回 `C:\Skill\contest-scout` 即可。
+- 回滚：用 git tag/分支（`dist/contest-scout`）；工作区 `C:\Skill\contest-scout` 是唯一数据源，发布仓库由 `scripts/sync_release.py` 生成。

@@ -77,6 +77,7 @@ def main():
                       ("S4 评分", ["scripts/s4_score.py"]),
                       ("S4 写回", ["scripts/s4_apply.py"]),
                       ("S5 匹配", ["scripts/s5_match.py"]),
+                      ("发布门禁", ["scripts/policy_fix.py", "data/contests.json", "--date", a.date]),
                       ("工作台", ["scripts/s6_dashboard.py"])]
     ok_all = True
     for name, args in steps:

@@ -38,7 +38,9 @@ def cny(it):
 
 
 def main():
-    items = json.load(io.open(LEDGER, encoding="utf-8"))["items"]
+    led = json.load(io.open(LEDGER, encoding="utf-8"))
+    items = led["items"]
+    data_date = led.get("date") or "2026-11-30"
     ranked = {}
     for pid, _, path in PROFILES:
         pp = os.path.join(ROOT, path)
@@ -72,7 +74,7 @@ def main():
                 rec["tier"][pid] = r["tier"]
                 rec["reason"][pid] = r["reason"]
         payload.append(rec)
-    data = {"date": "2026-11-30", "total": len(payload),
+    data = {"date": data_date, "total": len(payload),
             "profiles": [{"id": p, "label": l} for p, l, _ in PROFILES],
             "items": payload}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

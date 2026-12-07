@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-01",
   "sources": [
     {
       "id": "tianchi",
@@ -1207,8 +1207,8 @@
       "type": "bigtech",
       "url": "https://www.openatom.org",
       "cadence_days": 14,
-      "last_checked": "2026-12-07",
-      "found_last": 158,
+      "last_checked": "2026-12-01",
+      "found_last": 1,
       "note": "scanned｜开放原子 API 分页抓取"
     },
     {
@@ -1298,8 +1298,8 @@
       "type": "community",
       "url": "https://www.datafountain.cn",
       "cadence_days": 3,
-      "last_checked": "2026-12-07",
-      "found_last": 10,
+      "last_checked": "2026-12-01",
+      "found_last": 1,
       "note": "scanned｜DataFountain API 抓取"
     },
     {

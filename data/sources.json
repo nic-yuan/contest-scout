@@ -340,7 +340,7 @@
       "cadence_days": 3,
       "weight": 0.504,
       "expected_yield": "mid",
-      "last_yield": 24,
+      "last_yield": 19,
       "enabled": true,
       "notes": "Hello-CTFtime 主源；upcoming/running/archive RSS"
     },
@@ -5510,7 +5510,7 @@
       "cadence_days": 7,
       "weight": 0.65,
       "expected_yield": "high",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "2026游点灵全国AI游戏创作大赛：1M奖池、190名额、前100名参与奖；12-08 17:00 截止"
     },
@@ -5529,7 +5529,7 @@
       "cadence_days": 7,
       "weight": 0.55,
       "expected_yield": "mid",
-      "last_yield": 1,
+      "last_yield": 0,
       "enabled": true,
       "notes": "炫舞节2026：小红书10万现金创作，投稿/点赞瓜分；11-03—12-20"
     },

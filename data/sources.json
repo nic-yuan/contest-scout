@@ -264,7 +264,7 @@
       "cadence_days": 7,
       "weight": 0.57,
       "expected_yield": "high",
-      "last_yield": 9,
+      "last_yield": 7,
       "enabled": true,
       "notes": "前端渲染/无公开 JSON；blocked，改搜索"
     },
@@ -340,7 +340,7 @@
       "cadence_days": 3,
       "weight": 0.504,
       "expected_yield": "mid",
-      "last_yield": 19,
+      "last_yield": 27,
       "enabled": true,
       "notes": "Hello-CTFtime 主源；upcoming/running/archive RSS"
     },

@@ -112,7 +112,7 @@
       "cadence_days": 7,
       "weight": 0.807,
       "expected_yield": "high",
-      "last_yield": 50,
+      "last_yield": 39,
       "enabled": true,
       "notes": "ok: API 共 62 个 open，其中纯现金 10 个；剔除台账已有与资格不符后取 7 条"
     },
@@ -207,7 +207,7 @@
       "cadence_days": 3,
       "weight": 0.7,
       "expected_yield": "mid",
-      "last_yield": 10,
+      "last_yield": 0,
       "enabled": true,
       "notes": "ok"
     },
@@ -340,7 +340,7 @@
       "cadence_days": 3,
       "weight": 0.504,
       "expected_yield": "mid",
-      "last_yield": 27,
+      "last_yield": 29,
       "enabled": true,
       "notes": "Hello-CTFtime 主源；upcoming/running/archive RSS"
     },
